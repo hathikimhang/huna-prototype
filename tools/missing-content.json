@@ -1,0 +1,78 @@
+[
+  {
+    "file": "pages/01-home-brand/newsletter-popup.html",
+    "target": "collection:summer"
+  },
+  {
+    "file": "pages/01-home-brand/newsletter-popup.html",
+    "target": "collection:studio"
+  },
+  {
+    "file": "pages/01-home-brand/newsletter-popup.html",
+    "target": "collection:atelier"
+  },
+  {
+    "file": "pages/02-product-catalog/collection-list.html",
+    "target": "collection:summer"
+  },
+  {
+    "file": "pages/02-product-catalog/collection-list.html",
+    "target": "collection:studio"
+  },
+  {
+    "file": "pages/02-product-catalog/collection-list.html",
+    "target": "collection:atelier"
+  },
+  {
+    "file": "pages/02-product-catalog/collection-list.html",
+    "target": "collection:pearl"
+  },
+  {
+    "file": "pages/02-product-catalog/collection-list.html",
+    "target": "collection:heritage"
+  },
+  {
+    "file": "pages/02-product-catalog/collection-list.html",
+    "target": "collection:unisex"
+  },
+  {
+    "file": "pages/02-product-catalog/collection-list.html",
+    "target": "collection:evening"
+  },
+  {
+    "file": "pages/01-home-brand/home.html",
+    "target": "collection:summer"
+  },
+  {
+    "file": "pages/01-home-brand/home.html",
+    "target": "collection:studio"
+  },
+  {
+    "file": "pages/01-home-brand/home.html",
+    "target": "collection:atelier"
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+    "target": "collection:summer"
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+    "target": "collection:studio"
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+    "target": "collection:atelier"
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+    "target": "collection:summer"
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+    "target": "collection:studio"
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+    "target": "collection:atelier"
+  }
+]

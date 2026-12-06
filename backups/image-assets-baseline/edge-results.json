@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Static subdirectory deployment entry and router preserve query",
+    "status": "PASS"
+  },
+  {
+    "name": "Corrupt LocalStorage recovers to defaults",
+    "status": "PASS"
+  },
+  {
+    "name": "Shared state across tabs remains stable without reload loop",
+    "status": "PASS"
+  },
+  {
+    "name": "Global confirmation cancel and confirm, account state",
+    "status": "PASS"
+  },
+  {
+    "name": "Search empty result and Escape close",
+    "status": "PASS"
+  },
+  {
+    "name": "Try-on upload previews local file, cascading selects and mock camera",
+    "status": "PASS"
+  },
+  {
+    "name": "Jewelry product identity, sizes, gallery and unchanged clothing navigation",
+    "status": "PASS"
+  },
+  {
+    "name": "Cart coupon persists into checkout with correct discount",
+    "status": "PASS"
+  },
+  {
+    "name": "Cart empty and checkout with no selected items",
+    "status": "PASS"
+  }
+]

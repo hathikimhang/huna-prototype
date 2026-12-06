@@ -1,0 +1,18 @@
+{
+  "unique_urls": 70,
+  "downloaded_images": 0,
+  "browser_verified_images": 0,
+  "google_login_html": 70,
+  "other_http_network_failures": 0,
+  "affected_screens": 74,
+  "source_references": 1010,
+  "dynamic_bindings": 57,
+  "original_checks_passed": 33,
+  "original_checks_total": 33,
+  "crawl_screens": 74,
+  "crawl_runtime_errors": 0,
+  "internal_missing_files": 0,
+  "visual_frames": 5,
+  "visual_changed_pixels": 0,
+  "unchanged_runtime_files": 83
+}

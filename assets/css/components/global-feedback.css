@@ -1,0 +1,10 @@
+/* Shared overlays used by the prototype's feedback and state dialogs. */
+#huna-confirm-modal,#huna-global-search-panel,#huna-global-mini-cart,#huna-global-account-dropdown {
+  box-sizing:border-box
+}
+#huna-global-account-dropdown {
+  overflow:hidden
+}
+[data-huna-unavailable] {
+  cursor:pointer
+}

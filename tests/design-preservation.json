@@ -1,0 +1,372 @@
+[
+  {
+    "file": "pages/01-home-brand/home.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/01-home-brand/newsletter-popup.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/01-home-brand/about.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/clothing-list.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/jewelry-list.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/collection-list.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/collection-detail.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-care.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-clothing.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-shipping.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-reviews.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-information.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/search-results-empty.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/search-results.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-closed.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-loading.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-multiple-results.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-no-results.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-one-result.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/03-virtual-tryon/try-on-clothing.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/03-virtual-tryon/try-on-guide.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/wishlist-empty.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/wishlist.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/shopping-cart.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/checkout.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/order-success.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/guest-order-expired.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/guest-order-detail.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/05-authentication/login.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/05-authentication/register.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/05-authentication/forgot-password.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/05-authentication/email-otp.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/05-authentication/email-otp-expired.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/05-authentication/email-otp-invalid.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/05-authentication/email-otp-resend.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/05-authentication/reset-password.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/05-authentication/reset-password-success.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-overview.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-profile.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-orders.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-order-detail.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-addresses.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-password.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/news-list.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/blog-post.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-default.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-error.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-submitting.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-success.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-validation-error.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/shopping-policy.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/return-policy.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/privacy-policy.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "pages/08-system-states/not-found.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "design-system/brand-identity.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "design-system/typography-quicksand.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "design-system/button-system.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "design-system/form-components.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "design-system/content-cards.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "design-system/status-badges.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "design-system/global-navigation.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "archive/try-on-landing-full.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  },
+  {
+    "file": "archive/try-on-landing-mvp.html",
+    "inlineCSSUnchanged": true,
+    "tailwindConfigUnchanged": true
+  }
+]

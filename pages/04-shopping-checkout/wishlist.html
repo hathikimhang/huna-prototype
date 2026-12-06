@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huna — Danh Sách Yêu Thích | Thời Trang &amp; Trang Sức AI Virtual Try-On</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="https://lh3.googleusercontent.com/aida/ALJJyrDfOvljXR9wNuX9VpLTvWneO5WUELoRfLW_-M6ZIHgJT-AoSn3xKX0WvDZBbWdBqh0aTTssGVsnFAiIQ5Wz5mfwp6O8RUveUJVHQO9UHTIDdXZaxdsGErKk5q_xI4DyLOGAAzbFcCp-OcfV7ha-jaCW-UpzXVepFnsz2bEElVkjYIFRCPQACMGHrgdUCwyxdQdgd2s3oy_-0_l6oYsdVtRyltaXKeVD31vB2y2InuvK_ebfYukVbw">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://lh3.googleusercontent.com/aida/ALJJyrDtIHLLJ0lh-MFqAS1wBxXWSCXgjdgAxtweA1Zty01wyxgrRv5oZTHvT0WaGuy7zZeZ04AJCLMzKJU5y_3KDmD8HJcu2PUvokYb-yGgFx1GWO7ou7HvVZCs9Oaq59h5jRJburlkfzJUeQm4slcbsct8ZJznpHiKIcdYF78JgPgY2U2Ptjk5VAdU5vpsHpP7n5omxaeF77mq4yzXV-sWxZGd_zC8GzPm8X_rqjd0d7-ZsshbhFhTGg">
+  <link rel="apple-touch-icon" sizes="192x192" href="https://lh3.googleusercontent.com/aida/ALJJyrA9DjBs9FlQKRvBZZJwpcmsAqvRmhgTZ8slrZdLdRuimghdQWbvBJmaWMZvcql2tzeigneJKtI28U6yCjB5f0r59LEsVNp2c9wDd1Mm8kcSw8mTB6PCKxfJnYGDkUDmSJDcYFgYsIB42yJk41rAKHNPex_kWMmisn-J6YSQ7ehHDhlO2kaRIRjYIPEjeF1vmYC_PeDLUW50ZtcJjq_lgnS-ji7m3ThvPb9PiXBxWzT0uZ5sMzSqR-AX">
+  <script src="../../assets/js/vendor/5bff49eb5fe8201e.js"></script>
+  <script id="tailwind-config" src="../../assets/js/tailwind-config.js"></script>
+  <link href="../../assets/css/vendor/1dd2a1e6f859e207.css" rel="stylesheet">
+  <link href="../../assets/css/vendor/92b7bd48bb54cf80.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/components/interactions.css">
+<script id="huna-prototype-engine" src="../../assets/js/prototype-engine.js"></script>
+<script src="../../assets/js/router.js"></script>
+  <link rel="stylesheet" href="../../assets/css/components/global-feedback.css">
+  <link rel="stylesheet" href="../../assets/css/components/ui-feedback.css">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <!-- Root Auto-Layout Frame (Desktop 1440px) -->
+  <div id="mira-page-shell" class="min-h-[1024px] w-full flex flex-col bg-light-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Top Announcement Bar (Shared Shell) -->
+    <aside id="announcement-bar" aria-label="Khuyến mãi" class="w-full bg-light-primary text-light-on-primary py-unit-sm px-unit-md">
+      <div class="max-w-[1440px] mx-auto flex items-center justify-center text-center">
+        <p class="font-body text-body-sm font-medium tracking-wide text-balance" data-design-text-token="body-sm">
+          Đặt hàng qua hotline: (028) 3839 9009 | Ưu đãi Bộ Sưu Tập Xuân – Hè
+        </p>
+      </div>
+    </aside>
+
+    <!-- 2. Primary Header & Navigation (Shared Shell) -->
+    <header id="site-header" class="w-full bg-light-background border-b border-light-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-md flex items-center justify-between gap-unit-lg">
+
+        <!-- Brand Wordmark -->
+        <a href="../../pages/01-home-brand/home.html" id="brand-logo" class="flex items-center gap-unit-sm shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCz4_kc5jU5APehZMvDFGIamgvvZXBVWE94zbJNb4WcbPRo_s53pYpbqNWIrjijAbgJ7rdYJlFtbJIAdKTPrWGnVuorQZci8xVi-FzKGH8KgY5MxXs--Bi0ygLIUakWJbCBbKON-WxXAMGWhRwB2Tauqber6DBs8DBARbje-ozbnG_isucTgd83QVx3jMLr9xzR7R1WIkCNelosW3koJU0RiJaJF_1hcFrPLAEA_eSVaw8x" alt="Huna — Fashion &amp; Jewelry" class="h-9 md:h-10 w-auto object-contain select-none">
+        </a>
+
+        <!-- Navigation Items (Desktop) -->
+        <nav id="primary-nav" aria-label="Điều hướng chính" class="hidden lg:flex items-center justify-center gap-unit-lg">
+          <a href="../../pages/01-home-brand/about.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Về chúng tôi</span>
+          </a>
+          <a href="../../pages/02-product-catalog/clothing-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Trang phục</span>
+            <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+          <a href="../../pages/02-product-catalog/jewelry-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Trang sức</span>
+            <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+          <a href="../../pages/02-product-catalog/collection-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Bộ sưu tập</span>
+            <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+
+          <!-- Highlighted CTA: Phòng thử đồ ảo (Dropdown) -->
+          <div class="relative group/tryon">
+            <button type="button" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center gap-unit-xs font-body text-body-md font-medium text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+              <span data-design-text-token="body-md">Phòng thử đồ ảo</span>
+              <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+            </button>
+            <div role="menu" aria-label="Tùy chọn Phòng thử đồ ảo" class="hidden group-hover/tryon:flex group-focus-within/tryon:flex flex-col absolute top-full left-0 pt-unit-xs z-30 min-w-[192px]">
+              <div class="flex flex-col bg-light-background border border-light-outline-variant/40 rounded-lg shadow-md py-unit-xs">
+                <a href="../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=apparel" role="menuitem" class="flex items-center gap-unit-sm px-unit-md py-unit-sm font-body text-body-md text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="body-md">Thử trang phục</span>
+                </a>
+                <a href="../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=jewelry" role="menuitem" class="flex items-center gap-unit-sm px-unit-md py-unit-sm font-body text-body-md text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="body-md">Thử trang sức</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="../../pages/03-virtual-tryon/try-on-guide.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Hướng dẫn sử dụng</span>
+            <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+        </nav>
+
+        <!-- Utility Actions -->
+        <div id="header-actions" class="flex items-center gap-unit-sm shrink-0">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">search</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">person</span>
+          </button>
+
+          <button id="header-wishlist-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Danh sách yêu thích (4 sản phẩm)" aria-current="page" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-headline-sm icon-filled" aria-hidden="true">favorite</span>
+            <span id="header-wishlist-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
+              <span id="header-wishlist-count" data-design-text-token="label-sm">4</span>
+            </span>
+          </button>
+
+          <button id="header-cart-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Giỏ hàng (0 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">shopping_cart</span>
+            <span id="header-cart-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
+              <span id="header-cart-count" data-design-text-token="label-sm">0</span>
+            </span>
+          </button>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Reusable Component: Page Title Banner -->
+    <section data-component-id="page-title-banner" data-component-type="banner" data-component-variant="page-title" aria-label="Tiêu đề trang Danh sách yêu thích" class="relative w-full h-[180px] md:h-[220px] overflow-hidden bg-light-on-surface">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQxiaFzeNqZCT7xkGAs_CmYS3IFEReJg8Splipk15sFAAjEG4DzGjgHG-3C2UURc3K-_Z1vzlQxSU7CySLG-KgZpT_xWEQdcxBEwprAQKCeXLCcFB4CMXfvdDJ2jEkXYw-RZOrfm6MSn_k00pROO_EcE16o14tSJphoQiZjKc7QE4YE975TZz_4LnLGgEnOBs3F8MK8zpP8MvONR0AwThVk0CGZcGM7OWSLAzzs996WZIOLECmHCfiKYthIfMN" alt="Không gian trưng bày Huna" class="absolute inset-0 w-full h-full object-cover object-center">
+      <div class="absolute inset-0 w-full h-full bg-light-on-surface/70" aria-hidden="true"></div>
+      <div class="relative z-10 h-full max-w-[1440px] w-full mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col items-center justify-center text-center gap-unit-xs">
+        <h1 class="font-headline text-display-lg-mobile lg:text-headline-lg font-semibold text-light-on-primary-container text-balance" data-design-text-token="headline-lg">Danh sách yêu thích</h1>
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center justify-center gap-unit-xs">
+          <a href="../../pages/01-home-brand/home.html" class="font-body text-body-sm font-medium text-light-on-primary-container/85 hover:text-light-on-primary-container hover:underline underline-offset-4 transition-colors duration-state-change" data-design-text-token="body-sm">Trang chủ</a>
+          <span class="material-symbols-outlined text-body-md text-light-on-primary-container/75" aria-hidden="true">chevron_right</span>
+          <span aria-current="page" class="font-body text-body-sm font-semibold text-light-on-primary-container" data-design-text-token="body-sm">Danh sách yêu thích</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Main Content Flow -->
+    <main id="main-content" class="flex-1 w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-2xl lg:py-unit-3xl flex flex-col gap-unit-xl">
+
+      <!-- Filled Wishlist Section -->
+      <section id="wishlist-filled-section" aria-label="Sản phẩm trong danh sách yêu thích" class="w-full max-w-5xl mx-auto flex flex-col gap-unit-lg">
+
+        <!-- Section Header + Live Toast -->
+        <div class="flex flex-wrap items-center justify-between gap-unit-md pb-unit-md border-b border-light-outline-variant">
+          <div class="flex items-center gap-unit-sm">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Sản phẩm yêu thích</h2>
+            <span id="wishlist-count-pill" class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">(4 sản phẩm)</span>
+          </div>
+
+          <p id="wishlist-toast" role="status" aria-live="polite" class="hidden items-center gap-unit-xs font-body text-body-sm font-medium text-light-primary-container" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span id="wishlist-toast-text">Đã thêm sản phẩm vào giỏ hàng.</span>
+          </p>
+        </div>
+
+        <!-- Wishlist Items List -->
+        <div id="wishlist-items-list" class="flex flex-col divide-y divide-light-outline-variant">
+
+          <!-- Reusable Component: Wishlist Item 1 (Jewelry — Direct Add to Cart) -->
+          <article data-component-id="wishlist-item" data-component-type="wishlist-item" data-component-variant="row" data-item-id="wish-cuff" class="wishlist-item-row py-unit-lg flex flex-col sm:flex-row sm:items-center justify-between gap-unit-lg">
+            <div class="flex items-center gap-unit-md min-w-0">
+              <button type="button" aria-label="Xóa Vòng Tay Vàng 18K Chế Tác khỏi danh sách yêu thích" class="wishlist-remove inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:text-light-error hover:bg-light-surface-container-low transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+              </button>
+
+              <a href="../../pages/02-product-catalog/jewelry-list.html" class="w-20 h-24 bg-light-surface-container-low border border-light-outline-variant overflow-hidden shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGjFfBBFMYa-n48gi7s-q7QcFgHiBfIz8UR4gQnVlZ6qCNcaqpkK8Rv1u9h4j596xf2rXeg8h1llEvxu52OFXe6rhIOcJ6npKE5P6Xo9R9LAmWzMytHtM_rC34TYbyeIj4SkvTvtf65L03t7nMzVZfkGXpk73XsXFXK1JVrA3EuPMEuXe-HpHCNZ_XorNRPIcPt6OLMyCLx9L75ernvQ6rlw2K71bVoGoli6OtD8-DKUGhkJAfkBGSdqbG" alt="Vòng Tay Vàng 18K Chế Tác" class="w-full h-full object-cover object-center">
+              </a>
+
+              <div class="flex flex-col gap-unit-xs min-w-0">
+                <span class="font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Trang sức</span>
+                <a href="../../pages/02-product-catalog/jewelry-list.html" class="font-body text-title-md font-semibold text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
+                  Vòng Tay Vàng 18K Chế Tác
+                </a>
+                <div class="flex flex-wrap items-center gap-unit-sm">
+                  <span class="font-body text-body-md font-semibold text-light-on-surface tabular-nums" data-design-text-token="body-md">3.450.000đ</span>
+                  <span class="font-body text-label-sm text-light-primary-container font-medium" data-design-text-token="label-sm">• Còn hàng</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-end shrink-0">
+              <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" data-product-name="Vòng Tay Vàng 18K Chế Tác" class="wishlist-add-cart inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-lg py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+                <span data-design-text-token="label-lg">Thêm vào giỏ hàng</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Reusable Component: Wishlist Item 2 (Clothing — Discounted + Select Options) -->
+          <article data-component-id="wishlist-item" data-component-type="wishlist-item" data-component-variant="row" data-item-id="wish-blazer" class="wishlist-item-row py-unit-lg flex flex-col sm:flex-row sm:items-center justify-between gap-unit-lg">
+            <div class="flex items-center gap-unit-md min-w-0">
+              <button type="button" aria-label="Xóa Áo Blazer Linen Pháp khỏi danh sách yêu thích" class="wishlist-remove inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:text-light-error hover:bg-light-surface-container-low transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+              </button>
+
+              <a href="../../pages/02-product-catalog/product-detail-clothing.html" class="w-20 h-24 bg-light-surface-container-low border border-light-outline-variant overflow-hidden shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFiuE3b38ZWnaldvGcF0bxn5dkS3GgvdqByxJBhl-_BnA6MmudSUWGN3oYX1MHqXWv2ilNSbBpY1RjdQ9OYcuNLuMugV0dG1Y7Rze0dPeHa4PQ5_92t_MZ3thv1z-RchxtUA8bS_pRG3oATLSUTsez3qmhwxexsmyowsJvrLySgbD_hV-UasdYd3frhzVIX_j0NmBxQQHSLUxtGpmPZH1kS89AucvUm6yW1eH6t0nP4aZP53CtX49JTT8" alt="Áo Blazer Linen Pháp" class="w-full h-full object-cover object-center">
+              </a>
+
+              <div class="flex flex-col gap-unit-xs min-w-0">
+                <span class="font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Trang phục</span>
+                <a href="../../pages/02-product-catalog/product-detail-clothing.html" class="font-body text-title-md font-semibold text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
+                  Áo Blazer Linen Pháp
+                </a>
+                <div class="flex flex-wrap items-center gap-unit-sm">
+                  <span class="font-body text-body-md font-semibold text-light-on-surface tabular-nums" data-design-text-token="body-md">2.890.000đ</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">3.400.000đ</span>
+                  <span class="bg-light-on-surface text-light-background px-unit-sm py-unit-xs font-body text-label-sm font-semibold tabular-nums rounded-full" data-design-text-token="label-sm">-15%</span>
+                  <span class="font-body text-label-sm text-light-primary-container font-medium" data-design-text-token="label-sm">• Còn hàng</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-end shrink-0">
+              <a href="../../pages/02-product-catalog/product-detail-clothing.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-lg py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+                <span data-design-text-token="label-lg">Chọn tùy chọn</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Reusable Component: Wishlist Item 3 (Jewelry — Discounted + Direct Add) -->
+          <article data-component-id="wishlist-item" data-component-type="wishlist-item" data-component-variant="row" data-item-id="wish-earrings" class="wishlist-item-row py-unit-lg flex flex-col sm:flex-row sm:items-center justify-between gap-unit-lg">
+            <div class="flex items-center gap-unit-md min-w-0">
+              <button type="button" aria-label="Xóa Khuyên Tai Ngọc Trai Nước Ngọt khỏi danh sách yêu thích" class="wishlist-remove inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:text-light-error hover:bg-light-surface-container-low transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+              </button>
+
+              <a href="../../pages/02-product-catalog/jewelry-list.html" class="w-20 h-24 bg-light-surface-container-low border border-light-outline-variant overflow-hidden shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1kxYGVWcvvp09IE_e0t1mgznZmCE9Pp3b4eKvNDbCIGC-JRL-mf29JxtJ5mG2w4_rZ2zIDYAVMIMbsWFNL9KWMok_X0cT5VUKXoIwH6j8pgbxICB4JYZw8xYjwSSyWM866xhVZ99LkBZfJJx-ao5YM7vntV6DayxdvvuDV41ZzbstWa1_VrzKwe9rgoWKPXpmitSbGor3hoH2UOq1Lh0cVK7JWGHm4ci1FLqT49MAQzyNtsPqjRw-TJAlPX_T2zg" alt="Khuyên Tai Ngọc Trai Nước Ngọt" class="w-full h-full object-cover object-center">
+              </a>
+
+              <div class="flex flex-col gap-unit-xs min-w-0">
+                <span class="font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Trang sức</span>
+                <a href="../../pages/02-product-catalog/jewelry-list.html" class="font-body text-title-md font-semibold text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
+                  Khuyên Tai Ngọc Trai Nước Ngọt
+                </a>
+                <div class="flex flex-wrap items-center gap-unit-sm">
+                  <span class="font-body text-body-md font-semibold text-light-on-surface tabular-nums" data-design-text-token="body-md">2.150.000đ</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">2.500.000đ</span>
+                  <span class="bg-light-on-surface text-light-background px-unit-sm py-unit-xs font-body text-label-sm font-semibold tabular-nums rounded-full" data-design-text-token="label-sm">-14%</span>
+                  <span class="font-body text-label-sm text-light-primary-container font-medium" data-design-text-token="label-sm">• Còn hàng</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-end shrink-0">
+              <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" data-product-name="Khuyên Tai Ngọc Trai Nước Ngọt" class="wishlist-add-cart inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-lg py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+                <span data-design-text-token="label-lg">Thêm vào giỏ hàng</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Reusable Component: Wishlist Item 4 (Clothing — Out of Stock) -->
+          <article data-component-id="wishlist-item" data-component-type="wishlist-item" data-component-variant="row" data-item-id="wish-dress" class="wishlist-item-row py-unit-lg flex flex-col sm:flex-row sm:items-center justify-between gap-unit-lg">
+            <div class="flex items-center gap-unit-md min-w-0">
+              <button type="button" aria-label="Xóa Đầm Lụa Midi Ánh Sâm Panh khỏi danh sách yêu thích" class="wishlist-remove inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:text-light-error hover:bg-light-surface-container-low transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+              </button>
+
+              <a href="../../pages/02-product-catalog/clothing-list.html" class="w-20 h-24 bg-light-surface-container-low border border-light-outline-variant overflow-hidden shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJNaDIFBT27N3Yz7vBPuc0l6Lqxn5BydPNrpd5GzpWlqCcoHroCM8mcprBMbxy6Id5KhdK2_Bfzzvr85m6kMUWHcv68KYCAJ0bpIVuxGjBiSX7SvZvHch4fkjKsLoRFxB0TEUKMuKQFeT7ny58gIdc3SOfYHytvVQPCs0hsGTLqzH0phwLMwL88mHhHtQIFam1oJwedYf8A_E81lxKSsTNDx-oXZDdgkFTd0E8-EtnKCcSJlOHhaVygf0nUZE491I" alt="Đầm Lụa Midi Ánh Sâm Panh" class="w-full h-full object-cover object-center grayscale">
+              </a>
+
+              <div class="flex flex-col gap-unit-xs min-w-0">
+                <span class="font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Trang phục</span>
+                <a href="../../pages/02-product-catalog/clothing-list.html" class="font-body text-title-md font-semibold text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
+                  Đầm Lụa Midi Ánh Sâm Panh
+                </a>
+                <div class="flex flex-wrap items-center gap-unit-sm">
+                  <span class="font-body text-body-md font-semibold text-light-on-surface tabular-nums" data-design-text-token="body-md">2.640.000đ</span>
+                  <span class="font-body text-label-sm text-light-error font-semibold" data-design-text-token="label-sm">• Hết hàng</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-end shrink-0">
+              <button type="button" data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" disabled class="inline-flex items-center justify-center gap-unit-sm bg-light-surface-container-highest text-light-on-surface-variant px-unit-lg py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider cursor-not-allowed shrink-0">
+                <span data-design-text-token="label-lg">Hết hàng</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Bottom Action: Tiếp tục mua sắm -->
+        <div class="pt-unit-md border-t border-light-outline-variant flex items-center justify-between">
+          <a href="../../pages/02-product-catalog/clothing-list.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-unit-xs border-b border-light-primary text-light-on-surface pb-unit-xs font-body text-label-md uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:text-light-primary-container hover:border-light-primary-container">
+            <span data-design-text-token="label-md">Tiếp tục mua sắm</span>
+          </a>
+        </div>
+
+      </section>
+
+      <!-- Reusable Component: Empty State (Shown dynamically when all items are removed) -->
+      <section id="wishlist-empty-state" data-component-id="wishlist-empty-state" data-component-type="empty-state" data-component-variant="wishlist" aria-label="Trạng thái danh sách yêu thích trống" class="hidden w-full max-w-lg mx-auto flex-col items-center justify-center text-center gap-unit-lg py-unit-2xl">
+        <div class="flex items-center justify-center">
+          <svg class="w-32 h-32 text-light-on-surface" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+  <path d="M44 82V106C44 115.941 60.1177 124 80 124C99.8823 124 116 115.941 116 106V82" fill="#FFFFFF" stroke="#252525" stroke-width="2.2" stroke-linejoin="round">
+  </path>
+  <ellipse cx="80" cy="82" rx="36" ry="15" fill="#FFFFFF" stroke="#252525" stroke-width="2.2">
+  </ellipse>
+  <path d="M80 86C80 86 53 69 53 51C53 41.6112 60.6112 34 70 34C75.2 34 79.8 36.4 80 39.8C80.2 36.4 84.8 34 90 34C99.3888 34 107 41.6112 107 51C107 69 80 86 80 86Z" fill="#FFFFFF" stroke="#252525" stroke-width="2.2" stroke-linejoin="round">
+  </path>
+</svg>
+        </div>
+
+        <div class="flex flex-col items-center gap-unit-sm">
+          <h2 class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Danh sách yêu thích của bạn đang trống
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-md" data-design-text-token="body-md">
+            Lưu lại những sản phẩm bạn yêu thích để dễ dàng tìm lại và mua sắm tại Huna.
+          </p>
+        </div>
+
+        <div class="pt-unit-xs">
+          <a href="../../pages/02-product-catalog/clothing-list.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Tiếp tục mua sắm</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 5. Footer (Shared Shell) -->
+    <footer id="site-footer" class="w-full bg-light-surface-container-low border-t border-light-outline-variant py-unit-2xl">
+      <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-unit-xl">
+
+        <!-- Column 1: Brand -->
+        <div class="flex flex-col gap-unit-sm">
+          <a href="../../pages/01-home-brand/home.html" class="inline-flex items-center shrink-0 w-fit"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCz4_kc5jU5APehZMvDFGIamgvvZXBVWE94zbJNb4WcbPRo_s53pYpbqNWIrjijAbgJ7rdYJlFtbJIAdKTPrWGnVuorQZci8xVi-FzKGH8KgY5MxXs--Bi0ygLIUakWJbCBbKON-WxXAMGWhRwB2Tauqber6DBs8DBARbje-ozbnG_isucTgd83QVx3jMLr9xzR7R1WIkCNelosW3koJU0RiJaJF_1hcFrPLAEA_eSVaw8x" alt="Huna — Fashion &amp; Jewelry" class="h-11 md:h-12 w-auto object-contain select-none"></a>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Thời Trang &amp; Trang Sức Cao Cấp</p>
+        </div>
+
+        <!-- Column 2: About Huna -->
+        <div class="flex flex-col gap-unit-md">
+          <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Về Huna</h3>
+          <ul class="flex flex-col gap-unit-sm">
+            <li><a href="../../pages/01-home-brand/about.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Giới thiệu</a></li>
+            <li><a href="../../pages/01-home-brand/about.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Giá trị cốt lõi</a></li>
+            <li><a role="button" tabindex="0" data-huna-unavailable="careers" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Tuyển dụng</a></li>
+            <li><a role="button" tabindex="0" data-huna-unavailable="press" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Thông cáo báo chí</a></li>
+            <li><a href="../../pages/07-blog-support/news-list.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Tạp chí Huna</a></li>
+            <li><a role="button" tabindex="0" data-huna-unavailable="sitemap" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Sơ đồ trang</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Our Company -->
+        <div class="flex flex-col gap-unit-md">
+          <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Dịch Vụ</h3>
+          <ul class="flex flex-col gap-unit-sm">
+            <li><a href="../../pages/03-virtual-tryon/try-on-clothing-mvp.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Phòng thử đồ ảo AI</a></li>
+            <li><a role="button" tabindex="0" data-huna-unavailable="affiliate" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Chương trình đối tác</a></li>
+            <li><a role="button" tabindex="0" data-huna-unavailable="advertise" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Hợp tác thương hiệu</a></li>
+            <li><a role="button" tabindex="0" data-huna-unavailable="media" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Liên hệ truyền thông</a></li>
+            <li><a role="button" tabindex="0" data-huna-unavailable="services" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="body-sm">Chính sách bảo hành</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Store Details -->
+        <div class="flex flex-col gap-unit-md">
+          <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Thông Tin Cửa Hàng</h3>
+          <div class="flex items-center gap-unit-sm">
+            <span class="material-symbols-outlined text-headline-sm text-light-primary-container" aria-hidden="true">support_agent</span>
+            <div class="flex flex-col">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cần hỗ trợ?</span>
+              <span class="font-body text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">(028) 3839 9009</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-unit-xs">
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              <span class="font-semibold text-light-on-surface">Địa chỉ:</span> 502 Nguyễn Huệ, Quận 1, TP. HCM
+            </p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              <span class="font-semibold text-light-on-surface">Email:</span> hello@huna.vn
+            </p>
+          </div>
+        </div>
+
+        <!-- Column 5: Follow Us -->
+        <div class="flex flex-col gap-unit-md">
+          <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Theo Dõi Chúng Tôi</h3>
+          <div class="flex items-center gap-unit-md text-light-on-surface">
+            <a role="button" tabindex="0" data-huna-unavailable="facebook" aria-label="Huna trên Facebook" class="hover:text-light-primary-container transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z">
+  </path>
+</svg>
+            </a>
+            <a role="button" tabindex="0" data-huna-unavailable="x" aria-label="Huna trên X" class="hover:text-light-primary-container transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+  </path>
+</svg>
+            </a>
+            <a role="button" tabindex="0" data-huna-unavailable="pinterest" aria-label="Huna trên Pinterest" class="hover:text-light-primary-container transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.852 0 1.264.64 1.264 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.176-4.068-2.845 0-4.516 2.135-4.516 4.34 0 .859.331 1.781.745 2.281a.3.3 0 0 1 .069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.525-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z">
+  </path>
+</svg>
+            </a>
+            <a role="button" tabindex="0" data-huna-unavailable="instagram" aria-label="Huna trên Instagram" class="hover:text-light-primary-container transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
+  </path>
+</svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="../../assets/js/pages/04-shopping-checkout/wishlist.inline-1.js"></script>
+
+
+
+<script src="../../assets/js/interactions.js"></script>
+<script src="../../assets/js/account-orders.js"></script>
+<script src="../../assets/js/shop-navigation.js"></script>
+<script src="../../assets/js/ui-states.js"></script>
+<script src="../../assets/js/completion.js"></script><script src="../../assets/js/ui-feedback.js"></script></body>
+</html>

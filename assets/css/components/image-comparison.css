@@ -1,0 +1,6 @@
+#compare-before-clip {
+  clip-path: inset(0 50% 0 0);
+}
+#compare-divider {
+  left: 50%;
+}

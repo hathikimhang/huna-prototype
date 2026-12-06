@@ -1,0 +1,37 @@
+[
+  {
+    "frame": "pages/01-home-brand/home.html",
+    "pixelsChanged": 0,
+    "totalPixels": 1440000,
+    "percent": 0,
+    "scope": "1440x1000 viewport; unavailable original Google images blocked in both captures"
+  },
+  {
+    "frame": "pages/01-home-brand/about.html",
+    "pixelsChanged": 0,
+    "totalPixels": 1440000,
+    "percent": 0,
+    "scope": "1440x1000 viewport; unavailable original Google images blocked in both captures"
+  },
+  {
+    "frame": "pages/03-virtual-tryon/try-on-clothing.html",
+    "pixelsChanged": 0,
+    "totalPixels": 1440000,
+    "percent": 0,
+    "scope": "1440x1000 viewport; unavailable original Google images blocked in both captures"
+  },
+  {
+    "frame": "pages/07-blog-support/shopping-policy.html",
+    "pixelsChanged": 0,
+    "totalPixels": 1440000,
+    "percent": 0,
+    "scope": "1440x1000 viewport; unavailable original Google images blocked in both captures"
+  },
+  {
+    "frame": "design-system/typography-quicksand.html",
+    "pixelsChanged": 0,
+    "totalPixels": 1440000,
+    "percent": 0,
+    "scope": "1440x1000 viewport; unavailable original Google images blocked in both captures"
+  }
+]

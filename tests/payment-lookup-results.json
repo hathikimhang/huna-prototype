@@ -1,0 +1,14 @@
+[
+  {
+    "name": "momo checkout / failed / retry / pending / success without duplicate orders",
+    "status": "PASS"
+  },
+  {
+    "name": "vnpay checkout / failed / retry / pending / success without duplicate orders",
+    "status": "PASS"
+  },
+  {
+    "name": "Guest lookup invalid and valid Email OTP to exact order",
+    "status": "PASS"
+  }
+]

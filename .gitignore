@@ -1,0 +1,4 @@
+node_modules/
+dist/
+tests/baseline/
+.DS_Store

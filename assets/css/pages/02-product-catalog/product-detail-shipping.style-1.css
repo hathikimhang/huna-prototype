@@ -1,0 +1,25 @@
+.swatch-sand {
+  background-color: #D8C7AE;
+}
+.swatch-ivory {
+  background-color: #F6F2EA;
+}
+.swatch-charcoal {
+  background-color: #2B2B2B;
+}
+.swatch-camel {
+  background-color: #C2A47E;
+}
+.swatch-pearl {
+  background-color: #EAE5DC;
+}
+.swatch-champagne {
+  background-color: #E5D2A5;
+}
+.tryon-gold-gradient {
+  background: linear-gradient(135deg, #B89B5E 0%, #F3E5C8 50%, #C6A66B 100%);
+}
+.pdp-zoom-active {
+  transform: scale(1.65);
+  cursor: zoom-out;
+}

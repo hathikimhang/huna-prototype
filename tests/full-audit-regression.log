@@ -1,0 +1,113 @@
+
+> huna-fashion-jewelry-prototype@1.0.0 test
+> python3 tools/build.py && node tools/check.cjs && node tests/crawl.cjs && node tests/flows.cjs && node tests/components.cjs && node tests/edge-cases.cjs
+
+Built 74 screens into /Users/hathikimhang/Documents/GitHub/huna-prototype/dist
+{
+  "scripts": 141,
+  "missing": []
+}
+pages/01-home-brand/home.html OK 
+pages/01-home-brand/newsletter-popup.html OK 
+pages/01-home-brand/about.html OK 
+pages/02-product-catalog/clothing-list.html OK 
+pages/02-product-catalog/clothing-list-filter-applied.html OK 
+pages/02-product-catalog/jewelry-list.html OK 
+pages/02-product-catalog/jewelry-list-filter-applied.html OK 
+pages/02-product-catalog/collection-list.html OK 
+pages/02-product-catalog/collection-detail.html OK 
+pages/02-product-catalog/product-detail-care.html OK 
+pages/02-product-catalog/product-detail-clothing.html OK 
+pages/02-product-catalog/product-detail-shipping.html OK 
+pages/02-product-catalog/product-detail-reviews.html OK 
+pages/02-product-catalog/product-detail-information.html OK 
+pages/02-product-catalog/search-results-empty.html OK 
+pages/02-product-catalog/search-results.html OK 
+pages/02-product-catalog/search-results-filtered-empty.html OK 
+pages/02-product-catalog/header-search-closed.html OK 
+pages/02-product-catalog/header-search-loading.html OK 
+pages/02-product-catalog/header-search-multiple-results.html OK 
+pages/02-product-catalog/header-search-no-results.html OK 
+pages/02-product-catalog/header-search-one-result.html OK 
+pages/02-product-catalog/header-search-suggested-keywords.html OK 
+pages/03-virtual-tryon/try-on-clothing-mvp.html OK 
+pages/03-virtual-tryon/try-on-guide.html OK 
+pages/03-virtual-tryon/try-on-guide-mvp.html OK 
+pages/04-shopping-checkout/wishlist-empty.html OK 
+pages/04-shopping-checkout/wishlist.html OK 
+pages/04-shopping-checkout/shopping-cart-empty.html OK 
+pages/04-shopping-checkout/shopping-cart.html OK 
+pages/04-shopping-checkout/mini-cart-empty.html OK 
+pages/04-shopping-checkout/mini-cart-filled.html OK 
+pages/04-shopping-checkout/checkout.html OK 
+pages/04-shopping-checkout/order-success.html OK 
+pages/04-shopping-checkout/guest-order-expired.html OK 
+pages/04-shopping-checkout/guest-order-invalid.html OK 
+pages/04-shopping-checkout/guest-order-detail.html OK 
+pages/05-authentication/login.html OK 
+pages/05-authentication/register.html OK 
+pages/05-authentication/forgot-password.html OK 
+pages/05-authentication/email-otp.html OK 
+pages/05-authentication/email-otp-expired.html OK 
+pages/05-authentication/email-otp-invalid.html OK 
+pages/05-authentication/email-otp-resend.html OK 
+pages/05-authentication/reset-password.html OK 
+pages/05-authentication/reset-password-success.html OK 
+pages/06-my-account/account-overview.html OK 
+pages/06-my-account/account-profile.html OK 
+pages/06-my-account/account-orders.html OK 
+pages/06-my-account/account-order-detail.html OK 
+pages/06-my-account/account-addresses.html OK 
+pages/06-my-account/account-password.html OK 
+pages/07-blog-support/news-list.html OK 
+pages/07-blog-support/blog-post.html OK 
+pages/07-blog-support/contact-form-default.html OK 
+pages/07-blog-support/contact-form-error.html OK 
+pages/07-blog-support/contact-form-submitting.html OK 
+pages/07-blog-support/contact-form-success.html OK 
+pages/07-blog-support/contact-form-validation-error.html OK 
+pages/07-blog-support/contact.html OK 
+pages/07-blog-support/shopping-policy.html OK 
+pages/07-blog-support/return-policy.html OK 
+pages/07-blog-support/privacy-policy.html OK 
+pages/08-system-states/not-found.html OK 
+pages/04-shopping-checkout/payment-result.html OK 
+pages/04-shopping-checkout/order-lookup.html OK 
+design-system/brand-identity.html OK 
+design-system/button-system.html OK 
+design-system/content-cards.html OK 
+design-system/form-components.html OK 
+design-system/global-navigation.html OK 
+design-system/status-badges.html OK 
+design-system/typography-quicksand.html OK 
+PASS Homepage entry point, query preserved, header/footer routing
+PASS Header search loading, results, Enter and result product identity
+PASS Homepage wishlist one click and persistence
+PASS Homepage cart adds once; mini cart opens/closes without scroll loss
+PASS Product card detail identity, variant, qty, cart and wishlist
+PASS Wishlist add-to-cart keeps wishlist, remove persists
+PASS Cart quantity and selected items persist through reload
+PASS Guest checkout only selected items, success, order detail and leftover cart
+PASS Email OTP invalid, valid, reset password success
+PASS Login, account dropdown and logout synchronize state
+PASS Virtual Try-On guest sample processing result tabs error retry and cart
+PASS Reset demo clears shared and session order/auth state
+PASS Mega menu hover and keyboard, category routing
+PASS Filter, clear, sort by price and pagination
+PASS Product gallery, zoom, size guide and tabs
+PASS Standalone mini-cart state uses shared quantities
+PASS Registration validation and success with mock account marker
+PASS Profile save and password-change mock validation
+PASS Address add, edit, default and delete persist without entered personal data
+PASS Contact validation, mock success and reset
+PASS Newsletter popup validation, mock subscription and close
+PASS Email OTP expired state and resend
+PASS Static subdirectory deployment entry and router preserve query
+PASS Corrupt LocalStorage recovers to defaults
+PASS Shared state across tabs remains stable without reload loop
+PASS Global confirmation cancel and confirm, account state
+PASS Search empty result and Escape close
+PASS Try-on upload previews local file, cascading selects and mock camera
+PASS Jewelry product identity, sizes, gallery and unchanged clothing navigation
+PASS Cart coupon persists into checkout with correct discount
+PASS Cart empty and checkout with no selected items

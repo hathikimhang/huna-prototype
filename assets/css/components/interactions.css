@@ -1,0 +1,113 @@
+/* Huna — Soft Minimal Luxury Micro-Interactions & Prototype Styles */
+html {
+  scroll-behavior: smooth;
+}
+/* Cursor & Interactive Affordances */
+a[href],
+button:not(:disabled):not([aria-disabled="true"]),
+[role="button"]:not([aria-disabled="true"]),
+[role="tab"],
+[role="menuitem"],
+select:not(:disabled),
+input[type="checkbox"]:not(:disabled),
+input[type="radio"]:not(:disabled),
+label[for] {
+  cursor: pointer;
+}
+button:disabled,
+[aria-disabled="true"],
+input:disabled,
+select:disabled {
+  cursor: not-allowed !important;
+  opacity: 0.5;
+}
+/* Consistent 150-200ms Transitions */
+.huna-transition,
+button,
+a,
+input,
+select,
+textarea {
+  transition-property: color, background-color, border-color, opacity, box-shadow, transform;
+  transition-duration: 180ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+button:active:not(:disabled),
+[role="button"]:active:not([aria-disabled="true"]) {
+  transform: scale(0.985);
+}
+/* Fade & Scale Modal / Dropdown Animations (200-300ms) */
+@keyframes hunaFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes hunaModalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+@keyframes hunaSlideRightIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes hunaSlideDownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes hunaSkeletonShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.huna-animate-fade {
+  animation: hunaFadeIn 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.huna-animate-modal {
+  animation: hunaModalIn 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.huna-animate-drawer {
+  animation: hunaSlideRightIn 280ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.huna-animate-dropdown {
+  animation: hunaSlideDownIn 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.huna-skeleton {
+  background: linear-gradient(90deg, var(--huna-secondary-container, #F3E6E8) 25%, var(--huna-background, #FAF6F2) 50%, var(--huna-secondary-container, #F3E6E8) 75%);
+  background-size: 200% 100%;
+  animation: hunaSkeletonShimmer 1.4s infinite linear;
+}
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,11 @@
+#price-min-input::-webkit-slider-thumb, #price-max-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  border: 2px solid var(--huna-primary, #965E6E);
+  cursor: pointer;
+}

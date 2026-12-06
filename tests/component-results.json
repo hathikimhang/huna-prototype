@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Mega menu hover and keyboard, category routing",
+    "status": "PASS"
+  },
+  {
+    "name": "Filter, clear, sort by price and pagination",
+    "status": "PASS"
+  },
+  {
+    "name": "Product gallery, zoom, size guide and tabs",
+    "status": "PASS"
+  },
+  {
+    "name": "Standalone mini-cart state uses shared quantities",
+    "status": "PASS"
+  },
+  {
+    "name": "Registration validation and success with mock account marker",
+    "status": "PASS"
+  },
+  {
+    "name": "Profile save and password-change mock validation",
+    "status": "PASS"
+  },
+  {
+    "name": "Address add, edit, default and delete persist without entered personal data",
+    "status": "PASS"
+  },
+  {
+    "name": "Contact validation, mock success and reset",
+    "status": "PASS"
+  },
+  {
+    "name": "Newsletter popup validation, mock subscription and close",
+    "status": "PASS"
+  },
+  {
+    "name": "Email OTP expired state and resend",
+    "status": "PASS"
+  },
+  {
+    "name": "Runtime errors during component tests",
+    "status": "PASS",
+    "errors": []
+  }
+]

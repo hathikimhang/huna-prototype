@@ -1,0 +1,9 @@
+
+> huna-fashion-jewelry-prototype@1.0.0 test:visual
+> node tests/visual.cjs
+
+01.01_trang_ch_default_desktop 0 pixels changed
+01.02_gi_i_thi_u_default_desktop 0 pixels changed
+03.01_ph_ng_th_o_full_design_desktop 0 pixels changed
+07.04_ch_nh_s_ch_mua_h_ng_default_desktop 0 pixels changed
+09.03_typography_quicksand_scale 0 pixels changed

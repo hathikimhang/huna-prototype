@@ -1,0 +1,11 @@
+@keyframes searchSlideDown {
+  from {
+    transform: translateY(-6px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.search-panel-animate {
+  animation: searchSlideDown 260ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}

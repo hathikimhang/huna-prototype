@@ -1,0 +1,500 @@
+[
+  {
+    "file": "pages/01-home-brand/home.html",
+    "before_sha256": "6cbd4b89544935fb1e72410c23ba3563f9da9f9305a2e40c685d4413c0477101",
+    "after_sha256": "6cbd4b89544935fb1e72410c23ba3563f9da9f9305a2e40c685d4413c0477101",
+    "unchanged": true
+  },
+  {
+    "file": "pages/01-home-brand/newsletter-popup.html",
+    "before_sha256": "e6abf0c624880ed37429c1b0380d85d35fe98ea281ef21bc8ffda6e0a51825de",
+    "after_sha256": "e6abf0c624880ed37429c1b0380d85d35fe98ea281ef21bc8ffda6e0a51825de",
+    "unchanged": true
+  },
+  {
+    "file": "pages/01-home-brand/about.html",
+    "before_sha256": "d576cc59c884c8a5fc94e5e5222d54a3a9d94adedfa0592573144b2eea169cb5",
+    "after_sha256": "d576cc59c884c8a5fc94e5e5222d54a3a9d94adedfa0592573144b2eea169cb5",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/clothing-list.html",
+    "before_sha256": "b493b38ae949b7e2187c5e3982edbf0d5b68c690fd45530cb7c392e9fe274373",
+    "after_sha256": "b493b38ae949b7e2187c5e3982edbf0d5b68c690fd45530cb7c392e9fe274373",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+    "before_sha256": "a5e2aec5f9bfe58fdc76019540bf567fb8860504d732bd61a85888612d0da074",
+    "after_sha256": "a5e2aec5f9bfe58fdc76019540bf567fb8860504d732bd61a85888612d0da074",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/jewelry-list.html",
+    "before_sha256": "d2404d29a34d02eb35f5c857364e566dc4817a4b7b439bb7101aff19fb447c61",
+    "after_sha256": "d2404d29a34d02eb35f5c857364e566dc4817a4b7b439bb7101aff19fb447c61",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+    "before_sha256": "5e4dee6007cd4e59249a6bc1b986de5510e6b5d8b6655de87eb484ebc3c5ddd9",
+    "after_sha256": "5e4dee6007cd4e59249a6bc1b986de5510e6b5d8b6655de87eb484ebc3c5ddd9",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/collection-list.html",
+    "before_sha256": "40975d0d4501d9ee4d9d0da0fec54ac3caf7142865d82ad63dc287a548a768eb",
+    "after_sha256": "40975d0d4501d9ee4d9d0da0fec54ac3caf7142865d82ad63dc287a548a768eb",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/collection-detail.html",
+    "before_sha256": "299a2b8a173efe9ce387765205fd453e56bf0d3ef9f5d582aa953ed67fd67a68",
+    "after_sha256": "299a2b8a173efe9ce387765205fd453e56bf0d3ef9f5d582aa953ed67fd67a68",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-care.html",
+    "before_sha256": "6340d3377a5d3d34cb163896b0e26af93b85ea1a5fcd254abb8307bf6f9182f6",
+    "after_sha256": "6340d3377a5d3d34cb163896b0e26af93b85ea1a5fcd254abb8307bf6f9182f6",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-clothing.html",
+    "before_sha256": "eb7e87f5c9e4d6a08e8b5df549a66a094e555517080e6f8e7f71daa295a5cf9d",
+    "after_sha256": "eb7e87f5c9e4d6a08e8b5df549a66a094e555517080e6f8e7f71daa295a5cf9d",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-shipping.html",
+    "before_sha256": "af2881cc5846a88400ef1eead6ef5e75cae4082e59b58b17dbea21397415bf05",
+    "after_sha256": "af2881cc5846a88400ef1eead6ef5e75cae4082e59b58b17dbea21397415bf05",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-reviews.html",
+    "before_sha256": "d4a659e27b1f5740e6601466ef0cff2ab7da18d8e5c455926e250fc01ebae5ea",
+    "after_sha256": "d4a659e27b1f5740e6601466ef0cff2ab7da18d8e5c455926e250fc01ebae5ea",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/product-detail-information.html",
+    "before_sha256": "4957d1aa663b17ee16a8d2a1e27bb78f2c6b5ea28b1f5cbb76ac375e98276bbd",
+    "after_sha256": "4957d1aa663b17ee16a8d2a1e27bb78f2c6b5ea28b1f5cbb76ac375e98276bbd",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/search-results-empty.html",
+    "before_sha256": "f9bc54d30aa7db14e576a417af21ff1ddeb860d7b741c19a1a436cbfabaa7caf",
+    "after_sha256": "f9bc54d30aa7db14e576a417af21ff1ddeb860d7b741c19a1a436cbfabaa7caf",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/search-results.html",
+    "before_sha256": "eed78bf48a8a52239decb4d8809867ae88674134a27ba6de89886a47242e2c51",
+    "after_sha256": "eed78bf48a8a52239decb4d8809867ae88674134a27ba6de89886a47242e2c51",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+    "before_sha256": "128a8120f84d40e9b8764ba3ec28bf31cf2836e8d032568dbe826ed8a1516e98",
+    "after_sha256": "128a8120f84d40e9b8764ba3ec28bf31cf2836e8d032568dbe826ed8a1516e98",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-closed.html",
+    "before_sha256": "b09b2128933e411a8775cd43002df24a3f601c12c58ec6699b998d8838f5e714",
+    "after_sha256": "b09b2128933e411a8775cd43002df24a3f601c12c58ec6699b998d8838f5e714",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-loading.html",
+    "before_sha256": "4da5a0529895a256f5c175c54fca5900f6dc3398d8057ed6e2ffdf8857826eb0",
+    "after_sha256": "4da5a0529895a256f5c175c54fca5900f6dc3398d8057ed6e2ffdf8857826eb0",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-multiple-results.html",
+    "before_sha256": "a408ca024a0b0a80165488ca1981101d6472f032246efa5833ed061df2669880",
+    "after_sha256": "a408ca024a0b0a80165488ca1981101d6472f032246efa5833ed061df2669880",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-no-results.html",
+    "before_sha256": "c9742172010991c207459fda7564ad36faaf838961e79971119363a3379108b1",
+    "after_sha256": "c9742172010991c207459fda7564ad36faaf838961e79971119363a3379108b1",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-one-result.html",
+    "before_sha256": "9b8e27a681474eb30c5adbf6aea720755733de17ca989e24d06f891ab90f93d5",
+    "after_sha256": "9b8e27a681474eb30c5adbf6aea720755733de17ca989e24d06f891ab90f93d5",
+    "unchanged": true
+  },
+  {
+    "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+    "before_sha256": "de137c0814a38868559cc0606a602a3cc1dc511ae0b25c26861a27533a5ea162",
+    "after_sha256": "de137c0814a38868559cc0606a602a3cc1dc511ae0b25c26861a27533a5ea162",
+    "unchanged": true
+  },
+  {
+    "file": "pages/03-virtual-tryon/try-on-clothing.html",
+    "before_sha256": "4dd5296864c44fb90fb834591eb4dfc89173383622ae99df255846f253215b24",
+    "after_sha256": "4dd5296864c44fb90fb834591eb4dfc89173383622ae99df255846f253215b24",
+    "unchanged": true
+  },
+  {
+    "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+    "before_sha256": "032f2fb4f67c217be821cee95ca13691cf44fa06bcc8445c18ce1940322a9fa8",
+    "after_sha256": "032f2fb4f67c217be821cee95ca13691cf44fa06bcc8445c18ce1940322a9fa8",
+    "unchanged": true
+  },
+  {
+    "file": "pages/03-virtual-tryon/try-on-guide.html",
+    "before_sha256": "f873dd9c9a8f8ed4e661613e2614babd1f1a7596c422b3f10df53e8ef9db2624",
+    "after_sha256": "f873dd9c9a8f8ed4e661613e2614babd1f1a7596c422b3f10df53e8ef9db2624",
+    "unchanged": true
+  },
+  {
+    "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+    "before_sha256": "75c95bc7bc485562205b87c6ca9a5b910da909502c45dd370ecf607501f0365d",
+    "after_sha256": "75c95bc7bc485562205b87c6ca9a5b910da909502c45dd370ecf607501f0365d",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/wishlist-empty.html",
+    "before_sha256": "39c52a212187246a1988681e89f228c6ef6fc8fdb5d1489c7d232a14960542be",
+    "after_sha256": "39c52a212187246a1988681e89f228c6ef6fc8fdb5d1489c7d232a14960542be",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/wishlist.html",
+    "before_sha256": "fe51066dfbeaf7b80a48a53c9fa81fb1451f9b97487a7d87425287798debc8ef",
+    "after_sha256": "fe51066dfbeaf7b80a48a53c9fa81fb1451f9b97487a7d87425287798debc8ef",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+    "before_sha256": "e9c066c841b01f20264787938eb9b2e082434ebf72e118fb50cb69abba7e260e",
+    "after_sha256": "e9c066c841b01f20264787938eb9b2e082434ebf72e118fb50cb69abba7e260e",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/shopping-cart.html",
+    "before_sha256": "a09ad1ff25d67111378d515a42a88377f131faa19fdbfee0dc103e0f51d021c7",
+    "after_sha256": "a09ad1ff25d67111378d515a42a88377f131faa19fdbfee0dc103e0f51d021c7",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+    "before_sha256": "42a23baa6321a438cc77c57b0634a8677760e63fba6617d6861dcd38029e8a5a",
+    "after_sha256": "42a23baa6321a438cc77c57b0634a8677760e63fba6617d6861dcd38029e8a5a",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+    "before_sha256": "25e74e32cfe56b0655dd94888236d8a48d1648022f28ff739217a4cc0fe9da0f",
+    "after_sha256": "25e74e32cfe56b0655dd94888236d8a48d1648022f28ff739217a4cc0fe9da0f",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/checkout.html",
+    "before_sha256": "c1b2ab348b83012ee938fb4dbf0dbb24dd767820cf6a55b911ac3ce88c9e0ac4",
+    "after_sha256": "c1b2ab348b83012ee938fb4dbf0dbb24dd767820cf6a55b911ac3ce88c9e0ac4",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/order-success.html",
+    "before_sha256": "2be1bc6ec91a8217e4088458ffb6c38b5bb86353f0b4fd45327b842347c5fc70",
+    "after_sha256": "2be1bc6ec91a8217e4088458ffb6c38b5bb86353f0b4fd45327b842347c5fc70",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/guest-order-expired.html",
+    "before_sha256": "ef4ca85ad3682d07e9edd44bebb10048f596d526d41bad03431c533edf28ae69",
+    "after_sha256": "ef4ca85ad3682d07e9edd44bebb10048f596d526d41bad03431c533edf28ae69",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+    "before_sha256": "14295b687bb2e443cd6ef9f2b6fa02e81bcaa453809a9008ca1ca9da68c232c4",
+    "after_sha256": "14295b687bb2e443cd6ef9f2b6fa02e81bcaa453809a9008ca1ca9da68c232c4",
+    "unchanged": true
+  },
+  {
+    "file": "pages/04-shopping-checkout/guest-order-detail.html",
+    "before_sha256": "e3f81be48c35f4b0e22942f360d1a829532e2d4cb8c2416d9a1f794fcdf18672",
+    "after_sha256": "e3f81be48c35f4b0e22942f360d1a829532e2d4cb8c2416d9a1f794fcdf18672",
+    "unchanged": true
+  },
+  {
+    "file": "pages/05-authentication/login.html",
+    "before_sha256": "219009efdde428b65ea79d03a9b334aa09b4d9b3cb703c8140e1a114c0e83673",
+    "after_sha256": "219009efdde428b65ea79d03a9b334aa09b4d9b3cb703c8140e1a114c0e83673",
+    "unchanged": true
+  },
+  {
+    "file": "pages/05-authentication/register.html",
+    "before_sha256": "8aa749c552446c31ccdfb8389a4f76900036a8379fdcc40dbaeb37ac3cef590e",
+    "after_sha256": "8aa749c552446c31ccdfb8389a4f76900036a8379fdcc40dbaeb37ac3cef590e",
+    "unchanged": true
+  },
+  {
+    "file": "pages/05-authentication/forgot-password.html",
+    "before_sha256": "bb189c64ea411d63b44123a908b1d22d75dc9f273eb0eb0aeadac5d295f0edf2",
+    "after_sha256": "bb189c64ea411d63b44123a908b1d22d75dc9f273eb0eb0aeadac5d295f0edf2",
+    "unchanged": true
+  },
+  {
+    "file": "pages/05-authentication/email-otp.html",
+    "before_sha256": "d7f9ee311597c8b74b97a2b3ce9e044076e45d2f5aee36a80cfbab6abe7ba4e2",
+    "after_sha256": "d7f9ee311597c8b74b97a2b3ce9e044076e45d2f5aee36a80cfbab6abe7ba4e2",
+    "unchanged": true
+  },
+  {
+    "file": "pages/05-authentication/email-otp-expired.html",
+    "before_sha256": "b767fb8afe39c30d74d781a14a3b23b6ba23adc37604147b600ade659178ce3d",
+    "after_sha256": "b767fb8afe39c30d74d781a14a3b23b6ba23adc37604147b600ade659178ce3d",
+    "unchanged": true
+  },
+  {
+    "file": "pages/05-authentication/email-otp-invalid.html",
+    "before_sha256": "939d32718803a9b387fd799fa109089de39332614acce0068b34fdf6468f620c",
+    "after_sha256": "939d32718803a9b387fd799fa109089de39332614acce0068b34fdf6468f620c",
+    "unchanged": true
+  },
+  {
+    "file": "pages/05-authentication/email-otp-resend.html",
+    "before_sha256": "2c07f5a1fb6e475ab00ead5eaa4fa2a9d79d0abecbbcd646eff194b58feb261b",
+    "after_sha256": "2c07f5a1fb6e475ab00ead5eaa4fa2a9d79d0abecbbcd646eff194b58feb261b",
+    "unchanged": true
+  },
+  {
+    "file": "pages/05-authentication/reset-password.html",
+    "before_sha256": "17d13a7458ddbf6a82bb1b13562a9875937c82b92d23e72d0a82838d4fcd1792",
+    "after_sha256": "17d13a7458ddbf6a82bb1b13562a9875937c82b92d23e72d0a82838d4fcd1792",
+    "unchanged": true
+  },
+  {
+    "file": "pages/05-authentication/reset-password-success.html",
+    "before_sha256": "ebfe78e0d1807dd51c422514acb229a6a1a22c7bee698964e60b2d6a4222e8a6",
+    "after_sha256": "ebfe78e0d1807dd51c422514acb229a6a1a22c7bee698964e60b2d6a4222e8a6",
+    "unchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-overview.html",
+    "before_sha256": "6b9adf1b1dcb630e429102b5c70e42170b8552612a8e50717e48ed083a6e4c44",
+    "after_sha256": "6b9adf1b1dcb630e429102b5c70e42170b8552612a8e50717e48ed083a6e4c44",
+    "unchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-profile.html",
+    "before_sha256": "e40dce207c6219bbc3790e55609c581e1d7b5fd9620467c70c71f4436f0233ae",
+    "after_sha256": "e40dce207c6219bbc3790e55609c581e1d7b5fd9620467c70c71f4436f0233ae",
+    "unchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-orders.html",
+    "before_sha256": "589d3e998f11ae1639e7a65c66288e83028fb9fca252df7063a5f91649b69422",
+    "after_sha256": "589d3e998f11ae1639e7a65c66288e83028fb9fca252df7063a5f91649b69422",
+    "unchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-order-detail.html",
+    "before_sha256": "de436627efae902e70d2851e362002b5f968f57d91d3e6caac9add285e7ea222",
+    "after_sha256": "de436627efae902e70d2851e362002b5f968f57d91d3e6caac9add285e7ea222",
+    "unchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-addresses.html",
+    "before_sha256": "c6cdd43888016d35634f7b6c242380d0a743f8c49f8539cb3e53c82cdfdb8a36",
+    "after_sha256": "c6cdd43888016d35634f7b6c242380d0a743f8c49f8539cb3e53c82cdfdb8a36",
+    "unchanged": true
+  },
+  {
+    "file": "pages/06-my-account/account-password.html",
+    "before_sha256": "473ce42ba0964d3014b25ec01602ada05463030422d8f35b651b6a04d208a573",
+    "after_sha256": "473ce42ba0964d3014b25ec01602ada05463030422d8f35b651b6a04d208a573",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/news-list.html",
+    "before_sha256": "12b705e52e9bd9086d69df176f3a544a343da1fe8bd6b099d0b43aba6ba8be83",
+    "after_sha256": "12b705e52e9bd9086d69df176f3a544a343da1fe8bd6b099d0b43aba6ba8be83",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/blog-post.html",
+    "before_sha256": "82e9d6def3c4b7fe1932050891f60ceb783a2c83651e5543cf9f41ee9c80e624",
+    "after_sha256": "82e9d6def3c4b7fe1932050891f60ceb783a2c83651e5543cf9f41ee9c80e624",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-default.html",
+    "before_sha256": "8357a8bc14d48fe4b6435651e2e9ca53d6917f1073c8219a28805028b4b774a7",
+    "after_sha256": "8357a8bc14d48fe4b6435651e2e9ca53d6917f1073c8219a28805028b4b774a7",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-error.html",
+    "before_sha256": "409438c6d9d21775da4fe00b4ea16671e15c269302fd6363c9047bf1433246c8",
+    "after_sha256": "409438c6d9d21775da4fe00b4ea16671e15c269302fd6363c9047bf1433246c8",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-submitting.html",
+    "before_sha256": "e998a4148593f5af853d11db83f19e0aff9a11df8c0f35df99bbe4beeb038d83",
+    "after_sha256": "e998a4148593f5af853d11db83f19e0aff9a11df8c0f35df99bbe4beeb038d83",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-success.html",
+    "before_sha256": "da3f6d05a554c97340a7436ead8d822671464f824aa14977255e2385d27028e7",
+    "after_sha256": "da3f6d05a554c97340a7436ead8d822671464f824aa14977255e2385d27028e7",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact-form-validation-error.html",
+    "before_sha256": "dc2cf2fa2f75ff7f3320f8a0ee4459a2b074b0adc3e38334cecb3135b7ed50e1",
+    "after_sha256": "dc2cf2fa2f75ff7f3320f8a0ee4459a2b074b0adc3e38334cecb3135b7ed50e1",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/contact.html",
+    "before_sha256": "57efff4d9e92de47ad08b66aea932957af7717041a42f64f6417b87aef885fe3",
+    "after_sha256": "57efff4d9e92de47ad08b66aea932957af7717041a42f64f6417b87aef885fe3",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/shopping-policy.html",
+    "before_sha256": "46d56c1c2410d69d6fb65a34838a6ce1ccac418f8059e0c99115179266ef42d2",
+    "after_sha256": "46d56c1c2410d69d6fb65a34838a6ce1ccac418f8059e0c99115179266ef42d2",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/return-policy.html",
+    "before_sha256": "b54331d2270807842097dc8e3263018bc5badd8a506c420b1cd885e98911e56d",
+    "after_sha256": "b54331d2270807842097dc8e3263018bc5badd8a506c420b1cd885e98911e56d",
+    "unchanged": true
+  },
+  {
+    "file": "pages/07-blog-support/privacy-policy.html",
+    "before_sha256": "c764ae23f0f8636e4a83b179a7d966476308fb0cc07b95f802a9bdd946d89077",
+    "after_sha256": "c764ae23f0f8636e4a83b179a7d966476308fb0cc07b95f802a9bdd946d89077",
+    "unchanged": true
+  },
+  {
+    "file": "pages/08-system-states/not-found.html",
+    "before_sha256": "96c7f3c3e43b496caacbda0fb766ebfefef81439c594b0f9600b3cb5b0378373",
+    "after_sha256": "96c7f3c3e43b496caacbda0fb766ebfefef81439c594b0f9600b3cb5b0378373",
+    "unchanged": true
+  },
+  {
+    "file": "design-system/brand-identity.html",
+    "before_sha256": "a211ec4c8868c9226d3aeaff5bd5775fca4ab3802829f82d5da04368e7fb467e",
+    "after_sha256": "a211ec4c8868c9226d3aeaff5bd5775fca4ab3802829f82d5da04368e7fb467e",
+    "unchanged": true
+  },
+  {
+    "file": "design-system/typography-quicksand.html",
+    "before_sha256": "453e7bfdc9589a2e349dbc2ef81f866ecf6cb09fda9a6f56ce4e8deb0992a919",
+    "after_sha256": "453e7bfdc9589a2e349dbc2ef81f866ecf6cb09fda9a6f56ce4e8deb0992a919",
+    "unchanged": true
+  },
+  {
+    "file": "design-system/button-system.html",
+    "before_sha256": "f3c7dcdb9a0bf0bd852ea91dd045c14633084e42774c543bcb3a86d5eb9b9e36",
+    "after_sha256": "f3c7dcdb9a0bf0bd852ea91dd045c14633084e42774c543bcb3a86d5eb9b9e36",
+    "unchanged": true
+  },
+  {
+    "file": "design-system/form-components.html",
+    "before_sha256": "ab42713041fa1b0307dfc76c5d86663b34d15f3f3178ee267cf99dffd20dc827",
+    "after_sha256": "ab42713041fa1b0307dfc76c5d86663b34d15f3f3178ee267cf99dffd20dc827",
+    "unchanged": true
+  },
+  {
+    "file": "design-system/content-cards.html",
+    "before_sha256": "c91504a3613a760aa23a88a4e33dd4ba897150995b763e77a45d724fa58df2ce",
+    "after_sha256": "c91504a3613a760aa23a88a4e33dd4ba897150995b763e77a45d724fa58df2ce",
+    "unchanged": true
+  },
+  {
+    "file": "design-system/status-badges.html",
+    "before_sha256": "1a958e2688ebf4f3667f93540b5964ab9dffd5cda1a201814388e57e4b005d01",
+    "after_sha256": "1a958e2688ebf4f3667f93540b5964ab9dffd5cda1a201814388e57e4b005d01",
+    "unchanged": true
+  },
+  {
+    "file": "design-system/global-navigation.html",
+    "before_sha256": "674918cb429e0a3d62fd0361bab1e732333e9a86b6e807ffd4c3aa3226ab8178",
+    "after_sha256": "674918cb429e0a3d62fd0361bab1e732333e9a86b6e807ffd4c3aa3226ab8178",
+    "unchanged": true
+  },
+  {
+    "file": "assets/js/account-orders.js",
+    "before_sha256": "15736d68c6143f74e0069190afd00a17c387dc9eba5a6c720220fed9e02dc99c",
+    "after_sha256": "15736d68c6143f74e0069190afd00a17c387dc9eba5a6c720220fed9e02dc99c",
+    "unchanged": true
+  },
+  {
+    "file": "assets/js/interactions.js",
+    "before_sha256": "1bc96cf47564004c17a01f6d410093da7ff3f1b5c33c92ba00c8dd9556c5e878",
+    "after_sha256": "1bc96cf47564004c17a01f6d410093da7ff3f1b5c33c92ba00c8dd9556c5e878",
+    "unchanged": true
+  },
+  {
+    "file": "assets/js/prototype-engine.js",
+    "before_sha256": "bf21702a00c9b99c7423f531b7c022dbfa1b886f95ee987512f889c98134de78",
+    "after_sha256": "bf21702a00c9b99c7423f531b7c022dbfa1b886f95ee987512f889c98134de78",
+    "unchanged": true
+  },
+  {
+    "file": "assets/js/router.js",
+    "before_sha256": "3d4ea8c99a1303bf6261e89104e6b463f29f55c248bffe28b05b065540edc80e",
+    "after_sha256": "3d4ea8c99a1303bf6261e89104e6b463f29f55c248bffe28b05b065540edc80e",
+    "unchanged": true
+  },
+  {
+    "file": "assets/js/shop-navigation.js",
+    "before_sha256": "79962edee8b95b6f6117876de91b178a781fd0a4582c780874ad950c8748507f",
+    "after_sha256": "79962edee8b95b6f6117876de91b178a781fd0a4582c780874ad950c8748507f",
+    "unchanged": true
+  },
+  {
+    "file": "assets/js/ui-states.js",
+    "before_sha256": "c106ee29b9625383c9686c6d0a3959b1e9cff3358167e3df96a2620abc3ee19a",
+    "after_sha256": "c106ee29b9625383c9686c6d0a3959b1e9cff3358167e3df96a2620abc3ee19a",
+    "unchanged": true
+  },
+  {
+    "file": "assets/vendor/1dd2a1e6f859e207.css",
+    "before_sha256": "e04f632fc45151abcf073c51eecbd6e9dfa1f605bbe0ca7bdafe05d6cc9369ee",
+    "after_sha256": "e04f632fc45151abcf073c51eecbd6e9dfa1f605bbe0ca7bdafe05d6cc9369ee",
+    "unchanged": true
+  },
+  {
+    "file": "assets/vendor/92b7bd48bb54cf80.css",
+    "before_sha256": "5ff969fc960b1a33a085c1e57a1e81e6e166d9af09443f406e08012a40ccc49a",
+    "after_sha256": "5ff969fc960b1a33a085c1e57a1e81e6e166d9af09443f406e08012a40ccc49a",
+    "unchanged": true
+  },
+  {
+    "file": "archive/try-on-landing-full.html",
+    "before_sha256": "a1dab0ae3889bbe3ceea173406b7b9193a72a761aba46be1fd391318ba158c4f",
+    "after_sha256": "a1dab0ae3889bbe3ceea173406b7b9193a72a761aba46be1fd391318ba158c4f",
+    "unchanged": true
+  },
+  {
+    "file": "archive/try-on-landing-mvp.html",
+    "before_sha256": "8219546e9a890d53d20147beac0a7f324d7a02798149a36984d32cbab43a8117",
+    "after_sha256": "8219546e9a890d53d20147beac0a7f324d7a02798149a36984d32cbab43a8117",
+    "unchanged": true
+  },
+  {
+    "file": "index.html",
+    "before_sha256": "572bb693a25fb3c6014447406023d1fc749ab2cf8d31d2796d3246cdb74b6d1b",
+    "after_sha256": "572bb693a25fb3c6014447406023d1fc749ab2cf8d31d2796d3246cdb74b6d1b",
+    "unchanged": true
+  }
+]

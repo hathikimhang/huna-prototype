@@ -1,0 +1,12 @@
+PASS Homepage entry point, query preserved, header/footer routing
+PASS Header search loading, results, Enter and result product identity
+PASS Homepage wishlist one click and persistence
+PASS Homepage cart adds once; mini cart opens/closes without scroll loss
+PASS Product card detail identity, variant, qty, cart and wishlist
+PASS Wishlist add-to-cart keeps wishlist, remove persists
+PASS Cart quantity and selected items persist through reload
+PASS Guest checkout only selected items, success, order detail and leftover cart
+PASS Email OTP invalid, valid, reset password success
+PASS Login, account dropdown and logout synchronize state
+PASS Virtual Try-On guest sample processing result tabs error retry and cart
+PASS Reset demo clears shared and session order/auth state

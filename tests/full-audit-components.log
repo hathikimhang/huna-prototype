@@ -1,0 +1,16 @@
+PASS Mega menu hover and keyboard, category routing
+PASS Filter, clear, sort by price and pagination
+PASS Product gallery, zoom, size guide and tabs
+PASS Standalone mini-cart state uses shared quantities
+PASS Registration validation and success with mock account marker
+FAIL Profile save and password-change mock validation locator.fill: Timeout 8000ms exceeded.
+Call log:
+[2m  - waiting for locator('#prof-name')[22m
+
+FAIL Address add, edit, default and delete persist without entered personal data locator.click: Timeout 8000ms exceeded.
+Call log:
+[2m  - waiting for locator('#toggle-new-address-btn')[22m
+
+PASS Contact validation, mock success and reset
+PASS Newsletter popup validation, mock subscription and close
+PASS Email OTP expired state and resend

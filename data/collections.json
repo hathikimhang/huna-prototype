@@ -1,0 +1,30 @@
+{
+  "summer": {
+    "name": "Bộ Sưu Tập Hè Tối Giản",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrC8nzNfR-FpBUGttVIJlSKwllAuYp9btlk6bwEro7VALe402wJ14Lq2GMweLUGszio8EYkp98Wizt_7hFdA9uBTurrdCvnZy72hAg_lji0jXgrIXUtl4-NF18v1KTAlSHqLTzlrATdOZ3ofAhOv_3m6nImQfoDEOA6x-kwAgUhBJvfwYvQZfA8E8_OBM_cF3d2rNKNKm-z2ZaEB8much1GklYpIPvEJn0NkO250B1rjB_RpCxa70AgGRSfKjA6aXA"
+  },
+  "studio": {
+    "name": "Bộ Sưu Tập Studio",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrCO_ffQSMlDAI3OaV6FpGvfGa5NrD8cPvSi-BDOyqLPUc5ojuK19IHgQZU91nBP1f_FFuWem81Vti884cCSa8O8Es2u6hDtPMg3fjnoAyfK73Lc8qUfXkOmBrSN-OGb1MX2KrBo1vnxUVvNOO5ZVuj_FlxuTUAe-5Cc2bV9b76ZoWOTtcYflpPQCQSlnWZV-dHJf2oy3yKUvvS2ALXdgF-GW8s0hlkFko77OrMr5Kyeb0S4750ZcI7Z4p49PJntHA"
+  },
+  "atelier": {
+    "name": "Bộ Sưu Tập Atelier",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrAmh7R7EQGLvbqE_0knfEmyx4aEmyaZhZGkZlbJquaLoeyeBo-MeAjrovP-S18amohxThnKMWUiWG4SALF4j0deMfIs3UssJ6mS1r7FZXtSl-A64Z1tkl0vao_ciQbIktrOns28aHocIo7fIxCwQr-lkDHS3aLgjB3pnh3MZi0q6aB1b4wK44B2r8V-IJp_uQNGXC0F1UDgkRP_mEsPGIGKGd9KXODiAUSm7D6UgZXf7vQNy0iTR1kv2f-4DJmQq9g"
+  },
+  "pearl": {
+    "name": "Ngọc Trai &amp; Lụa",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrDXPHDPUQVNXhcKUDbJz80M43AdvffsYk4UqHnSgCSfztBeFp2p72OIuFXYIPOb9dOcvdz4xMeBXxkJTH-VCaBONr_MZgSJlqlUQeU6-dmBiYdU9U2WD3tGxQnxJ2T1BSIk1yusXQEi344itstu7flhHEx7Z1yKAwPVZPaQKEDEv7pQA-X5IfVfMf59Dtj_7zaz6Z2bptKCoMFFVcgJDQDnTxy0YiuyX6OhCYmiH_pJ-FOlRgRwEz6x4wxH1gnR"
+  },
+  "heritage": {
+    "name": "Di Sản Vàng 18K",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrBkQ1ZStivULMaw7-vzRwL6vGR3d1ACjFNtMFLA8c37g57E0jT65nueUEGcFkRdMy_ro9cBc_9FV9rIGupg6k9EF2Ru2WgnQ72VsVPGq6wIDQeSSx0DWdeidKklcYrsF-bukoUzFXRau3vd_Nkgh-EpZtFOb-2xvW3uvbQmod4JDp9NGbaRnSYN9SPCY4QcUgwH5sMB9ttN96K3Hdahi_6MT72VcvZiBq3kG_1uoPy9fK79wlq3x99K2adnvRpHeSzo"
+  },
+  "unisex": {
+    "name": "Tối Giản Unisex",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrAUc2iT31-MJD0kLZmwZF8WlBYJx9gIFOICm4FqvR3tHmssaJGFLmXaTlaZQLQxM2zfAPex3E91PeLqS0BetlGeFLNZs4mEsCfntzBBdgMhyZwLOJYwrgtDpAIM7r52loAVCbL2WKNSTmrl2h3dd_lkJrnHdKfHeUkfHRwYtGnLOZc96s7Ah-69rRwx8njfElEUZurS_g_ogfvxE8L0pWwSbadHoZO79Ep3JJPQg7R9xSZvIYbb5mh1mpZxI0bh"
+  },
+  "evening": {
+    "name": "Dạ Tiệc Champagne",
+    "image": "https://lh3.googleusercontent.com/aida/ALJJyrCLK4aWIsFPfXBjZmwQYc5qhM4FtTb3ryDkaAQ5T5xARZcxB_ZdU9le2MzFofHfIpnxD9KaekHkRPYyO2g-VL2GgioFdf9xprtYygY12r9_kS8KL6dF-knUfXcvDyy04ulxeUoFc_ANuN9XzVG_4fq7FJRHGUKnQ8nQZhqrmC5HFnDOpGt3u-bOI3Lcm239xG7v8nQwkR8Iv_DgCA0KgoHJw1NkIENdLgFyiXCPX2ttybWry8GBfpy3MXDx4b_HROw"
+  }
+}

@@ -1,0 +1,114 @@
+
+> huna-fashion-jewelry-prototype@1.0.0 test
+> python3 tools/build.py && node tools/check.cjs && node tests/crawl.cjs && node tests/flows.cjs && node tests/components.cjs && node tests/edge-cases.cjs
+
+Built 74 screens into /Users/hathikimhang/Downloads/stitch_mira_luxury_fashion_interface/dist
+{
+  "scripts": 137,
+  "missing": []
+}
+01.01_trang_ch_default_desktop/code.html OK 
+01.01_trang_ch_newsletter_popup_desktop/code.html OK 
+01.02_gi_i_thi_u_default_desktop/code.html OK 
+02.01_danh_s_ch_trang_ph_c_default_desktop/code.html OK 
+02.01_danh_s_ch_trang_ph_c_filter_applied_desktop/code.html OK 
+02.03_danh_s_ch_trang_s_c_default_desktop/code.html OK 
+02.03_danh_s_ch_trang_s_c_filter_applied_desktop/code.html OK 
+02.05_danh_s_ch_b_s_u_t_p_default_desktop/code.html OK 
+02.06_chi_ti_t_b_s_u_t_p_default_desktop/code.html OK 
+02.07_chi_ti_t_s_n_ph_m_ch_t_li_u_b_o_qu_n_desktop/code.html OK 
+02.07_chi_ti_t_s_n_ph_m_default_desktop/code.html OK 
+02.07_chi_ti_t_s_n_ph_m_giao_h_ng_i_tr_desktop/code.html OK 
+02.07_chi_ti_t_s_n_ph_m_nh_gi_s_n_ph_m_desktop/code.html OK 
+02.07_chi_ti_t_s_n_ph_m_th_ng_tin_chi_ti_t_desktop/code.html OK 
+02.08_k_t_qu_t_m_ki_m_empty_desktop/code.html OK 
+02.08_k_t_qu_t_m_ki_m_filled_desktop/code.html OK 
+02.08_k_t_qu_t_m_ki_m_filtered_empty_desktop/code.html OK 
+02.08_t_m_ki_m_header_closed_desktop/code.html OK 
+02.08_t_m_ki_m_header_loading_desktop/code.html OK 
+02.08_t_m_ki_m_header_multiple_product_results_desktop/code.html OK 
+02.08_t_m_ki_m_header_no_results_desktop/code.html OK 
+02.08_t_m_ki_m_header_one_product_result_desktop/code.html OK 
+02.08_t_m_ki_m_header_suggested_keywords_desktop/code.html OK 
+03.01_ph_ng_th_o_full_design_desktop/code.html OK 
+03.01_ph_ng_th_o_mvp_desktop/code.html OK 
+03.04_h_ng_d_n_s_d_ng_full_design_desktop/code.html OK 
+03.04_h_ng_d_n_s_d_ng_mvp_desktop/code.html OK 
+04.01_s_n_ph_m_y_u_th_ch_empty_desktop/code.html OK 
+04.01_s_n_ph_m_y_u_th_ch_filled_desktop/code.html OK 
+04.02_gi_h_ng_empty_desktop/code.html OK 
+04.02_gi_h_ng_filled_desktop/code.html OK 
+04.02_gi_h_ng_nhanh_mini_cart_empty_desktop/code.html OK 
+04.02_gi_h_ng_nhanh_mini_cart_filled_desktop/code.html OK 
+04.03_thanh_to_n_default_desktop/code.html OK 
+04.04_t_h_ng_th_nh_c_ng_default_desktop/code.html OK 
+04.07_xem_n_h_ng_d_nh_cho_guest_access_expired_desktop/code.html OK 
+04.07_xem_n_h_ng_d_nh_cho_guest_invalid_access_desktop/code.html OK 
+04.07_xem_n_h_ng_d_nh_cho_guest_valid_access_desktop/code.html OK 
+05.01_ng_nh_p_default_desktop/code.html OK 
+05.02_ng_k_default_desktop/code.html OK 
+05.03_qu_n_m_t_kh_u_default_desktop/code.html OK 
+05.04_x_c_th_c_email_otp_default_desktop/code.html OK 
+05.04_x_c_th_c_email_otp_expired_otp_desktop/code.html OK 
+05.04_x_c_th_c_email_otp_invalid_otp_desktop/code.html OK 
+05.04_x_c_th_c_email_otp_resend_otp_desktop/code.html OK 
+05.05_t_l_i_m_t_kh_u_default_desktop/code.html OK 
+05.06_t_l_i_m_t_kh_u_th_nh_c_ng_success_desktop/code.html OK 
+06.01_t_ng_quan_t_i_kho_n_default_desktop/code.html OK 
+06.02_th_ng_tin_c_nh_n_default_desktop/code.html OK 
+06.03_danh_s_ch_n_h_ng_filled_desktop/code.html OK 
+06.04_chi_ti_t_n_h_ng_default_desktop/code.html OK 
+06.05_qu_n_l_a_ch_filled_desktop/code.html OK 
+06.08_i_m_t_kh_u_default_desktop/code.html OK 
+07.01_danh_s_ch_tin_t_c_default_desktop/code.html OK 
+07.02_chi_ti_t_b_i_vi_t_default_desktop/code.html OK 
+07.03_li_n_h_contact_form_default_desktop/code.html OK 
+07.03_li_n_h_contact_form_error_desktop/code.html OK 
+07.03_li_n_h_contact_form_submitting_desktop/code.html OK 
+07.03_li_n_h_contact_form_success_desktop/code.html OK 
+07.03_li_n_h_contact_form_validation_error_desktop/code.html OK 
+07.03_li_n_h_default_desktop/code.html OK 
+07.04_ch_nh_s_ch_mua_h_ng_default_desktop/code.html OK 
+07.05_ch_nh_s_ch_i_tr_default_desktop/code.html OK 
+07.06_ch_nh_s_ch_b_o_m_t_default_desktop/code.html OK 
+08.01_404_not_found_default_desktop/code.html OK 
+09.01_brand_identity_logo_favicon/code.html OK 
+09.03_typography_quicksand_scale/code.html OK 
+09.05_button_system_variants_states/code.html OK 
+09.06_form_components_input_fields/code.html OK 
+09.07_content_components_cards/code.html OK 
+09.07_content_components_status_badges/code.html OK 
+09.08_global_navigation_page_title_banner/code.html OK 
+b_10.01_archive_ph_ng_th_o_landing_full_desktop/code.html OK 
+b_10.02_archive_ph_ng_th_o_landing_mvp_desktop/code.html OK 
+PASS Homepage entry point, query preserved, header/footer routing
+PASS Header search loading, results, Enter and result product identity
+PASS Homepage wishlist one click and persistence
+PASS Homepage cart adds once; mini cart opens/closes without scroll loss
+PASS Product card detail identity, variant, qty, cart and wishlist
+PASS Wishlist add-to-cart keeps wishlist, remove persists
+PASS Cart quantity and selected items persist through reload
+PASS Guest checkout only selected items, success, order detail and leftover cart
+PASS Email OTP invalid, valid, reset password success
+PASS Login, account dropdown and logout synchronize state
+PASS Virtual Try-On guest sample processing result tabs error retry and cart
+PASS Reset demo clears shared and session order/auth state
+PASS Mega menu hover and keyboard, category routing
+PASS Filter, clear, sort by price and pagination
+PASS Product gallery, zoom, size guide and tabs
+PASS Standalone mini-cart state uses shared quantities
+PASS Registration validation and success with mock account marker
+PASS Profile save and password-change mock validation
+PASS Address add, edit, default and delete persist without entered personal data
+PASS Contact validation, mock success and reset
+PASS Newsletter popup validation, mock subscription and close
+PASS Email OTP expired state and resend
+PASS Static subdirectory deployment entry and router preserve query
+PASS Corrupt LocalStorage recovers to defaults
+PASS Shared state across tabs remains stable without reload loop
+PASS Global confirmation cancel and confirm, account state
+PASS Search empty result and Escape close
+PASS Try-on upload previews local file, cascading selects and mock camera
+PASS Jewelry product identity, sizes, gallery and unchanged clothing navigation
+PASS Cart coupon persists into checkout with correct discount
+PASS Cart empty and checkout with no selected items

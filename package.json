@@ -1,0 +1,19 @@
+{
+  "name": "huna-fashion-jewelry-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Google Stitch prototype; no backend or real transactions",
+  "scripts": {
+    "start": "python3 tools/serve.py",
+    "build": "python3 tools/build.py",
+    "test": "python3 tools/build.py && node tools/check.cjs && node tests/crawl.cjs && node tests/flows.cjs && node tests/components.cjs && node tests/edge-cases.cjs",
+    "test:visual": "node tests/visual.cjs",
+    "format:check": "npx prettier --check index.html \"pages/**/*.html\" \"design-system/**/*.html\" \"assets/js/**/*.js\"",
+    "format": "npx prettier --write index.html \"pages/**/*.html\" \"design-system/**/*.html\" \"assets/js/**/*.js\""
+  },
+  "devDependencies": {
+    "pixelmatch": "8.0.0",
+    "playwright": "1.65.2",
+    "pngjs": "7.0.0"
+  }
+}

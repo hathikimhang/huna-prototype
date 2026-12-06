@@ -1,0 +1,9 @@
+
+> huna-fashion-jewelry-prototype@1.0.0 test:visual
+> node tests/visual.cjs
+
+pages/01-home-brand/home.html 0 pixels changed
+pages/01-home-brand/about.html 0 pixels changed
+pages/03-virtual-tryon/try-on-clothing.html 0 pixels changed
+pages/07-blog-support/shopping-policy.html 0 pixels changed
+design-system/typography-quicksand.html 0 pixels changed

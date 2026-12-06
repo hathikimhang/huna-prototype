@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Collection summer opens its own identity then product detail",
+    "status": "PASS"
+  },
+  {
+    "name": "Product detail selects exact item in MVP studio",
+    "status": "PASS"
+  },
+  {
+    "name": "Guest account route displays login and lookup recovery",
+    "status": "PASS"
+  },
+  {
+    "name": "Unknown guest order recovers to lookup",
+    "status": "PASS"
+  }
+]

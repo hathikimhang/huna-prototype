@@ -1,0 +1,32 @@
+/* Huna shared design tokens and icon baseline. */
+:root {
+  --huna-primary: #965E6E;
+  --huna-primary-container: #7D4858;
+  --huna-accent: #C68E9B;
+  --huna-background: #FAF6F2;
+  --huna-on-background: #382C32;
+  --huna-outline-variant: #E5DCE0;
+  --huna-secondary-container: #F3E6E8;
+  --huna-primary-soft: #F8EFF1;
+}
+.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+/* Default weight for outline symbols used throughout the site. */
+.material-symbols-outlined[aria-hidden="true"] {
+  font-variation-settings: "FILL" 0, "wght" 300;
+}
+.material-symbols-outlined.icon-weight-light {
+  font-variation-settings: "FILL" 0, "wght" 300;
+}
+.material-symbols-outlined.icon-filled {
+  font-variation-settings: "FILL" 1;
+}

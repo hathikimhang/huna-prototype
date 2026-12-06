@@ -1,0 +1,103 @@
+/* Shared responsive navigation, footer, back control and catalog drawer. */
+(() => {
+  'use strict';
+  const $ = (s, root=document) => root.querySelector(s);
+  const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+  const nav = $('#primary-nav');
+  const path = '../../pages/';
+  const route = {
+    about:`${path}01-home-brand/about.html`, apparel:`${path}02-product-catalog/clothing-list.html`, jewelry:`${path}02-product-catalog/jewelry-list.html`,
+    collections:`${path}02-product-catalog/collection-list.html`, news:`${path}07-blog-support/news-list.html`, tryon:`${path}03-virtual-tryon/try-on-clothing-mvp.html`, guide:`${path}03-virtual-tryon/try-on-guide.html`
+  };
+  function setLink(a, href, label) { if (!a) return; a.href=href; if(label){const span=a.querySelector('[data-design-text-token]');(span||a).textContent=label;} }
+  if(nav){
+    const links=$$('a',nav);
+    const byLabel=(s)=>links.find(a=>a.textContent.trim().startsWith(s));
+    const clothing=byLabel('Trang phục'), jewelry=byLabel('Trang sức'), collection=byLabel('Bộ sưu tập'), guide=byLabel('Hướng dẫn sử dụng');
+    setLink(clothing,route.apparel); setLink(jewelry,route.jewelry); setLink(collection,route.collections); setLink(guide,route.guide);
+    [clothing,jewelry,collection,guide].forEach(a=>a?.querySelector('.material-symbols-outlined')?.remove());
+    let journal=byLabel('Tạp chí HUNA');
+    if(!journal){ journal=document.createElement('a'); journal.className=collection?.className||'inline-flex items-center font-body text-body-md text-light-on-surface hover:text-light-primary whitespace-nowrap'; journal.innerHTML='<span data-design-text-token="body-md">Tạp chí HUNA</span>'; if(collection)collection.after(journal); else nav.append(journal); }
+    setLink(journal,route.news,'Tạp chí HUNA'); journal.querySelector('.material-symbols-outlined')?.remove();
+    const currentPath=location.pathname;
+    const active=currentPath.includes('/01-home-brand/about')?'Về chúng tôi':currentPath.includes('clothing-list')?'Trang phục':currentPath.includes('jewelry-list')?'Trang sức':currentPath.includes('collection-')?'Bộ sưu tập':currentPath.includes('/07-blog-support/news-list')||currentPath.includes('/07-blog-support/blog-post')?'Tạp chí HUNA':currentPath.includes('/03-virtual-tryon/try-on-clothing')?'Phòng thử đồ ảo':currentPath.includes('/03-virtual-tryon/try-on-guide')?'Hướng dẫn sử dụng':'';
+    const primaryItems=[...nav.querySelectorAll(':scope > a,:scope > div > a,:scope > div > button')];
+    primaryItems.forEach(item=>{
+      item.removeAttribute('aria-current');
+      item.classList.remove('underline','underline-offset-4','border-b-2','border-light-primary','pb-unit-xs','text-light-primary-container','font-semibold','font-bold','text-title-sm','text-title-md');
+      item.classList.add('text-body-md','text-light-on-surface','font-medium');
+      if(active&&item.textContent.trim().startsWith(active)){
+        item.setAttribute('aria-current','page');
+        item.classList.remove('text-light-on-surface','font-medium');
+        item.classList.add('font-semibold','border-b-2','border-light-primary','pb-unit-xs','text-light-primary-container');
+      }
+    });
+    const wrapper=$$('div',nav).find(d=>d.querySelector('button')?.textContent.includes('Phòng thử đồ ảo'));
+    if(wrapper){
+      const button=$('button',wrapper), menu=$('[role=menu]',wrapper);
+      button.setAttribute('aria-expanded','false');
+      const items=$$('a',menu); setLink(items[0],route.tryon+'?tab=apparel','Thử trang phục'); setLink(items[1],route.tryon+'?tab=jewelry','Thử trang sức');
+      button.addEventListener('click',e=>{e.preventDefault();const open=!menu.classList.contains('huna-sub-open');menu.classList.toggle('huna-sub-open',open);menu.classList.toggle('hidden',!open);button.setAttribute('aria-expanded',String(open));});
+      document.addEventListener('click',e=>{if(!wrapper.contains(e.target)){menu.classList.remove('huna-sub-open');menu.classList.add('hidden');button.setAttribute('aria-expanded','false');}});
+    }
+    nav.classList.add('huna-mobile-nav');
+    $$('a[aria-haspopup="true"]',nav).filter(a=>!a.closest('.group\\/tryon')).forEach(a=>a.addEventListener('click',e=>{if(matchMedia('(max-width:1023px)').matches){e.preventDefault();const menu=a.parentElement.querySelector('[role=menu]');if(!menu)return;const open=!menu.classList.contains('huna-sub-open');menu.classList.toggle('huna-sub-open',open);menu.classList.toggle('hidden',!open);a.setAttribute('aria-expanded',String(open));}}));
+    const header=$('#site-header'), shell=header?.firstElementChild;
+    if(shell){
+      const toggle=document.createElement('button'); toggle.id='huna-menu-toggle';toggle.type='button';toggle.setAttribute('aria-label','Mở menu');toggle.setAttribute('aria-expanded','false');toggle.innerHTML='<span class="material-symbols-outlined" aria-hidden="true">menu</span>';
+      const logo=$('#brand-logo'); logo?.after(toggle);
+      toggle.addEventListener('click',()=>{const open=!nav.classList.contains('is-open');nav.classList.toggle('is-open',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Đóng menu':'Mở menu');toggle.firstElementChild.textContent=open?'close':'menu';});
+    }
+  }
+  // Use the engine's single account dropdown everywhere and show its trigger as an avatar when signed in.
+  const account=$('#header-account-btn')||$$('#header-actions button,#header-actions a').find(x=>/tài khoản/i.test(x.getAttribute('aria-label')||''));
+  if(account){account.id='header-account-btn';account.setAttribute('aria-label','Tài khoản Huna');account.setAttribute('aria-haspopup','true');account.setAttribute('aria-expanded','false');}
+  const accountDefaultMarkup=account?.innerHTML;
+  $('#account-dropdown')?.remove();
+  function syncAccount(){
+    if(!account)return;
+    let state=window.HunaProto?.getState?.();
+    try{const saved=JSON.parse(localStorage.getItem('huna_proto_state_v1')||'null');if(saved?.user)state={...state,user:saved.user};}catch{}
+    if(!state?.user?.loggedIn){if(accountDefaultMarkup)account.innerHTML=accountDefaultMarkup;return;}
+    const name=(state.user.name||'').trim();const initials=name.split(/\s+/).filter(Boolean).slice(-2).map(x=>x[0]).join('').toUpperCase()||'U';
+    account.innerHTML=`<span class="huna-account-avatar">${initials}</span>`;
+  }
+  syncAccount(); window.addEventListener('storage',syncAccount);window.addEventListener('huna:state',syncAccount);
+  document.addEventListener('click',e=>{if(account&&e.target===account)account.setAttribute('aria-expanded',String($('#huna-global-account-dropdown')?.classList.contains('hidden')??true));});
+
+  const footer=$('#site-footer');
+  if(footer){
+    const logo=$('#brand-logo img')?.getAttribute('src')||'';
+    footer.innerHTML=`<div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin"><div class="huna-footer-grid"><section><a href="${path}01-home-brand/home.html" class="huna-footer-logo"><img src="${logo}" alt="Huna — Fashion &amp; Jewelry" class="h-9 w-auto object-contain"></a><p class="font-body text-body-sm text-light-on-surface-variant mt-3">Thời trang &amp; Trang sức</p><p class="font-body text-body-sm text-light-on-surface-variant mt-2">Khám phá phong cách riêng cùng công nghệ thử đồ ảo AI.</p></section><section><h2 class="font-body text-label-lg font-semibold">Chính sách</h2><a href="${path}07-blog-support/shopping-policy.html">Chính sách mua hàng</a><a href="${path}07-blog-support/return-policy.html">Chính sách đổi trả</a><a href="${path}07-blog-support/privacy-policy.html">Chính sách bảo mật</a></section><section><h2 class="font-body text-label-lg font-semibold">Hỗ trợ khách hàng</h2><a href="${path}04-shopping-checkout/order-lookup.html">Tra cứu đơn hàng</a><a href="${path}03-virtual-tryon/try-on-guide.html#faq">Câu hỏi thường gặp</a></section><section class="huna-contact-column"><h2 class="font-body text-label-lg font-semibold">Thông tin liên hệ</h2><p class="huna-contact-row mt-3"><span class="material-symbols-outlined" aria-hidden="true">call</span><span class="huna-contact-text"><a href="tel:+842838399009">(028) 3839 9009</a></span></p><p class="huna-contact-row"><span class="material-symbols-outlined" aria-hidden="true">mail</span><span class="huna-contact-text"><a href="mailto:hello@huna.vn">hello@huna.vn</a></span></p><p class="huna-contact-row huna-contact-address"><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span class="huna-contact-text">502 Nguyễn Huệ, Quận 1, TP. HCM</span></p></section></div><div class="border-t border-light-outline-variant mt-8 pt-5 text-center font-body text-body-sm text-light-on-surface-variant">© 2026 Huna. All rights reserved.</div></div>`;
+  }
+  const hero=$('#hero-banner'); if(hero&&location.pathname.endsWith('/home.html')){hero.classList.add('huna-fullscreen-hero');const measure=()=>document.documentElement.style.setProperty('--huna-header-height',`${($('#site-header')?.offsetHeight||0)+($('#announcement-bar')?.offsetHeight||0)}px`);measure();window.addEventListener('resize',measure);}
+  if(location.pathname.includes('/03-virtual-tryon/try-on-guide')){
+    $$('a,button',document).forEach(el=>{
+      const label=el.textContent.trim().toLowerCase();
+      if(label.includes('thử trang phục'))setLink(el,route.tryon+'?tab=apparel');
+      if(label.includes('thử trang sức'))setLink(el,route.tryon+'?tab=jewelry');
+      if(label==='thử ngay'&&el.closest('#try-on-apparel'))setLink(el,route.tryon+'?tab=apparel');
+      if(label==='thử ngay'&&el.closest('#try-on-jewelry'))setLink(el,route.tryon+'?tab=jewelry');
+      if(/thử (cả\s*)?(2|hai|kết hợp)/i.test(label))setLink(el,route.tryon+'?type=combo');
+      if(label==='thử ngay'&&el.closest('#try-on-combo'))setLink(el,route.tryon+'?type=combo');
+    });
+    const cta=$$('section').find(s=>/Trải nghiệm ngay hôm nay/i.test(s.textContent)&&/Sẵn sàng trải nghiệm/i.test(s.textContent));if(cta)cta.remove();
+    const faq=$$('#faq-heading')[0]?.closest('section');if(faq)faq.id='faq';
+  }
+  const main=$('main'), hasBanner=main&&$$('section',main).some(s=>/banner/i.test(s.id)||s.hasAttribute('data-component-type')&&s.getAttribute('data-component-type')==='banner'||s.hasAttribute('data-component-id')&&s.getAttribute('data-component-id')==='page-title-banner');
+  if(hasBanner&&!/\/home\.html$/.test(location.pathname)){
+    const banner=$$('section',main).find(s=>/banner/i.test(s.id)||s.getAttribute('data-component-type')==='banner'||s.getAttribute('data-component-id')==='page-title-banner');
+    if(banner){const back=document.createElement('button');back.className='huna-page-back';back.type='button';back.innerHTML='<span class="material-symbols-outlined" aria-hidden="true">arrow_back</span><span>Quay lại</span>';back.addEventListener('click',()=>{const ref=document.referrer;try{if(ref&&new URL(ref).origin===location.origin&&history.length>1)history.back();else location.href=route.about.replace('about.html','home.html')}catch{location.href=route.about.replace('about.html','home.html')}});banner.prepend(back);}
+  }
+  const sidebar=$('#filter-sidebar'), catalog=$('#shop-catalog');
+  if(sidebar&&catalog){
+    const trigger=document.createElement('button');trigger.id='huna-filter-trigger';trigger.type='button';trigger.className='hidden items-center gap-2 border border-light-outline-variant rounded-full px-4 py-2';trigger.innerHTML='<span class="material-symbols-outlined">tune</span>Bộ lọc';catalog.prepend(trigger);
+    const overlay=document.createElement('div');overlay.id='huna-filter-overlay';overlay.hidden=true;const drawer=document.createElement('div');drawer.id='huna-filter-drawer';drawer.hidden=true;drawer.setAttribute('role','dialog');drawer.setAttribute('aria-modal','true');drawer.setAttribute('aria-label','Bộ lọc sản phẩm');document.body.append(overlay,drawer);
+    const placeholder=document.createComment('filter-sidebar');sidebar.before(placeholder);
+    function close(){drawer.hidden=true;overlay.hidden=true;document.body.style.overflow='';placeholder.after(sidebar);}
+    function open(){drawer.append(sidebar);drawer.hidden=false;overlay.hidden=false;document.body.style.overflow='hidden';}
+    trigger.addEventListener('click',open);overlay.addEventListener('click',close);
+    const closeBtn=document.createElement('button');closeBtn.type='button';closeBtn.className='mb-4 flex items-center gap-2';closeBtn.innerHTML='<span class="material-symbols-outlined">close</span>Đóng';closeBtn.addEventListener('click',close);drawer.prepend(closeBtn);
+    window.addEventListener('resize',()=>{if(innerWidth>=1024&&!drawer.hidden)close()});
+  }
+})();
