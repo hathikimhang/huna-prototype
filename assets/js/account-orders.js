@@ -43,7 +43,7 @@
  if($('profile-form')){
   if(state.profileSaved){set('profile-success','Thông tin tài khoản Demo đã được lưu.');}
   $('profile-form').addEventListener('submit',()=>{
-   if($('prof-name').value.trim().length>=2 && /^0\d{9}$/.test($('prof-phone').value.replace(/\s/g,''))){state.profileSaved=true;api.saveState(state);}
+   if($('prof-name').value.trim().length>=2 && HunaValidation.isValidPhone($('prof-phone').value)){state.profileSaved=true;api.saveState(state);}
   });
  }
  if($('address-cards-list')){
@@ -54,11 +54,15 @@
   const persist=()=>{state.addressesHTML=list.innerHTML;api.saveState(state)};
   form?.addEventListener('submit',e=>{
    e.preventDefault();e.stopImmediatePropagation();
-   if(!form.reportValidity())return;
+   const phoneField=$('addr-phone'),phoneError=$('addr-phone-err');
+   const normalizedPhone=HunaValidation.normalizePhone(phoneField?.value||'');
+   phoneError?.classList.toggle('hidden',Boolean(normalizedPhone));
+   if(!form.reportValidity()||!normalizedPhone){phoneField?.classList.toggle('border-light-error',!normalizedPhone);return;}
+   phoneField.value=normalizedPhone;
    const card=template.cloneNode(true);
    card.querySelectorAll('.default-badge').forEach(el=>el.remove());
    card.querySelector('span').textContent='Khách hàng Demo';
-   const phone=card.querySelector('.tabular-nums');if(phone)phone.textContent='0901234567';
+   const phone=card.querySelector('.tabular-nums');if(phone)phone.textContent=normalizedPhone;
    card.querySelector('p').textContent='Địa chỉ mẫu — không giao hàng thật';
    if(editing?.isConnected)editing.replaceWith(card);else list.append(card);
    editing=null;persist();form.reset();form.classList.add('hidden');form.classList.remove('flex');api.toast('Đã lưu địa chỉ mẫu.');

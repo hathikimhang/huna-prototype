@@ -42,7 +42,13 @@
 
     submitBtn.disabled = true;
     if (submitLabel) submitLabel.textContent = 'Đang đăng nhập...';
-    try { sessionStorage.setItem('mira_logged_in', 'true'); HunaProto.getState().user.loggedIn = true; HunaProto.saveState(HunaProto.getState()); } catch (err) {}
+    try {
+      const state = HunaProto.getState();
+      const profile = HunaAuth.getProfile(email.value.trim());
+      const session = HunaAuth.login({ userId: email.value.trim(), email: email.value.trim(), name: profile?.name || '', phone: profile?.phone || '' });
+      state.user = { ...state.user, loggedIn: true, userId: session.userId, name: session.name, email: session.email };
+      HunaProto.saveState(state);
+    } catch (err) {}
     setTimeout(() => {
       window.location.href = '../../pages/06-my-account/account-overview.html';
     }, 600);

@@ -13,7 +13,9 @@
   <link href="../../assets/css/vendor/92b7bd48bb54cf80.css" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/components/interactions.css">
-<script id="huna-prototype-engine" src="../../assets/js/prototype-engine.js"></script>
+<script src="../../assets/js/auth-session.js"></script>
+  <script src="../../assets/js/validation.js"></script>
+  <script id="huna-prototype-engine" src="../../assets/js/prototype-engine.js"></script>
 <script src="../../assets/js/router.js"></script>
   <link rel="stylesheet" href="../../assets/css/components/global-feedback.css">
   <link rel="stylesheet" href="../../assets/css/components/ui-feedback.css">
@@ -38,7 +40,7 @@
 
         <!-- Brand Wordmark -->
         <a href="../../pages/01-home-brand/home.html" id="brand-logo" class="flex items-center gap-unit-sm shrink-0">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCz4_kc5jU5APehZMvDFGIamgvvZXBVWE94zbJNb4WcbPRo_s53pYpbqNWIrjijAbgJ7rdYJlFtbJIAdKTPrWGnVuorQZci8xVi-FzKGH8KgY5MxXs--Bi0ygLIUakWJbCBbKON-WxXAMGWhRwB2Tauqber6DBs8DBARbje-ozbnG_isucTgd83QVx3jMLr9xzR7R1WIkCNelosW3koJU0RiJaJF_1hcFrPLAEA_eSVaw8x" alt="Huna — Fashion &amp; Jewelry" class="h-9 md:h-10 w-auto object-contain select-none">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCz4_kc5jU5APehZMvDFGIamgvvZXBVWE94zbJNb4WcbPRo_s53pYpbqNWIrjijAbgJ7rdYJlFtbJIAdKTPrWGnVuorQZci8xVi-FzKGH8KgY5MxXs--Bi0ygLIUakWJbCBbKON-WxXAMGWhRwB2Tauqber6DBs8DBARbje-ozbnG_isucTgd83QVx3jMLr9xzR7R1WIkCNelosW3koJU0RiJaJF_1hcFrPLAEA_eSVaw8x" alt="Huna — Fashion &amp; Jewelry" class="h-10 md:h-11 w-auto object-contain select-none">
         </a>
 
         <!-- Navigation Items (Desktop) -->
@@ -91,15 +93,15 @@
 
           <!-- Logged-In Account Trigger & Global Reusable Component: Account Dropdown -->
           <div id="account-menu-wrapper" class="relative">
-            <button id="header-account-btn" data-component-id="button-account-avatar" data-component-type="button" data-component-variant="avatar" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Tài khoản Nguyễn Minh Anh" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <button id="header-account-btn" data-component-id="button-account-avatar" data-component-type="button" data-component-variant="avatar" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
               <span class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">MA</span>
             </button>
             <div id="account-dropdown" data-component-id="account-dropdown" data-component-type="dropdown" data-component-variant="logged-in" role="menu" aria-label="Menu tài khoản" class="hidden flex-col absolute right-0 top-full mt-unit-xs z-40 w-64 bg-light-background border border-light-outline-variant/40 rounded-lg shadow-md py-unit-sm shadow-sm">
               <div class="flex items-center gap-unit-sm px-unit-md py-unit-sm border-b border-light-outline-variant">
                 <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md font-semibold text-light-on-surface shrink-0">MA</span>
                 <div class="flex flex-col min-w-0">
-                  <span class="font-body text-title-sm font-semibold text-light-on-surface truncate" data-design-text-token="title-sm">Nguyễn Minh Anh</span>
-                  <span class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">minhanh@huna.vn</span>
+                  <span class="font-body text-title-sm font-semibold text-light-on-surface truncate" data-design-text-token="title-sm" data-auth-name> </span>
+                  <span class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm" data-auth-email> </span>
                 </div>
               </div>
               <a href="../../pages/06-my-account/account-overview.html" role="menuitem" class="flex items-center gap-unit-sm px-unit-md py-unit-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
@@ -156,8 +158,8 @@
           <div class="flex items-center gap-unit-md">
             <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container-low border border-light-outline-variant font-headline text-title-md font-semibold text-light-on-surface shrink-0">MA</span>
             <div class="flex flex-col min-w-0">
-              <span class="font-body text-title-sm font-semibold text-light-on-surface truncate" data-design-text-token="title-sm">Nguyễn Minh Anh</span>
-              <span class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">minhanh@huna.vn</span>
+              <span class="font-body text-title-sm font-semibold text-light-on-surface truncate" data-design-text-token="title-sm" data-auth-name> </span>
+              <span class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm" data-auth-email> </span>
             </div>
           </div>
 
@@ -206,17 +208,17 @@
           <form id="profile-form" novalidate class="max-w-lg flex flex-col gap-unit-md">
             <div class="flex flex-col gap-unit-xs">
               <label for="prof-name" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">Họ và tên <span class="text-light-error">*</span></label>
-              <input id="prof-name" type="text" value="Nguyễn Minh Anh" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              <input id="prof-name" type="text" value="" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
               <p id="prof-name-err" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">Vui lòng nhập họ và tên hợp lệ.</p>
             </div>
             <div class="flex flex-col gap-unit-xs">
               <label for="prof-email" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">Email <span class="text-light-error">*</span></label>
-              <input id="prof-email" type="email" value="minhanh@huna.vn" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              <input id="prof-email" type="email" value="" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
               <p id="prof-email-err" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">Vui lòng nhập địa chỉ email hợp lệ.</p>
             </div>
             <div class="flex flex-col gap-unit-xs">
               <label for="prof-phone" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">Số điện thoại <span class="text-light-error">*</span></label>
-              <input id="prof-phone" type="tel" value="0901234567" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              <input id="prof-phone" type="tel" value="" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
               <p id="prof-phone-err" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">Số điện thoại không hợp lệ.</p>
             </div>
             <div class="pt-unit-xs">

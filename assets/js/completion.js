@@ -2,6 +2,7 @@
 (() => {
  const api=window.HunaProto,router=window.HunaRouter;if(!api||!router)return;
  const state=api.getState(),$=id=>document.getElementById(id),q=new URLSearchParams(location.search);
+ if(window.HunaAuth?.isAuthenticated()) state.user.loggedIn=true;
  const save=()=>api.saveState(state),find=()=> (state.orders||[]).find(o=>o.orderCode===q.get('order'));
  const order=find() || (!q.has('order') ? state.lastOrder : null);
  const orderURL=o=>router.url(state.user.loggedIn?'06.04_chi_ti_t_n_h_ng_default_desktop':'04.07_xem_n_h_ng_d_nh_cho_guest_valid_access_desktop','?order='+encodeURIComponent(o.orderCode));

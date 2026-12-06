@@ -118,6 +118,8 @@
     updateShippingAndSummary();
     setFieldError('ward', false);
   });
+  phoneInput.addEventListener('blur', () => { phoneInput.value = HunaValidation.normalizePhone(phoneInput.value) || phoneInput.value; validateForm(); });
+  phoneInput.addEventListener('input', () => validateForm());
   addressInput.addEventListener('input', () => {
     updateShippingAndSummary();
     if (addressInput.value.trim().length >= 4) setFieldError('address', false);
@@ -207,7 +209,7 @@
     setFieldError('fullname', !nameOk);
     if (!nameOk) valid = false;
 
-    const phoneOk = /^0\d{9}$/.test(phoneInput.value.replace(/\s+/g, ''));
+    const phoneOk = HunaValidation.isValidPhone(phoneInput.value);
     setFieldError('phone', !phoneOk);
     if (!phoneOk) valid = false;
 
@@ -234,11 +236,18 @@
     return valid;
   }
 
+  const activeProfile = HunaAuth.current();
+  if (activeProfile) {
+    fullnameInput.value = activeProfile.name || '';
+    phoneInput.value = activeProfile.phone || '';
+    emailInput.value = activeProfile.email || '';
+  }
   if (autofillBtn) {
     autofillBtn.addEventListener('click', () => {
-      fullnameInput.value = 'Nguyễn Minh Anh';
-      phoneInput.value = '0901234567';
-      emailInput.value = 'minhanh@huna.vn';
+      const profile = HunaAuth.current();
+      fullnameInput.value = profile?.name || '';
+      phoneInput.value = profile?.phone || '';
+      emailInput.value = profile?.email || '';
       provinceSelect.value = 'hcm';
       populateWards('hcm');
       wardSelect.value = 'Phường Bến Nghé';
@@ -264,10 +273,10 @@
       orderCode: 'HN-' + Date.now().toString(36).toUpperCase(),
       items: ORDER_ITEMS,
       orderDate: new Date().toLocaleDateString('vi-VN'),
-      fullname: 'Khách hàng Demo',
-      phone: '0901234567',
-      email: 'demo@huna.example',
-      fullAddress: 'Địa chỉ giao hàng mẫu — không giao hàng thật',
+      fullname: fullnameInput.value.trim(),
+      phone: HunaValidation.normalizePhone(phoneInput.value),
+      email: emailInput.value.trim(),
+      fullAddress: [addressInput.value.trim(), wardSelect.value, provinceSelect.value].filter(Boolean).join(', '),
       note: 'Đơn hàng mô phỏng — không thanh toán thật',
       shippingLabel: shipping ? shipping.label : 'Giao hàng tiêu chuẩn',
       shippingEta: shipping ? shipping.eta : '2–3 ngày làm việc',
@@ -300,4 +309,5 @@
   });
 
   updateShippingAndSummary();
+  validateForm();
 })();

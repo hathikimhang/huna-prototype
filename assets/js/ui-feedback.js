@@ -52,17 +52,25 @@
   // Use the engine's single account dropdown everywhere and show its trigger as an avatar when signed in.
   const account=$('#header-account-btn')||$$('#header-actions button,#header-actions a').find(x=>/tài khoản/i.test(x.getAttribute('aria-label')||''));
   if(account){account.id='header-account-btn';account.setAttribute('aria-label','Tài khoản Huna');account.setAttribute('aria-haspopup','true');account.setAttribute('aria-expanded','false');}
-  const accountDefaultMarkup=account?.innerHTML;
+  const accountGuestMarkup='<span class="material-symbols-outlined" aria-hidden="true">account_circle</span>';
+  if(account){account.innerHTML=accountGuestMarkup;account.classList.add('huna-account-guest');}
   $('#account-dropdown')?.remove();
   function syncAccount(){
     if(!account)return;
-    let state=window.HunaProto?.getState?.();
-    try{const saved=JSON.parse(localStorage.getItem('huna_proto_state_v1')||'null');if(saved?.user)state={...state,user:saved.user};}catch{}
-    if(!state?.user?.loggedIn){if(accountDefaultMarkup)account.innerHTML=accountDefaultMarkup;return;}
-    const name=(state.user.name||'').trim();const initials=name.split(/\s+/).filter(Boolean).slice(-2).map(x=>x[0]).join('').toUpperCase()||'U';
-    account.innerHTML=`<span class="huna-account-avatar">${initials}</span>`;
+    const session=window.HunaAuth?.current?.();
+    const user=session;
+    if(!user){account.innerHTML=accountGuestMarkup;account.classList.add('huna-account-guest');account.setAttribute('aria-label','Tài khoản');return;}
+    account.classList.remove('huna-account-guest');
+    const name=(user.name||'').trim();const initials=window.HunaAuth.getAvatarInitials(name);
+    account.setAttribute('aria-label',name?`Tài khoản ${name}`:`Tài khoản ${user.email||''}`);
+    account.innerHTML=initials?`<span class="huna-account-avatar">${initials}</span>`:accountGuestMarkup;
+    $$('[data-auth-name]').forEach(el=>el.textContent=user.name||'');
+    $$('[data-auth-email]').forEach(el=>el.textContent=user.email||'');
+    $$('[data-auth-phone]').forEach(el=>el.textContent=user.phone||'');
+    $$('[data-auth-summary]').forEach(el=>el.textContent=[user.name,user.email].filter(Boolean).join(' • '));
+    $$('[data-auth-greeting]').forEach(el=>el.textContent=user.name?`Xin chào, ${user.name}!`:'Xin chào!');
   }
-  syncAccount(); window.addEventListener('storage',syncAccount);window.addEventListener('huna:state',syncAccount);
+  syncAccount(); window.addEventListener('storage',syncAccount);window.addEventListener('huna:state',syncAccount);window.addEventListener('huna:auth',syncAccount);
   document.addEventListener('click',e=>{if(account&&e.target===account)account.setAttribute('aria-expanded',String($('#huna-global-account-dropdown')?.classList.contains('hidden')??true));});
 
   const footer=$('#site-footer');

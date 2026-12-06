@@ -95,7 +95,7 @@
       } else api.addToCart({ ...p, qty: 1, selected: true });
     }
     if (btn.id === 'logout-confirm-btn') {
-      api.getState().user.loggedIn = false; sessionStorage.removeItem('mira_logged_in'); save();
+      window.HunaAuth?.logout(); api.getState().user.loggedIn = false; api.getState().user.userId = null; save();
     }
   }, true);
 

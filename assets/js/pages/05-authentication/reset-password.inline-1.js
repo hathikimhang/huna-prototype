@@ -93,7 +93,7 @@
       }
     });
 
-    return score === 4;
+    return HunaValidation.isStrongPassword(val);
   }
 
   function validateForm(showMismatch) {
@@ -112,6 +112,7 @@
     return pwdOk && matchOk;
   }
 
+  validateForm(false);
   pwd.addEventListener('input', () => validateForm(false));
   confirmPwd.addEventListener('input', () => validateForm(true));
 

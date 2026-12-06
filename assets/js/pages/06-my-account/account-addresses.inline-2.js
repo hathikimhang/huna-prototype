@@ -43,7 +43,7 @@
   if (overlay) overlay.addEventListener('click', closeLogoutModal);
   if (confirmBtn) {
     confirmBtn.addEventListener('click', () => {
-      try { sessionStorage.removeItem('mira_logged_in'); HunaProto.getState().user.loggedIn = false; HunaProto.saveState(HunaProto.getState()); } catch (err) {}
+      try { window.HunaAuth?.logout(); HunaProto.getState().user.loggedIn = false; HunaProto.getState().user.userId = null; HunaProto.saveState(HunaProto.getState()); } catch (err) {}
       window.location.href = '../../pages/01-home-brand/home.html';
     });
   }

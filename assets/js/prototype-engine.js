@@ -17,7 +17,7 @@
   ];
 
   const DEFAULT_STATE = {
-    user: { loggedIn: false, name: 'Minh Anh', email: 'minhanh@huna.vn', phone: '0901 234 567' },
+    user: { loggedIn: false, userId: null, name: '', email: '', phone: '' },
     wishlist: ['p1', 'p4'],
     cart: [
       { id: 'p1', name: 'Đầm Lụa Midi Cổ Đổ', price: '2.950.000₫', priceNum: 2950000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCJNaDIFBT27N3Yz7vBPuc0l6Lqxn5BydPNrpd5GzpWlqCcoHroCM8mcprBMbxy6Id5KhdK2_Bfzzvr85m6kMUWHcv68KYCAJ0bpIVuxGjBiSX7SvZvHch4fkjKsLoRFxB0TEUKMuKQFeT7ny58gIdc3SOfYHytvVQPCs0hsGTLqzH0phwLMwL88mHhHtQIFam1oJwedYf8A_E81lxKSsTNDx-oXZDdgkFTd0E8-EtnKCcSJlOHhaVygf0nUZE491I', variant: 'Kem Ngà / S', qty: 1, selected: true, tryon: true },
@@ -41,7 +41,10 @@
       if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
       const parsed = JSON.parse(raw);
       if (!parsed || !Array.isArray(parsed.cart) || !Array.isArray(parsed.wishlist)) return structuredClone(DEFAULT_STATE);
-      return Object.assign(JSON.parse(JSON.stringify(DEFAULT_STATE)), parsed);
+      const merged = Object.assign(JSON.parse(JSON.stringify(DEFAULT_STATE)), parsed);
+      const session = window.HunaAuth?.current?.();
+      merged.user = session ? { ...merged.user, loggedIn: true, userId: session.userId, name: session.name, email: session.email, phone: session.phone } : { ...merged.user, loggedIn: false, userId: null };
+      return merged;
     } catch (e) {
       return JSON.parse(JSON.stringify(DEFAULT_STATE));
     }
@@ -51,7 +54,9 @@
     try {
       // Persist mock identity only; entered personal details stay in this tab's memory.
       const safe = structuredClone(st);
-      safe.user = { loggedIn: !!st.user?.loggedIn, name: 'Minh Anh', email: 'demo@huna.example', phone: '0901 234 567' };
+      const auth = window.HunaAuth?.current?.();
+      safe.user = auth ? { loggedIn: true, userId: auth.userId, name: auth.name, email: auth.email, phone: auth.phone } : { loggedIn: false, userId: null, name: '', email: '', phone: '' };
+      delete safe.user.password;
       delete safe.checkoutInformation;
       delete safe.profile;
       const serialized = JSON.stringify(safe);
@@ -61,6 +66,12 @@
   }
 
   let state = loadState();
+  window.addEventListener('huna:auth', (event) => {
+    const session = event.detail;
+    state.user = session ? { ...state.user, loggedIn: true, userId: session.userId, name: session.name, email: session.email, phone: session.phone } : { ...state.user, loggedIn: false, userId: null };
+    saveState(state);
+    syncBadges();
+  });
   for (const p of Object.values(state.products || {})) { const item = CATALOG.find(x => x.id === p.id); if(item) Object.assign(item,p); else CATALOG.push(p); }
 
   function formatVnd(num) {
@@ -312,8 +323,8 @@
       if (state.user && state.user.loggedIn) {
         dd.innerHTML = `
           <div class="px-4 py-3 border-b border-light-outline-variant/40 flex items-center gap-3">
-            <span class="huna-account-avatar">${(state.user.name||'').trim().split(/\s+/).filter(Boolean).slice(-2).map(x=>x[0]).join('').toUpperCase()||'U'}</span>
-            <div class="min-w-0"><p class="font-headline text-title-sm font-semibold text-light-on-surface">${state.user.name}</p>
+            <span class="huna-account-avatar">${window.HunaAuth?.getAvatarInitials(state.user.name)||''}</span>
+            <div class="min-w-0"><p class="font-headline text-title-sm font-semibold text-light-on-surface">${state.user.name||''}</p>
             <p class="font-body text-body-sm text-light-on-surface-variant truncate">${state.user.email}</p>
             </div>
           </div>
@@ -345,8 +356,9 @@
       if (e.target.closest('[data-huna-logout]')) {
         closeAllOverlays();
         showConfirm('Đăng xuất tài khoản', 'Bạn có chắc chắn muốn đăng xuất? Giỏ hàng hiện tại của bạn vẫn sẽ được giữ nguyên.', () => {
+          window.HunaAuth?.logout();
           state.user.loggedIn = false;
-          sessionStorage.removeItem('mira_logged_in');
+          state.user.userId = null;
           saveState(state);
           renderAccountMenu();
           showToast('Đã đăng xuất tài khoản');
@@ -357,7 +369,8 @@
       }
       if (e.target.closest('[data-huna-reset-demo]')) {
         localStorage.removeItem(STORAGE_KEY);
-        ['mira_logged_in','mira_latest_order','huna_reset_email','huna_otp_verified','huna_otp_expires'].forEach(k => sessionStorage.removeItem(k));
+        window.HunaAuth?.logout();
+        ['mira_latest_order','huna_reset_email','huna_otp_verified','huna_otp_expires'].forEach(k => sessionStorage.removeItem(k));
         state = loadState();
         syncBadges();
         closeAllOverlays();
@@ -712,7 +725,8 @@
     },
     reset: () => {
       localStorage.removeItem(STORAGE_KEY);
-        ['mira_logged_in','mira_latest_order','huna_reset_email','huna_otp_verified','huna_otp_expires'].forEach(k => sessionStorage.removeItem(k));
+        window.HunaAuth?.logout();
+        ['mira_latest_order','huna_reset_email','huna_otp_verified','huna_otp_expires'].forEach(k => sessionStorage.removeItem(k));
       state = loadState();
       syncBadges();
       showToast('Đã đặt lại dữ liệu mẫu');

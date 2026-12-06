@@ -57,6 +57,38 @@
   position:relative;
   z-index:50;
 }
+/* Keep the shared header geometry consistent while giving the cropped wordmark
+   its intended desktop width and allowing it to scale down on narrow screens. */
+#site-header > div {
+  align-items: center;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+#brand-logo {
+  align-items: center;
+  flex: 0 1 120px;
+  width: 120px;
+  min-width: 0;
+}
+#brand-logo img {
+  display: block;
+  width: 120px;
+  max-width: 100%;
+  height: auto !important;
+  flex: 0 1 120px;
+  object-fit: contain;
+}
+@media (max-width: 639px) {
+  #site-header > div {
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+  #brand-logo,
+  #brand-logo img {
+    width: 88px;
+    flex-basis: 88px;
+  }
+}
 #primary-nav > a,#primary-nav > div > a,#primary-nav > div > button {
   border-bottom:2px solid transparent;
   text-decoration:none!important;
@@ -473,11 +505,13 @@
 /* Homepage product actions stay visible while the pointer is inside the card. */
 #product-slider-track article > div:first-child > div[class*="self-end"] {
   opacity: 0;
+  visibility: hidden;
   transition: opacity 180ms ease;
 }
 #product-slider-track article:hover > div:first-child > div[class*="self-end"],
 #product-slider-track article:focus-within > div:first-child > div[class*="self-end"] {
   opacity: 1;
+  visibility: visible;
 }
 #product-slider-track article > div:first-child > div[class*="self-end"] a,
 #product-slider-track article > div:first-child > div[class*="self-end"] button {
@@ -486,5 +520,78 @@
 @media (hover: none), (pointer: coarse) {
   #product-slider-track article > div:first-child > div[class*="self-end"] {
     opacity: 1;
+    visibility: visible;
   }
+}
+
+
+/* Guest account control matches the neighboring header symbols without a button disc. */
+#header-account-btn.huna-account-guest {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+#header-account-btn.huna-account-guest:hover {
+  background: transparent !important;
+}
+/* Shared glyph metrics and alignment for every global header action icon. */
+#header-actions {
+  align-items: center;
+  gap: 8px;
+}
+#header-actions > button,
+#header-actions > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+}
+#header-actions > a[aria-label="Tài khoản"] {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+#header-actions > a[aria-label="Tài khoản"]:hover {
+  background: transparent;
+}
+#header-actions .material-symbols-outlined,
+#header-actions .material-symbols-rounded,
+#header-actions .material-symbols-sharp,
+#header-actions .material-icons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1;
+  font-variation-settings: "FILL" 0, "wght" 300;
+}
+#header-account-btn.huna-account-guest {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+#header-account-btn.huna-account-guest:hover {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* This final declaration wins over legacy header glyph sizing above. */
+#header-actions .material-symbols-outlined,
+#header-actions .material-symbols-rounded,
+#header-actions .material-symbols-sharp,
+#header-actions .material-icons {
+  width: 28px;
+  height: 28px;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 1;
+  color: currentColor;
+  font-variation-settings: "FILL" 0, "wght" 300;
 }

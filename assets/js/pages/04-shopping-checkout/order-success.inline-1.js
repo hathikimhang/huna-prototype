@@ -43,7 +43,7 @@
     viewOrderBtn.addEventListener('click', () => {
       let isLoggedIn = false;
       try {
-        isLoggedIn = sessionStorage.getItem('mira_logged_in') === 'true';
+        isLoggedIn = window.HunaAuth?.isAuthenticated() === true;
       } catch (e) {}
       window.location.href = isLoggedIn
         ? '../../pages/06-my-account/account-order-detail.html'

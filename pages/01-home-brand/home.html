@@ -12,7 +12,9 @@
   <link href="../../assets/css/vendor/1dd2a1e6f859e207.css" rel="stylesheet">
   <link href="../../assets/css/vendor/92b7bd48bb54cf80.css" rel="stylesheet">
   <link href="../../assets/css/base.css" rel="stylesheet">
-<script id="huna-prototype-engine" src="../../assets/js/prototype-engine.js"></script>
+<script src="../../assets/js/auth-session.js"></script>
+  <script src="../../assets/js/validation.js"></script>
+  <script id="huna-prototype-engine" src="../../assets/js/prototype-engine.js"></script>
 <script src="../../assets/js/router.js"></script>
   <link rel="stylesheet" href="../../assets/css/components/global-feedback.css">
   <link rel="stylesheet" href="../../assets/css/components/ui-feedback.css">
@@ -38,7 +40,7 @@
 
         <!-- Brand Wordmark -->
         <a href="../../pages/01-home-brand/home.html" id="brand-logo" class="flex items-center gap-unit-sm shrink-0">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCz4_kc5jU5APehZMvDFGIamgvvZXBVWE94zbJNb4WcbPRo_s53pYpbqNWIrjijAbgJ7rdYJlFtbJIAdKTPrWGnVuorQZci8xVi-FzKGH8KgY5MxXs--Bi0ygLIUakWJbCBbKON-WxXAMGWhRwB2Tauqber6DBs8DBARbje-ozbnG_isucTgd83QVx3jMLr9xzR7R1WIkCNelosW3koJU0RiJaJF_1hcFrPLAEA_eSVaw8x" alt="Huna — Fashion &amp; Jewelry" class="h-9 md:h-10 w-auto object-contain select-none">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCz4_kc5jU5APehZMvDFGIamgvvZXBVWE94zbJNb4WcbPRo_s53pYpbqNWIrjijAbgJ7rdYJlFtbJIAdKTPrWGnVuorQZci8xVi-FzKGH8KgY5MxXs--Bi0ygLIUakWJbCBbKON-WxXAMGWhRwB2Tauqber6DBs8DBARbje-ozbnG_isucTgd83QVx3jMLr9xzR7R1WIkCNelosW3koJU0RiJaJF_1hcFrPLAEA_eSVaw8x" alt="Huna — Fashion &amp; Jewelry" class="h-10 md:h-11 w-auto object-contain select-none">
         </a>
 
         <!-- Navigation Items (Desktop) -->
@@ -54,7 +56,7 @@
             <span data-design-text-token="body-md">Trang sức</span>
             <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
           </a>
-          <a href="#shop-collections" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
+          <a href="../../pages/02-product-catalog/collection-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
             <span data-design-text-token="body-md">Bộ sưu tập</span>
             <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
           </a>
@@ -92,7 +94,7 @@
 
           <!-- COMPONENT: button-icon (Account) -->
           <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
-            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">person</span>
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">account_circle</span>
           </button>
 
           <!-- Wishlist with Corner Numeric Badge -->
@@ -154,70 +156,7 @@
       </section>
 
       <!-- 4. Featured 5-Column Category Strip -->
-      <section id="featured-categories" aria-label="Danh mục nổi bật" hidden class="w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col gap-unit-lg">
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-unit-lg items-stretch">
-          <!-- Category Card 1 -->
-          <a href="../../pages/02-product-catalog/jewelry-list.html?category=earrings" class="group flex flex-col items-center text-center gap-unit-sm">
-            <div class="w-full aspect-square bg-light-surface-container-low overflow-hidden rounded-md">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmLgCbvBUsuspcftDZnvgaEJMtU9_x0OcZICjC6ekC_zdOzQmJBwluhR1JlTPGr0XA4s7FX5uvociBo1enGYXkIViQ9QfESPe3KIwEMRNYCcAwTYOGtWosv_CCkDyr_yck4vF-UXj709m0c8ocWu1nbGP1fIP0sfH8G-JR9r7ibBMJVijSLpO5CYJdoxPOCxM6fIrMRmSY9-Tf2-ljsMWLOvWlcwfVCYHGhY2Oe0ycF_u0kYXlKMycYtAvari8WQ" alt="Khuyên tai vàng điêu khắc" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
-            </div>
-            <div class="flex flex-col items-center gap-unit-xs pt-unit-xs">
-              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Khuyên tai</h2>
-              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">từ 1.350.000₫</span>
-            </div>
-          </a>
-
-          <!-- Category Card 2 -->
-          <a href="../../pages/02-product-catalog/jewelry-list.html?category=necklaces" class="group flex flex-col items-center text-center gap-unit-sm">
-            <div class="w-full aspect-square bg-light-surface-container-low overflow-hidden rounded-md">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-Ew9NITWC3SFCVzzcYjzt89yYqOQ65ScCzY6PZHiTY2h_MSF74TM9cq8xJs_AfvBkoiDPYf9gHHmLy2aDNb205spcblWoMwNo-7Bi3XhMUWZ6scvJrEu9qQV5iCAPYSF_tO4CL9N4tWKrJqzZOQV6NS-4EWy7bEAlfKHhsgbVX84BSROx8ZHgYVh3oolsJZvW1_FoBnhCT6XMK7OaChQZFsoAUf9f7l-8Yk2_v1o-zYds3eCXdgWyNtDTIAzOCA" alt="Dây chuyền mặt đá" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
-            </div>
-            <div class="flex flex-col items-center gap-unit-xs pt-unit-xs">
-              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Dây chuyền</h2>
-              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">từ 1.650.000₫</span>
-            </div>
-          </a>
-
-          <!-- Category Card 3 -->
-          <a href="../../pages/02-product-catalog/jewelry-list.html?category=rings" class="group flex flex-col items-center text-center gap-unit-sm">
-            <div class="w-full aspect-square bg-light-surface-container-low overflow-hidden rounded-md">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7-jaL3NhNT-vOwLyNUkWt184ToP9Q633ajq59nVeGd2cT1P6l7WBiI0KzvCaFgEK71mL6Sy2yVPTHOwW1ZDU0KaT3rjI8VMv_K-AXWsKs4yQ8X9cGWi86kBevp8nBdzbQXfUS-vizJtOP2wiDnPRNGwCbJPbg2PPvfKLFnN6eh0qBblhZ0dC1kH0RfKfyDdO8d2m1XR76UXoYLpMC9Zzo9Pn1yZW5a2u7KnOO9LzqTYeTOXlASoF5VCyamA" alt="Nhẫn vàng thiết kế" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
-            </div>
-            <div class="flex flex-col items-center gap-unit-xs pt-unit-xs">
-              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Nhẫn</h2>
-              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">từ 2.100.000₫</span>
-            </div>
-          </a>
-
-          <!-- Category Card 4 -->
-          <a href="../../pages/02-product-catalog/jewelry-list.html?category=bracelets" class="group flex flex-col items-center text-center gap-unit-sm">
-            <div class="w-full aspect-square bg-light-surface-container-low overflow-hidden rounded-md">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWXaru5QlryWer3-w35L9T0uUEoM874vHeTEOAu5bdioV03MzV9V1jXHunvEOxhEkiLQBB29eZfss1htE5TJuXwxij5ncCCH5mZfgoa_OG88nucjvIn4LtNzXYP3KTtk3Cx0mOV4mwqC16SogXw1NZ8Ej_Pw031HCzU-10xElnUs99VbuwnI4r0vL-ku7XpagX0xG08irjsNDAVJKHnqj9EatdmGwQRAPbfhYi5I-kiMcW4bHiR86nulpWjWrt9qo" alt="Vòng tay mảnh vàng 18K" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
-            </div>
-            <div class="flex flex-col items-center gap-unit-xs pt-unit-xs">
-              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Vòng tay</h2>
-              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">từ 1.900.000₫</span>
-            </div>
-          </a>
-
-          <!-- Category Card 5 -->
-          <a href="../../pages/02-product-catalog/clothing-list.html" class="group flex flex-col items-center text-center gap-unit-sm">
-            <div class="w-full aspect-square bg-light-surface-container-low overflow-hidden rounded-md">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbT2ePjqV8x6WS5veFDagCe_7hdrabrVbDK-EfsAhU_RCty1dCm22IZJXcPnMec9s674hXvlpYrFuW1H471CErAG0fPpoSYCAxxeCGxCCk2UwDdtvvKXrz79m02uRsOOlXxWa1JbYr5BG8N_2lw036CbmqFez4thB9ub96OujBcElRyKkJslrbqSPL9Mm7kvlvGNMkFBuZF8JYR-nFavr-ewRLHVP-Ut-VZus1upCmVhuDn1_ibCCWYZdXdgvMpuPK" alt="Váy lụa tối giản" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
-            </div>
-            <div class="flex flex-col items-center gap-unit-xs pt-unit-xs">
-              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Váy lụa</h2>
-              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">từ 2.950.000₫</span>
-            </div>
-          </a>
-        </div>
-
-        <!-- Pagination Dots -->
-        <div class="flex items-center justify-center gap-unit-sm pt-unit-xs">
-          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Trang 1 đang chọn" class="inline-block w-2 h-2 rounded-full bg-light-primary"></span>
-          <span data-component-id="badge-dot-inactive" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Trang 2" class="inline-block w-2 h-2 rounded-full border border-light-outline bg-transparent"></span>
-        </div>
-      </section>
+      
 
       <!-- 5. Hot Deals / AI Virtual Try-On Editorial Spotlight -->
       <section id="editorial-spotlight" aria-label="Ưu đãi nổi bật và Thử đồ ảo AI" class="w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin">
@@ -451,54 +390,7 @@
       </section>
 
       <!-- 7. Shop Collections (6 Circular Thumbnails) -->
-      <section id="shop-collections" aria-label="Khám phá bộ sưu tập" hidden class="w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col items-center gap-unit-xl">
-        <h2 class="font-headline text-headline-md text-light-on-surface text-center" data-design-text-token="headline-md">Khám Phá Bộ Sưu Tập</h2>
-
-        <div class="w-full max-w-4xl grid grid-cols-3 sm:grid-cols-6 gap-unit-lg">
-          <a href="../../pages/02-product-catalog/jewelry-list.html?category=bracelets" class="group flex flex-col items-center gap-unit-sm">
-            <div class="w-24 h-24 rounded-full bg-light-surface-container-low border border-light-outline-variant/50 overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZZksb3IXs4VeMxuzaKWhxoZM_6aIIAWg5t-yibTtTjbheadpC5nI5ieIsdJKhewIaEr2ZBw-SHW9KZTIceaVHQzBIpAj_fFdsbEpK6NmhEvq3bxHyEnwSP185tNioYUuUcGcvvaKyRE_qkdlLkRRPFNS68g5wd15-8pJwbvcluySxWLaOFMt7YxBVd108b-eUaTFauUKkcfi60j8_J6LxMEXt7UmbT_qoZruUbMLV9fWO1ZxG920kas-F5Q" alt="Bộ sưu tập Vòng tay" class="w-full h-full object-cover transition-transform duration-card-hover group-hover:scale-105">
-            </div>
-            <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Vòng tay</span>
-          </a>
-
-          <a href="../../pages/02-product-catalog/jewelry-list.html?category=earrings" class="group flex flex-col items-center gap-unit-sm">
-            <div class="w-24 h-24 rounded-full bg-light-surface-container-low border border-light-outline-variant/50 overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvC8pj7MybgshqiaCih35AZCW01RvdZ07tdiqvItzv-i_8BFPVU9ojxVJ_YBcSyItx8s_b2NX_hUQgDANmH5PqiDtZ3XbzQECwShV6xTDoWdCBFeAU7r6Wvxp0bXDd7fRa_kWht2klvBd7Jpv20mos_LgAhpjdRWskAN7DB-_VrDr2fZ1RLZXuYUdu4je0q8hQQKuU3qwp70rv7CX9ptxhVMoO2uK9s9jX-UBeR2cE2iQUlzIqMyqrgItSoQ" alt="Bộ sưu tập Khuyên tai" class="w-full h-full object-cover transition-transform duration-card-hover group-hover:scale-105">
-            </div>
-            <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Khuyên tai</span>
-          </a>
-
-          <a href="../../pages/02-product-catalog/jewelry-list.html?category=necklaces" class="group flex flex-col items-center gap-unit-sm">
-            <div class="w-24 h-24 rounded-full bg-light-surface-container-low border border-light-outline-variant/50 overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-Ew9NITWC3SFCVzzcYjzt89yYqOQ65ScCzY6PZHiTY2h_MSF74TM9cq8xJs_AfvBkoiDPYf9gHHmLy2aDNb205spcblWoMwNo-7Bi3XhMUWZ6scvJrEu9qQV5iCAPYSF_tO4CL9N4tWKrJqzZOQV6NS-4EWy7bEAlfKHhsgbVX84BSROx8ZHgYVh3oolsJZvW1_FoBnhCT6XMK7OaChQZFsoAUf9f7l-8Yk2_v1o-zYds3eCXdgWyNtDTIAzOCA" alt="Bộ sưu tập Dây chuyền" class="w-full h-full object-cover transition-transform duration-card-hover group-hover:scale-105">
-            </div>
-            <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Dây chuyền</span>
-          </a>
-
-          <a href="../../pages/02-product-catalog/clothing-list.html?category=other" class="group flex flex-col items-center gap-unit-sm">
-            <div class="w-24 h-24 rounded-full bg-light-surface-container-low border border-light-outline-variant/50 overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYwhn4B4QSq6vBgmnuX0MEba07iZFjPgnVLfDxUJze-0oEAjiD70FWcWpnlhIHB0CPOOKrltS18geNtQ4Rc3nrHPnq2UoqbzIYeYpwWOju5mQaSQZeY00lfqh3KmWPiv-cHk6nZlYtjT4cUbl7U0KkykqrHD5jTdiLu-UDdVjpY3oHr1G_O6gZQeKRBQUFum6-k9V7u0odKgW9cooS6Ci1glylgfuWhPFCwtZkszcXsqBdFm1vJ55jhzrd" alt="Bộ sưu tập Phụ kiện" class="w-full h-full object-cover transition-transform duration-card-hover group-hover:scale-105">
-            </div>
-            <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Phụ kiện</span>
-          </a>
-
-          <a href="../../pages/02-product-catalog/jewelry-list.html?category=rings" class="group flex flex-col items-center gap-unit-sm">
-            <div class="w-24 h-24 rounded-full bg-light-surface-container-low border border-light-outline-variant/50 overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwpu2JfTw8AIraOStBK5bjWxRCSQSGci52cP2Qzmj7_drQyMf0K8d1Wg9JmXs3XzJtmio5sObZox9Z1VD2Gt3uNcoZ6-jPWWvVrLealxIwCOM0D1Yi93BlPweUh0I3E5_2AjyGX_qiFBPdCLEZRc2zgJ-ezD3PMFfO8mJ3kKxNezQR2_A1pU15oPBS1DgBHAOiD_IbxSUR_1l26_oHJ1VpsvsxyK_bB9mOxT01mHZZgU5Tg9hkMCwY" alt="Bộ sưu tập Nhẫn" class="w-full h-full object-cover transition-transform duration-card-hover group-hover:scale-105">
-            </div>
-            <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Nhẫn</span>
-          </a>
-
-          <a href="../../pages/02-product-catalog/clothing-list.html?category=sets" class="group flex flex-col items-center gap-unit-sm">
-            <div class="w-24 h-24 rounded-full bg-light-surface-container-low border border-light-outline-variant/50 overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWZ2h7k6plmwZRzUFbxxN8Fycsin8E6f7G2jpDzNcrSykE-Atj_7wDRlaw9VjJRo_3nhPSiSwKAOW4TusqLTJyWYcNKEicCki4irkSjR168mWe7EiC-tm9dJxQYgCjpGbo4X9Y7QqltWw24YuNHRGIrE3qD-4gHdgmf8791UUJxTUWgCOdze_gJXWw7_A_Ti155Ms8JdKkHhc0hV5KFWVVDAd3Mger7pJZW98UMLBLF-D_5AgtlH7ii6GAcgE" alt="Bộ phối trang sức" class="w-full h-full object-cover transition-transform duration-card-hover group-hover:scale-105">
-            </div>
-            <span class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Bộ phối</span>
-          </a>
-        </div>
-      </section>
-
+      
 
       <!-- 8b. Bộ Sưu Tập (Editorial 4-Column Showcase) -->
       <section id="featured-collections" aria-label="Bộ sưu tập nổi bật" class="w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col gap-unit-lg">
@@ -738,7 +630,6 @@
     </footer>
 
   </div>
-
 
   <!-- Interactive Feedback Toast -->
   <div id="showcase-toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden items-center gap-unit-sm bg-light-on-surface text-light-background px-unit-lg py-unit-md rounded-lg shadow-lg font-body text-body-sm">
