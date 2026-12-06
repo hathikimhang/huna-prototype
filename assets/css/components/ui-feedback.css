@@ -482,11 +482,15 @@
   display:flex!important;
   flex-direction:column
 }
-#hero-banner.huna-fullscreen-hero {
+#hero-banner {
   width:100%;
   max-width:none;
-  height:calc(100svh - var(--huna-header-height,120px));
-  min-height:520px;
+  margin-inline:0;
+  align-self:stretch;
+  height:calc(100vh - var(--huna-header-height,128px));
+  height:calc(100svh - var(--huna-header-height,128px));
+  height:calc(100dvh - var(--huna-header-height,128px));
+  min-height:0;
 }
 .huna-page-back {
   position:absolute;
