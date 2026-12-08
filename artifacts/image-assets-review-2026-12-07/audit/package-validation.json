@@ -1,0 +1,53 @@
+{
+  "asset_count": 133,
+  "unique_sha256": 133,
+  "jpeg_magic_checks_passed": 133,
+  "sips_dimension_checks_passed": 133,
+  "zip_count": 8,
+  "zip_image_count": 133,
+  "zip_crc_and_hash_checks_passed": true,
+  "protected_existing_files_checked": 381,
+  "existing_files_changed": [],
+  "zip_files": [
+    {
+      "file": "zips/brand.zip",
+      "bytes": 1421126,
+      "sha256": "23f911723ea4f49b54a767135546cd32821d7926f323d65d0dbf18f79b5444b7"
+    },
+    {
+      "file": "zips/collections.zip",
+      "bytes": 11524535,
+      "sha256": "f5b3530e45172ffddeab6f55224fdafb574aab5542ac254e1ecab281c6ad44b0"
+    },
+    {
+      "file": "zips/products-jewelry.zip",
+      "bytes": 24268547,
+      "sha256": "745580fd6e63246bfd14ff9d0a594b6f4c91c468f58ea1204c96b7c8f5e79582"
+    },
+    {
+      "file": "zips/blog.zip",
+      "bytes": 16311201,
+      "sha256": "093a86e62336500ad416513996a9ad0f5b5e16437caa1131c6bd77e1124b06dd"
+    },
+    {
+      "file": "zips/illustrations.zip",
+      "bytes": 4232737,
+      "sha256": "c590f9a387e01961f61eff2e3d8f338333e7b699fcd598c04227a39ab01adb18"
+    },
+    {
+      "file": "zips/products-clothing.zip",
+      "bytes": 18987732,
+      "sha256": "ccf7eabe16e85b37d8cfc14a24ddcb746f380452ee0471d26d8ff50dde5dcb2e"
+    },
+    {
+      "file": "zips/virtual-tryon.zip",
+      "bytes": 11130784,
+      "sha256": "d7d5a91f6ef0d6ea9ad1ce4b3888c504e9ef6dfbd3a8414728bad47d28b31a27"
+    },
+    {
+      "file": "zips/banners.zip",
+      "bytes": 7415596,
+      "sha256": "02c61fa8c105a3f9a2c1bbf238ae7339748c2ec30fc3dffdc9d73d9ea1115c5d"
+    }
+  ]
+}

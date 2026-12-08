@@ -1,0 +1,116 @@
+{
+  "images_checked": 133,
+  "decoded_ok": 133,
+  "jpeg_signature_ok": 133,
+  "dimensions_and_hashes_ok": true,
+  "exact_duplicate_groups": [],
+  "dhash256_threshold": 40,
+  "dhash_similarity_candidates": [],
+  "manual_related_scene_groups": [
+    {
+      "id": "LOOK-OLIVE-DRESS",
+      "assets": [
+        "PEXELS-7789137",
+        "PEXELS-7789139",
+        "PEXELS-7789140",
+        "PEXELS-7789143"
+      ],
+      "primary": "PEXELS-7789137",
+      "relationship": "same_visible_garment_unassigned_to_huna_sku",
+      "note": "Cùng người mẫu, đầm olive và bối cảnh; khác tư thế chính diện/nghiêng/sau. Không phải đầm satin champagne/cổ đổ đang mang tên p1. Chỉ review như bộ ảnh của một mẫu đầm olive khác, không gắn vào p1.",
+      "product_gallery_allowed_without_sku_confirmation": false
+    },
+    {
+      "id": "SCENE-MINT-IVORY-SUITS",
+      "assets": [
+        "PEXELS-8483761",
+        "PEXELS-8483832",
+        "PEXELS-8483838",
+        "PEXELS-8483842",
+        "PEXELS-8484005"
+      ],
+      "primary": "PEXELS-8483832",
+      "relationship": "same_shoot_multiple_distinct_garments",
+      "note": "Cùng hai người mẫu nhưng có hai bộ suit khác nhau. Chỉ dùng editorial/collection; không gọi cả năm ảnh là góc chụp của một SKU."
+    },
+    {
+      "id": "SCENE-RED-SUIT",
+      "assets": [
+        "PEXELS-38290948",
+        "PEXELS-38291083"
+      ],
+      "primary": "PEXELS-38290948",
+      "relationship": "same_visible_outfit_reserve_only",
+      "note": "Hai góc của cùng outfit đỏ; màu và styling lệch palette Soft Minimal Luxury, giữ dự phòng chiến dịch có nội dung riêng."
+    },
+    {
+      "id": "SCENE-PEARL-EAR",
+      "assets": [
+        "PEXELS-9421333",
+        "PEXELS-9428790"
+      ],
+      "primary": "PEXELS-9421333",
+      "relationship": "similar_shoot_different_earring_shapes",
+      "note": "Khuyên giọt dài và khuyên ngắn khác thiết kế. Không ghép thành nhiều góc cùng một sản phẩm ngọc trai."
+    },
+    {
+      "id": "SCENE-YELLOW-ATELIER",
+      "assets": [
+        "PEXELS-6665054",
+        "PEXELS-6665064",
+        "PEXELS-6665067"
+      ],
+      "primary": "PEXELS-6665054",
+      "relationship": "same_context_editorial",
+      "note": "Các góc cùng buổi atelier; chọn một ảnh chính cho bài viết, các ảnh khác dự phòng hoặc nội dung hậu trường."
+    },
+    {
+      "id": "SCENE-ORANGE-ATELIER",
+      "assets": [
+        "PEXELS-9849637",
+        "PEXELS-9849647",
+        "PEXELS-9849648"
+      ],
+      "primary": "PEXELS-9849647",
+      "relationship": "same_context_editorial",
+      "note": "Cùng cảnh thiết kế với vải cam, không phải ảnh sản phẩm và không chứng minh nhân sự/xưởng Huna."
+    },
+    {
+      "id": "SCENE-IVORY-SHIRT-RACK",
+      "assets": [
+        "PEXELS-17281873",
+        "PEXELS-17315934"
+      ],
+      "primary": "PEXELS-17281873",
+      "relationship": "multiple_shirts_same_rack_not_one_sku",
+      "note": "Giá treo nhiều áo sơ mi; không dùng ảnh này như góc cận của chiếc sơ mi đơn trong ảnh 22441297."
+    },
+    {
+      "id": "SCENE-WARM-ATELIER",
+      "assets": [
+        "PEXELS-9850083",
+        "PEXELS-9850411",
+        "PEXELS-9853459",
+        "PEXELS-9850415"
+      ],
+      "primary": "PEXELS-9850083",
+      "relationship": "related_atelier_editorial",
+      "note": "Cùng ngữ cảnh atelier tông gỗ; dùng minh họa câu chuyện thiết kế, không gán là xưởng Huna đã xác thực."
+    }
+  ],
+  "watermark_screening": "Không phát hiện watermark hiển thị trong lượt rà soát. Đây là rà soát trực quan, không phải chứng nhận forensic hoặc xác minh bản quyền.",
+  "style_score_definition": "Điểm biên tập chủ quan về ánh sáng mềm, bảng màu trung tính/kem/be, bố cục tối giản và khả năng đọc chủ thể; không phải xác nhận đúng sản phẩm.",
+  "image_quality_notes": [
+    "Tất cả file giải mã đúng; không có HTML giả định dạng JPG.",
+    "Texture, nền bokeh và vùng tối tự nhiên không bị kết luận lỗi chỉ vì số đo Laplacian thấp.",
+    "Ảnh 18054143 có hạt film và nét mặt mềm: chuyển sang dự phòng editorial, không dùng làm chuẩn AI input/PDP.",
+    "Các cảnh chụp gần nhau được giữ thành series có chú thích; không tự coi là cùng một SKU."
+  ],
+  "minimum_longest_edge": 2160,
+  "tier_counts": {
+    "priority": 55,
+    "alternative": 35,
+    "reserve": 38,
+    "exclude_from_huna": 5
+  }
+}

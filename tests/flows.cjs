@@ -61,8 +61,8 @@ const fs=require('fs'); const assert=require('assert/strict');
   const selected=(await state()).cart.filter(p=>p.selected!==false),left=(await state()).cart.filter(p=>p.selected===false);
   await page.locator('#checkout-btn').click();await page.waitForURL('**/pages/04-shopping-checkout/checkout.html');
   assert.equal(await page.locator('#checkout-items-list > *').count(),selected.length);
-  await page.locator('#demo-autofill-btn').click();await page.locator('#terms-checkbox').check();
-  await page.locator('#place-order-btn').click();await page.waitForURL('**/pages/04-shopping-checkout/order-success.html');
+  await page.locator('#demo-autofill-btn').click();await page.locator('#terms-checkbox:visible').first().check();
+  await page.locator('#place-order-btn:visible').first().click();await page.waitForURL('**/pages/04-shopping-checkout/order-success.html');
   const s=await state();assert.deepEqual(s.cart,left);assert.deepEqual(s.lastOrder.items,selected);assert.equal(s.user.loggedIn,false);
   assert((await page.locator('#confirm-order-code').textContent()).includes(s.lastOrder.orderCode));
   await page.locator('#view-order-btn').click();await page.waitForURL('**/pages/04-shopping-checkout/guest-order-detail.html?order=*');
@@ -79,7 +79,7 @@ const fs=require('fs'); const assert=require('assert/strict');
  });
  await test('Login, account dropdown and logout synchronize state',async()=>{
   await go('login');await page.locator('input[type="email"]').fill('demo@huna.example');await page.locator('input[type="password"]').fill('Demo@2026');await page.locator('#login-submit-btn').click();await page.waitForURL('**/pages/06-my-account/account-overview.html');
-  assert.equal((await state()).user.loggedIn,true);await page.locator('#header-account-btn').click();await page.locator('#account-dropdown .logout-trigger').click();await page.locator('#logout-confirm-btn').click();await page.waitForURL('**/pages/01-home-brand/home.html');assert.equal((await state()).user.loggedIn,false);
+  assert.equal((await state()).user.loggedIn,true);await page.locator('#header-account-btn').click();await page.locator('[data-huna-logout]').click();await page.locator('#huna-confirm-modal [data-huna-ok]').click();await page.waitForURL('**/pages/05-authentication/login.html');assert.equal((await state()).user.loggedIn,false);
  });
  await test('Virtual Try-On guest sample processing result tabs error retry and cart',async()=>{
   await go('virtual-tryon-clothing','?tab=apparel');assert.equal(await page.locator('.l1-tab[aria-selected="true"]').getAttribute('data-tryon-type'),'clothing');

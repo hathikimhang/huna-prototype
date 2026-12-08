@@ -1,0 +1,11 @@
+{
+  "checked": 133,
+  "decode_failures": [],
+  "http_failures": [],
+  "slow_lazy_image": {
+    "complete": true,
+    "width": 1080,
+    "height": 1920
+  },
+  "source_bytes": 133
+}

@@ -6,22 +6,22 @@
   const STORAGE_KEY = 'huna_proto_state_v1';
 
   const CATALOG = [
-    { id: 'p1', group: 'apparel', category: 'Váy lụa • Trang phục', name: 'Đầm Lụa Midi Cổ Đổ', price: '2.950.000₫', priceNum: 2950000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCJNaDIFBT27N3Yz7vBPuc0l6Lqxn5BydPNrpd5GzpWlqCcoHroCM8mcprBMbxy6Id5KhdK2_Bfzzvr85m6kMUWHcv68KYCAJ0bpIVuxGjBiSX7SvZvHch4fkjKsLoRFxB0TEUKMuKQFeT7ny58gIdc3SOfYHytvVQPCs0hsGTLqzH0phwLMwL88mHhHtQIFam1oJwedYf8A_E81lxKSsTNDx-oXZDdgkFTd0E8-EtnKCcSJlOHhaVygf0nUZE491I', variant: 'Kem Ngà / S', tryon: true, inStock: true },
-    { id: 'p2', group: 'jewelry', category: 'Vòng tay • Trang sức', name: 'Vòng Tay Kim Cương Mảnh', price: '4.250.000₫', priceNum: 4250000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAZZksb3IXs4VeMxuzaKWhxoZM_6aIIAWg5t-yibTtTjbheadpC5nI5ieIsdJKhewIaEr2ZBw-SHW9KZTIceaVHQzBIpAj_fFdsbEpK6NmhEvq3bxHyEnwSP185tNioYUuUcGcvvaKyRE_qkdlLkRRPFNS68g5wd15-8pJwbvcluySxWLaOFMt7YxBVd108b-eUaTFauUKkcfi60j8_J6LxMEXt7UmbT_qoZruUbMLV9fWO1ZxG920kas-F5Q', variant: 'Vàng 18K / 16cm', tryon: true, inStock: true },
-    { id: 'p3', group: 'apparel', category: 'Áo khoác • Trang phục', name: 'Áo Blazer Linen Cát', price: '3.250.000₫', priceNum: 3250000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBzLhBjWIK9Mwonq9kMQGVDUXit1nUkhscYkxJ1zQSKDaFeReBr7Hd2tt8gxRqvUuGkYpthIPUBqaVDBdwusYxmlWlOuXmhxnkEhUpxrtB-91NS3LssExbIghoj8FQc4Suh6ih-ZEw0jbI1z9rIgo6nTnmGiYSAMlPztSjTh7wDn2lBZmFlUBk5rF_o7jsLcLpd_BE6W8T9ewgGoqit4YfDrpZVURm66ZxEctzNNKiE9OeiusAG84cYtig2KP8', variant: 'Be Cát / M', tryon: true, inStock: true },
-    { id: 'p4', group: 'jewelry', category: 'Khuyên tai • Trang sức', name: 'Khuyên Tai Ngọc Trai Lumina', price: '1.850.000₫', priceNum: 1850000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrA1kxYGVWcvvp09IE_e0t1mgznZmCE9Pp3b4eKvNDbCIGC-JRL-mf29JxtJ5mG2w4_rZ2zIDYAVMIMbsWFNL9KWMok_X0cT5VUKXoIwH6j8pgbxICB4JYZw8xYjwSSyWM866xhVZ99LkBZfJJx-ao5YM7vntV6DayxdvvuDV41ZzbstWa1_VrzKwe9rgoWKPXpmitSbGor3hoH2UOq1Lh0cVK7JWGHm4ci1FLqT49MAQzyNtsPqjRw-TJAlPX_T2zg', variant: 'Vàng Hồng 18K', tryon: true, inStock: true },
-    { id: 'p5', group: 'apparel', category: 'Áo len • Trang phục', name: 'Áo Len Cashmere Cổ Tròn', price: '2.450.000₫', priceNum: 2450000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDOWWDC8gRdJm-Xrk7mu8eBKIQIm_kCVyo5iqK2vqN1vNWC03SqVLjru19Z-ZIdC_pg20ywa_Ddh3Ve682sqqU_YRKAaU41A_2mWv42nv-FdsLUyUhuIp7yII8SBYptKoy5VWp7sY_v63s9v3eSq0ePvAZehiBe_h68OJv2l9h06D7AiHvtjhUtQ6KwgGMYv4PzZ8BQ5UVVSGy39w8oClOTGwqluY5Bj7isH0DiDsRyiT96v_pIFNpjyFz5LHeFVQ', variant: 'Yến Mạch / M', tryon: true, inStock: true },
-    { id: 'p6', group: 'jewelry', category: 'Nhẫn • Trang sức', name: 'Nhẫn Vàng 18K Dáng Mảnh', price: '2.150.000₫', priceNum: 2150000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDmvblIEOqzG3jVQIkhzVdoJsv5fQkcTFfhH9LQg2zXovI4R_0U3OHw1ubPUY8TXLafrA-TuNq7EMS2FlIs4Tr6K0hKcGMpVTvvSgzbXgTcP7rniWpka1xrJ1i19uhJ-wQo2S4hjQwT-Azvkam8N51sToVXniePDH3lClcEgKgQBVzsi66eKcKiYsW48RQsSWGT6ISGZlz_OyUnSiIHWxy__vvMnFfyRjzZ_b6Hg72yC-aADU8vxuag4oXI', variant: 'Vàng 18K / Size 6', tryon: true, inStock: true },
-    { id: 'p7', group: 'jewelry', category: 'Dây chuyền • Trang sức', name: 'Dây Chuyền Mặt Tối Giản', price: '2.650.000₫', priceNum: 2650000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrB1zozBoCzf7BLyZy28yn17pR7qs3JwECbR1NNAjjynYhfnnQZL4pkrJNVqGAMiB7H3xj8-1tyXZgfAY-OrNACvvVJ83aYKp-w8GT5Rw3B4goKI2LiWWdoa8j7STVAFGmMqSD-r8IvBBEIEfNMQUctE7y8HdsnZsrxt6ku3naVEjycMXGxPeXCpoUoBYWb0T4Jt_1n2G9TjoxEFEbzYwAF3xEdQWS9ltXbUWx5oaC6pWDcxmEPgh4DOENe75gUaskEM', variant: 'Vàng 18K / 45cm', tryon: true, inStock: true },
-    { id: 'p8', group: 'apparel', category: 'Áo sơ mi • Trang phục', name: 'Áo Sơ Mi Linen Trắng', price: '1.750.000₫', priceNum: 1750000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCRPqzX9QHvUTdA_i1eE-A4ak8EDCOAEEK0TTJmtNQqqpbA4ubGmNU1rYXzOWY0OVLqTFtDE6Bt5Bb8Of59ETe8qqJxIATSERJM5vT3Z2So1SST9ZH9LvT6_RpEZElaAaRFKekearaJF3CI0ipyaTu_1G-VOmtmX4RtvzpOa4cMQygmYA9DvyUNgvJKPz527SiZj2maklC2pQHpMLASrMjvs2nRuaDMhcvJsO3oBdlRaYW4hehov1r_3mVX8gooBw', variant: 'Trắng Ngà / M', tryon: true, inStock: true }
+    { id: 'p1', group: 'apparel', category: 'Váy lụa • Trang phục', name: 'Đầm Lụa Midi Cổ Đổ', price: '2.950.000₫', priceNum: 2950000, image: '/assets/images/products/clothing/linen-clothing-pexels-7789137.webp', variant: 'Kem Ngà / S', tryon: true, inStock: true },
+    { id: 'p2', group: 'jewelry', category: 'Vòng tay • Trang sức', name: 'Vòng Tay Kim Cương Mảnh', price: '4.250.000₫', priceNum: 4250000, image: '/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp', variant: 'Vàng 18K / 16cm', tryon: true, inStock: true },
+    { id: 'p3', group: 'apparel', category: 'Áo khoác • Trang phục', name: 'Áo Blazer Linen Cát', price: '3.250.000₫', priceNum: 3250000, image: '/assets/images/products/clothing/woman-blazer-pexels-4816596.webp', variant: 'Be Cát / M', tryon: true, inStock: true },
+    { id: 'p4', group: 'jewelry', category: 'Khuyên tai • Trang sức', name: 'Khuyên Tai Ngọc Trai Lumina', price: '1.850.000₫', priceNum: 1850000, image: '/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp', variant: 'Vàng Hồng 18K', tryon: true, inStock: true },
+    { id: 'p5', group: 'apparel', category: 'Áo len • Trang phục', name: 'Áo Len Cashmere Cổ Tròn', price: '2.450.000₫', priceNum: 2450000, image: '/assets/images/products/clothing/linen-clothing-pexels-22441297.webp', variant: 'Yến Mạch / M', tryon: true, inStock: true },
+    { id: 'p6', group: 'jewelry', category: 'Nhẫn • Trang sức', name: 'Nhẫn Vàng 18K Dáng Mảnh', price: '2.150.000₫', priceNum: 2150000, image: '/assets/images/products/jewelry/diamond-ring-pexels-10976653.webp', variant: 'Vàng 18K / Size 6', tryon: true, inStock: true },
+    { id: 'p7', group: 'jewelry', category: 'Dây chuyền • Trang sức', name: 'Dây Chuyền Mặt Tối Giản', price: '2.650.000₫', priceNum: 2650000, image: '/assets/images/products/jewelry/gold-necklace-pexels-4889719.webp', variant: 'Vàng 18K / 45cm', tryon: true, inStock: true },
+    { id: 'p8', group: 'apparel', category: 'Áo sơ mi • Trang phục', name: 'Áo Sơ Mi Linen Trắng', price: '1.750.000₫', priceNum: 1750000, image: '/assets/images/products/clothing/linen-clothing-pexels-22441297.webp', variant: 'Trắng Ngà / M', tryon: true, inStock: true }
   ];
 
   const DEFAULT_STATE = {
     user: { loggedIn: false, userId: null, name: '', email: '', phone: '' },
     wishlist: ['p1', 'p4'],
     cart: [
-      { id: 'p1', name: 'Đầm Lụa Midi Cổ Đổ', price: '2.950.000₫', priceNum: 2950000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCJNaDIFBT27N3Yz7vBPuc0l6Lqxn5BydPNrpd5GzpWlqCcoHroCM8mcprBMbxy6Id5KhdK2_Bfzzvr85m6kMUWHcv68KYCAJ0bpIVuxGjBiSX7SvZvHch4fkjKsLoRFxB0TEUKMuKQFeT7ny58gIdc3SOfYHytvVQPCs0hsGTLqzH0phwLMwL88mHhHtQIFam1oJwedYf8A_E81lxKSsTNDx-oXZDdgkFTd0E8-EtnKCcSJlOHhaVygf0nUZE491I', variant: 'Kem Ngà / S', qty: 1, selected: true, tryon: true },
-      { id: 'p3', name: 'Áo Blazer Linen Cát', price: '3.250.000₫', priceNum: 3250000, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBzLhBjWIK9Mwonq9kMQGVDUXit1nUkhscYkxJ1zQSKDaFeReBr7Hd2tt8gxRqvUuGkYpthIPUBqaVDBdwusYxmlWlOuXmhxnkEhUpxrtB-91NS3LssExbIghoj8FQc4Suh6ih-ZEw0jbI1z9rIgo6nTnmGiYSAMlPztSjTh7wDn2lBZmFlUBk5rF_o7jsLcLpd_BE6W8T9ewgGoqit4YfDrpZVURm66ZxEctzNNKiE9OeiusAG84cYtig2KP8', variant: 'Be Cát / M', qty: 1, selected: true, tryon: true }
+      { id: 'p1', name: 'Đầm Lụa Midi Cổ Đổ', price: '2.950.000₫', priceNum: 2950000, image: '/assets/images/products/clothing/linen-clothing-pexels-7789137.webp', variant: 'Kem Ngà / S', qty: 1, selected: true, tryon: true },
+      { id: 'p3', name: 'Áo Blazer Linen Cát', price: '3.250.000₫', priceNum: 3250000, image: '/assets/images/products/clothing/woman-blazer-pexels-4816596.webp', variant: 'Be Cát / M', qty: 1, selected: true, tryon: true }
     ],
     searchQuery: '',
     tryonProductId: null,
@@ -173,8 +173,7 @@
       if (ad) ad.classList.add('hidden');
     }
     if (except !== 'cart') {
-      const mc = document.getElementById('huna-global-mini-cart');
-      if (mc) mc.classList.add('hidden');
+      closeMiniCart();
     }
   }
 
@@ -390,7 +389,7 @@
 
       drawer.addEventListener('click', (e) => {
         if (e.target === drawer || e.target.closest('[data-huna-close-cart]')) {
-          drawer.classList.add('hidden');
+          closeMiniCart();
           return;
         }
         const inc = e.target.closest('[data-huna-qty-inc]');
@@ -412,6 +411,8 @@
         }
       });
     }
+
+    drawer._hunaScrollY = window.scrollY;
 
     function renderMiniCart() {
       const totalQty = state.cart.reduce((s, i) => s + (i.qty || 1), 0);
@@ -478,6 +479,14 @@
     closeAllOverlays('cart');
     renderMiniCart();
     drawer.classList.remove('hidden');
+  }
+
+  function closeMiniCart() {
+    const drawer = document.getElementById('huna-global-mini-cart');
+    if (!drawer || drawer.classList.contains('hidden')) return;
+    drawer.classList.add('hidden');
+    const scrollY = Number.isFinite(drawer._hunaScrollY) ? drawer._hunaScrollY : window.scrollY;
+    requestAnimationFrame(() => window.scrollTo({ top: scrollY, left: 0, behavior: 'auto' }));
   }
 
   // Wire Global Header & Footer Links
@@ -583,7 +592,7 @@
       const name = titleEl ? titleEl.textContent.trim() : `Sản phẩm Huna #${idx + 1}`;
       const pid = card.getAttribute('data-product-id') || ('card_' + name.toLowerCase().replace(/[^a-z0-9]+/g, '_').slice(0, 24));
       const imgEl = card.querySelector('img');
-      const imgSrc = imgEl ? imgEl.getAttribute('src') : 'https://lh3.googleusercontent.com/aida/ALJJyrCJNaDIFBT27N3Yz7vBPuc0l6Lqxn5BydPNrpd5GzpWlqCcoHroCM8mcprBMbxy6Id5KhdK2_Bfzzvr85m6kMUWHcv68KYCAJ0bpIVuxGjBiSX7SvZvHch4fkjKsLoRFxB0TEUKMuKQFeT7ny58gIdc3SOfYHytvVQPCs0hsGTLqzH0phwLMwL88mHhHtQIFam1oJwedYf8A_E81lxKSsTNDx-oXZDdgkFTd0E8-EtnKCcSJlOHhaVygf0nUZE491I';
+      const imgSrc = imgEl ? imgEl.getAttribute('src') : '/assets/images/products/clothing/linen-clothing-pexels-7789137.webp';
       const priceEl = Array.from(card.querySelectorAll('span, p')).find(el => (el.textContent || '').includes('₫'));
       const priceText = priceEl ? priceEl.textContent.trim() : '2.450.000₫';
       const priceNum = parseInt(priceText.replace(/[^\d]/g, ''), 10) || 2450000;

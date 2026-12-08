@@ -1,0 +1,16 @@
+{
+  "mapping_count": 70,
+  "slot_count": 1002,
+  "protected_mapping_count": 1,
+  "protected_stock_images": 0,
+  "missing_exact_product_count": 12,
+  "missing_exact_product_images": 0,
+  "asset_count": 133,
+  "excluded_asset_count": 5,
+  "unassigned_count": 107,
+  "family_count": 6,
+  "ai_candidate_count": 6,
+  "blazer_count": 1,
+  "mobile_no_horizontal_overflow": true,
+  "errors": []
+}

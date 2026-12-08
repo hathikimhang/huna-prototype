@@ -1,0 +1,47 @@
+{
+  "gallery_cards": 133,
+  "all_filter_count": 133,
+  "filters": [
+    {
+      "category": "brand",
+      "visible": 4,
+      "first_image_decoded": true
+    },
+    {
+      "category": "banners",
+      "visible": 10,
+      "first_image_decoded": true
+    },
+    {
+      "category": "products/clothing",
+      "visible": 26,
+      "first_image_decoded": true
+    },
+    {
+      "category": "products/jewelry",
+      "visible": 40,
+      "first_image_decoded": true
+    },
+    {
+      "category": "collections",
+      "visible": 14,
+      "first_image_decoded": true
+    },
+    {
+      "category": "blog",
+      "visible": 16,
+      "first_image_decoded": true
+    },
+    {
+      "category": "virtual-tryon",
+      "visible": 17,
+      "first_image_decoded": true
+    },
+    {
+      "category": "illustrations",
+      "visible": 6,
+      "first_image_decoded": true
+    }
+  ],
+  "zip_download_links": 8
+}

@@ -1,0 +1,45 @@
+{
+  "package": "huna-image-assets-review-2026-12-07",
+  "purpose": "Private project review only; not integrated into website",
+  "stock_images": 133,
+  "unique_sha256": 133,
+  "recovered_original_images": 0,
+  "original_urls_checked": 70,
+  "original_recovery_statuses": {
+    "google_login_html": 70
+  },
+  "inventory_rows": 70,
+  "mapping_assets": 70,
+  "inventory_mapping_ids_and_urls_match": true,
+  "live_pages_audited": 74,
+  "categories": {
+    "brand": 4,
+    "banners": 10,
+    "products/clothing": 26,
+    "products/jewelry": 40,
+    "collections": 14,
+    "blog": 16,
+    "virtual-tryon": 17,
+    "illustrations": 6
+  },
+  "protected_brand_original_ids": [
+    "IMG-2B1397FFCE3F",
+    "IMG-D62B7C3BEF97",
+    "IMG-CB5D7A74EF67",
+    "IMG-BAF8725A298E",
+    "IMG-48F93493B81F",
+    "IMG-E7BB58700A08"
+  ],
+  "source_and_dist_modified": false,
+  "download_size_bytes": 95720204,
+  "minimum_longest_edge": 2160,
+  "license_url": "https://www.pexels.com/license/",
+  "notes": [
+    "No original image recovered: Google login HTML rejected, not saved as an image.",
+    "All packaged assets are distinct decoded JPEG files; original stock images are not cropped or composited.",
+    "Brand category contains atelier/editorial photos, never replacements for Huna logo/favicon.",
+    "Virtual try-on stock is illustrative, not an actual AI result or UI screenshot.",
+    "Review proposals do not claim exact Huna SKU, material, gemstone, or model identity.",
+    "Source image CDN downloads requested width up to 2400px; manifest records decoded file resolution."
+  ]
+}

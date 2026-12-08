@@ -245,9 +245,9 @@
   if (autofillBtn) {
     autofillBtn.addEventListener('click', () => {
       const profile = HunaAuth.current();
-      fullnameInput.value = profile?.name || '';
-      phoneInput.value = profile?.phone || '';
-      emailInput.value = profile?.email || '';
+      fullnameInput.value = profile?.name || 'Nguyễn Minh Anh';
+      phoneInput.value = profile?.phone || '0901234567';
+      emailInput.value = profile?.email || 'demo@huna.example';
       provinceSelect.value = 'hcm';
       populateWards('hcm');
       wardSelect.value = 'Phường Bến Nghé';

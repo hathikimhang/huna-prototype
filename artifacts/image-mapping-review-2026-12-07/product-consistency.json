@@ -1,0 +1,174 @@
+{
+  "rules": [
+    "Một SKU phải có cùng ảnh chính trong catalog/PDP/cart/wishlist/try-on thumbnail sau khi duyệt.",
+    "Ảnh cùng buổi chụp không chứng minh cùng một sản phẩm.",
+    "Không trộn kim loại, màu, đá hoặc kiểu áo giữa các góc.",
+    "Thiếu góc thì ghi thiếu; không phóng crop rồi gọi là góc mới và không lặp ảnh để giả đủ bộ."
+  ],
+  "families": {
+    "blazer_france": {
+      "content": "Áo Blazer Linen Pháp",
+      "original_image_ids": [
+        "IMG-17EBA5E3CCE9",
+        "IMG-8DD9374EBEF9",
+        "IMG-127E4A725917",
+        "IMG-AE3EF74535FB"
+      ],
+      "candidate_primary": "PEXELS-7578401",
+      "confirmed_same_product_extra_angles": [],
+      "rule": "Chỉ một ảnh chính tham khảo. Các góc model/nghiêng/macro cần ảnh đúng chiếc; không dùng 6461394 (blazer tối), 7970146 (camel) hay 4816596 (cát) để tạo đủ góc.",
+      "approval_status": "pending_user_review",
+      "sku_verified": false
+    },
+    "p3_blazer_linen_sand": {
+      "content": "Áo Blazer Linen Cát / blazer-linen",
+      "original_image_ids": [
+        "IMG-7B3A8B345313"
+      ],
+      "candidate_primary": "PEXELS-4816596",
+      "confirmed_same_product_extra_angles": [],
+      "rule": "Giữ một phương án màu cát xuyên Product Card, PDP, Cart, Wishlist và thumbnail thử đồ sau khi được duyệt; không đồng nhất với blazer_france khác tên/giá.",
+      "approval_status": "pending_user_review",
+      "sku_verified": false
+    },
+    "shirt_ivory": {
+      "content": "Áo Sơ Mi Linen Trắng / shirt-linen-men",
+      "original_image_ids": [
+        "IMG-A8DDD4051D11"
+      ],
+      "candidate_primary": "PEXELS-22441297",
+      "confirmed_same_product_extra_angles": [],
+      "rule": "Không dùng 17281873/17315934 (nhiều áo trên giá) như góc cận của áo 22441297.",
+      "approval_status": "pending_user_review",
+      "sku_verified": false
+    },
+    "gold_cuff": {
+      "content": "Vòng Cuff Vàng Champagne",
+      "original_image_ids": [
+        "IMG-E181B7B67628"
+      ],
+      "candidate_primary": "PEXELS-38827915",
+      "confirmed_same_product_extra_angles": [],
+      "rule": "38827915 và 28933800 là hai kiểu vòng khác nhau; chọn một, không ghép gallery.",
+      "approval_status": "pending_user_review",
+      "sku_verified": false
+    },
+    "paired_rings": {
+      "content": "Nhẫn đôi / solitaire",
+      "original_image_ids": [
+        "IMG-55F945B40919",
+        "IMG-109D625F9F3D"
+      ],
+      "candidate_primary": "PEXELS-10976653",
+      "confirmed_same_product_extra_angles": [],
+      "rule": "10976653, 12427696, 2735981, 2732096 có thiết kế/đá/màu khác; giữ các phương án thay thế tách biệt, không gộp thành nhiều góc cùng cặp nhẫn.",
+      "approval_status": "pending_user_review",
+      "sku_verified": false
+    },
+    "olive_dress_unassigned": {
+      "content": "Bộ đầm olive tham khảo, chưa có SKU Huna tương ứng",
+      "original_image_ids": [],
+      "candidate_primary": "PEXELS-7789137",
+      "confirmed_same_product_extra_angles": [
+        "PEXELS-7789139",
+        "PEXELS-7789140",
+        "PEXELS-7789143"
+      ],
+      "sku_verified": false,
+      "rule": "Visually cùng đầm olive; chỉ review như một mẫu riêng chưa được gán SKU. Không đổi p1 đầm lụa champagne thành đầm này khi chưa duyệt tên/mẫu/chất liệu.",
+      "approval_status": "pending_user_review"
+    }
+  },
+  "scene_groups": [
+    {
+      "id": "LOOK-OLIVE-DRESS",
+      "assets": [
+        "PEXELS-7789137",
+        "PEXELS-7789139",
+        "PEXELS-7789140",
+        "PEXELS-7789143"
+      ],
+      "primary": "PEXELS-7789137",
+      "relationship": "same_visible_garment_unassigned_to_huna_sku",
+      "note": "Cùng người mẫu, đầm olive và bối cảnh; khác tư thế chính diện/nghiêng/sau. Không phải đầm satin champagne/cổ đổ đang mang tên p1. Chỉ review như bộ ảnh của một mẫu đầm olive khác, không gắn vào p1.",
+      "product_gallery_allowed_without_sku_confirmation": false
+    },
+    {
+      "id": "SCENE-MINT-IVORY-SUITS",
+      "assets": [
+        "PEXELS-8483761",
+        "PEXELS-8483832",
+        "PEXELS-8483838",
+        "PEXELS-8483842",
+        "PEXELS-8484005"
+      ],
+      "primary": "PEXELS-8483832",
+      "relationship": "same_shoot_multiple_distinct_garments",
+      "note": "Cùng hai người mẫu nhưng có hai bộ suit khác nhau. Chỉ dùng editorial/collection; không gọi cả năm ảnh là góc chụp của một SKU."
+    },
+    {
+      "id": "SCENE-RED-SUIT",
+      "assets": [
+        "PEXELS-38290948",
+        "PEXELS-38291083"
+      ],
+      "primary": "PEXELS-38290948",
+      "relationship": "same_visible_outfit_reserve_only",
+      "note": "Hai góc của cùng outfit đỏ; màu và styling lệch palette Soft Minimal Luxury, giữ dự phòng chiến dịch có nội dung riêng."
+    },
+    {
+      "id": "SCENE-PEARL-EAR",
+      "assets": [
+        "PEXELS-9421333",
+        "PEXELS-9428790"
+      ],
+      "primary": "PEXELS-9421333",
+      "relationship": "similar_shoot_different_earring_shapes",
+      "note": "Khuyên giọt dài và khuyên ngắn khác thiết kế. Không ghép thành nhiều góc cùng một sản phẩm ngọc trai."
+    },
+    {
+      "id": "SCENE-YELLOW-ATELIER",
+      "assets": [
+        "PEXELS-6665054",
+        "PEXELS-6665064",
+        "PEXELS-6665067"
+      ],
+      "primary": "PEXELS-6665054",
+      "relationship": "same_context_editorial",
+      "note": "Các góc cùng buổi atelier; chọn một ảnh chính cho bài viết, các ảnh khác dự phòng hoặc nội dung hậu trường."
+    },
+    {
+      "id": "SCENE-ORANGE-ATELIER",
+      "assets": [
+        "PEXELS-9849637",
+        "PEXELS-9849647",
+        "PEXELS-9849648"
+      ],
+      "primary": "PEXELS-9849647",
+      "relationship": "same_context_editorial",
+      "note": "Cùng cảnh thiết kế với vải cam, không phải ảnh sản phẩm và không chứng minh nhân sự/xưởng Huna."
+    },
+    {
+      "id": "SCENE-IVORY-SHIRT-RACK",
+      "assets": [
+        "PEXELS-17281873",
+        "PEXELS-17315934"
+      ],
+      "primary": "PEXELS-17281873",
+      "relationship": "multiple_shirts_same_rack_not_one_sku",
+      "note": "Giá treo nhiều áo sơ mi; không dùng ảnh này như góc cận của chiếc sơ mi đơn trong ảnh 22441297."
+    },
+    {
+      "id": "SCENE-WARM-ATELIER",
+      "assets": [
+        "PEXELS-9850083",
+        "PEXELS-9850411",
+        "PEXELS-9853459",
+        "PEXELS-9850415"
+      ],
+      "primary": "PEXELS-9850083",
+      "relationship": "related_atelier_editorial",
+      "note": "Cùng ngữ cảnh atelier tông gỗ; dùng minh họa câu chuyện thiết kế, không gán là xưởng Huna đã xác thực."
+    }
+  ]
+}

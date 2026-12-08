@@ -1,0 +1,141 @@
+{
+  "status": "reference_only_not_pipeline_approved",
+  "reference_candidates": [
+    {
+      "asset_id": "PEXELS-22441297",
+      "filename": "linen-clothing-pexels-22441297.jpg",
+      "role": "garment_reference_candidate",
+      "note": "Một chiếc sơ mi trên mắc; cần segmentation/loại mắc theo yêu cầu pipeline trước khi dùng làm garment input.",
+      "pipeline_tested": false,
+      "approved": false,
+      "allowed_as_result": false,
+      "display_roles": [
+        "proposed_display_pending_review",
+        "conditional_product_identity_review",
+        "proposed_display_pending_review",
+        "conditional_product_identity_review",
+        "conditional_product_identity_review"
+      ]
+    },
+    {
+      "asset_id": "PEXELS-7789139",
+      "filename": "linen-clothing-pexels-7789139.jpg",
+      "role": "apparel_pose_reference",
+      "note": "Một người, thân đầm chính diện; tay/tóc và chiều dài khung ảnh cần kiểm tra theo pipeline. Không phải ảnh garment riêng.",
+      "pipeline_tested": false,
+      "approved": false,
+      "allowed_as_result": false,
+      "display_roles": []
+    },
+    {
+      "asset_id": "PEXELS-7578401",
+      "filename": "woman-blazer-pexels-7578401.jpg",
+      "role": "upper_body_person_reference",
+      "note": "Người đơn, torso rõ nhưng tay cầm cốc/điện thoại và tư thế nghiêng; cần test pose/occlusion.",
+      "pipeline_tested": false,
+      "approved": false,
+      "allowed_as_result": false,
+      "display_roles": [
+        "proposed_display_pending_review",
+        "proposed_display_pending_review",
+        "proposed_display_pending_review",
+        "proposed_display_pending_review",
+        "proposed_display_pending_review"
+      ]
+    },
+    {
+      "asset_id": "PEXELS-9421333",
+      "filename": "pearl-earrings-pexels-9421333.jpg",
+      "role": "ear_pose_reference",
+      "note": "Góc tai nghiêng rõ, nhưng đã đeo khuyên giọt; chỉ tham khảo pose, không phải input sạch.",
+      "pipeline_tested": false,
+      "approved": false,
+      "allowed_as_result": false,
+      "display_roles": []
+    },
+    {
+      "asset_id": "PEXELS-9509659",
+      "filename": "jewelry-model-pexels-9509659.jpg",
+      "role": "jewelry_person_reference",
+      "note": "Tai/đường cổ dễ quan sát nhưng đã có khuyên và chuỗi ngọc trai; chưa phù hợp trực tiếp làm input sạch.",
+      "pipeline_tested": false,
+      "approved": false,
+      "allowed_as_result": false,
+      "display_roles": []
+    },
+    {
+      "asset_id": "PEXELS-14030665",
+      "filename": "jewelry-model-pexels-14030665.jpg",
+      "role": "jewelry_person_reference",
+      "note": "Chân dung rõ nhưng đã đeo trang sức và tay ở vùng cổ; cần kiểm tra tóc, tai và xử lý trang sức có sẵn.",
+      "pipeline_tested": false,
+      "approved": false,
+      "allowed_as_result": false,
+      "display_roles": [
+        "proposed_display_pending_review",
+        "proposed_display_pending_review",
+        "proposed_display_pending_review",
+        "proposed_display_pending_review",
+        "proposed_display_pending_review"
+      ]
+    }
+  ],
+  "rules": [
+    "person input: một người, tư thế phù hợp vùng cần thử, đủ mốc cơ thể, không nhiều người hoặc che khuất lớn.",
+    "garment/product reference: đúng sản phẩm, tách biệt người mẫu/editorial; segmentation theo pipeline cần được kiểm thử.",
+    "camera: stream thật; upload: ảnh người dùng hoặc demo được chọn và ghi nhãn rõ.",
+    "resultImg/after: kết quả từ đúng input và đúng sản phẩm; không thay bằng stock."
+  ],
+  "held_output_slot_ids": [
+    "SLOT-56b99009dbda",
+    "SLOT-c5ecfac11777",
+    "SLOT-d71db8acad7c",
+    "SLOT-66e31c76bc83",
+    "SLOT-9bd76a71c0ff",
+    "SLOT-ee78a0aab54a",
+    "SLOT-d4ec42f8335c",
+    "SLOT-ec938bf61a43",
+    "SLOT-6e8a59aaba83",
+    "SLOT-51b0f2a71ad8",
+    "SLOT-5af4cc757c43",
+    "SLOT-369c875454e6",
+    "SLOT-ad81ea265f42",
+    "SLOT-12d93be2cb39",
+    "SLOT-2c8d394f3aeb",
+    "SLOT-a229cb376d33",
+    "SLOT-4aedfec71c3b",
+    "SLOT-96cb8b348358",
+    "SLOT-b455a01477c7",
+    "SLOT-31554e35c8d0",
+    "SLOT-f5c8c464c024",
+    "SLOT-2c1e72584c8b",
+    "SLOT-ffba64c89e79",
+    "SLOT-3224df3e9950",
+    "SLOT-1a4231684915",
+    "SLOT-7fbfe131d294",
+    "SLOT-20c2e415d022",
+    "SLOT-b7b5fda26ae1",
+    "SLOT-58313c39ae52",
+    "SLOT-4f2970bd7d9a",
+    "SLOT-fe2e7b62eb42",
+    "SLOT-c52dcd89af18",
+    "SLOT-f18f9e381b5d",
+    "SLOT-d8946065df52",
+    "SLOT-ab938a3bc913",
+    "SLOT-f84a10cb8244",
+    "SLOT-2bd328d17d07",
+    "SLOT-241619dfa985",
+    "SLOT-de632475be28",
+    "SLOT-e74c13c598e0",
+    "SLOT-e54f3617d9ed",
+    "SLOT-39b5ec12fffc",
+    "SLOT-5fe5ad1174e5",
+    "SLOT-5f134c9fb95f",
+    "SLOT-786aed0e48f6",
+    "SLOT-8986b28da3ca",
+    "SLOT-2177308c986b",
+    "SLOT-7d8aba34c0bd",
+    "SLOT-3972bee12f01",
+    "SLOT-c1d1e07f42a3"
+  ]
+}

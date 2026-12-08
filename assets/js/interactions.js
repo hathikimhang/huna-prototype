@@ -268,7 +268,7 @@
     if (e.key === 'Escape') {
       document.querySelectorAll('#huna-confirm-modal').forEach(el => el.remove());
       document.querySelectorAll('#zoom-modal,#size-guide-modal').forEach(el => { el.classList.add('hidden'); el.classList.remove('flex'); });
-      lastFocus?.focus();
+      lastFocus?.focus({ preventScroll: true });
     }
     if (e.key === 'Enter' && e.target.matches('[data-huna-unavailable]')) e.target.click();
     if (e.key === 'Tab') {

@@ -1,6 +1,6 @@
 # Huna — Fashion & Jewelry Interactive Prototype
 
-Prototype static từ Google Stitch, dùng cho usability testing trước giai đoạn WordPress. Không có backend, AI thật, email/OTP thật hoặc thanh toán thật. Đã giữ 74 màn hình gốc, CSS nhúng, Tailwind config, Quicksand và màu thiết kế.
+Prototype static từ Google Stitch, dùng cho usability testing trước giai đoạn WordPress. Không có backend, AI thật, email/OTP thật hoặc thanh toán thật. Đã giữ 74 màn hình gốc, CSS nhúng, Tailwind config, Be Vietnam Pro và màu thiết kế.
 
 **Giới hạn cần xử lý để xem đầy đủ hình ảnh:** 70 URL ảnh gốc Googleusercontent chuyển hướng sang trang đăng nhập Google trong môi trường kiểm tra. Logo, banner, ảnh sản phẩm và ảnh Try-On có thể không hiển thị. Không có bản ảnh gốc trong ZIP để phục hồi; không thay bằng ảnh khác. Font và Tailwind đã lưu cục bộ. Xem `data/IMAGE_MAPPING.json` và `docs/MISSING_IMAGES.md`.
 

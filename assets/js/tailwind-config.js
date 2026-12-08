@@ -92,11 +92,11 @@ globalThis.tailwind.config = {
         'page-margin': '80px',
       },
       fontFamily: {
-        'title': ['"Quicksand"', 'sans-serif'],
-        'display': ['"Quicksand"', 'sans-serif'],
-        'headline': ['"Quicksand"', 'sans-serif'],
-        'body': ['"Quicksand"', 'sans-serif'],
-        'label': ['"Quicksand"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'display': ['"Be Vietnam Pro"', 'sans-serif'],
+        'headline': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
       },
       fontSize: {
         'hero-title': ['64px', { lineHeight: '76px', letterSpacing: '-0.5px', fontWeight: '600' }],

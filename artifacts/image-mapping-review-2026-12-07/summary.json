@@ -1,0 +1,44 @@
+{
+  "review_date": "2026-12-07",
+  "approval_status": "pending_user_review",
+  "source_integration": false,
+  "source_assets_modified": false,
+  "images_reviewed": 133,
+  "original_ids_mapped": 70,
+  "protected_logo_favicon_ids": 6,
+  "current_source_slots_reviewed": 1002,
+  "historical_inventory_usages": 1010,
+  "editorial_and_product_decisions": {
+    "editorial_proposal": 26,
+    "context_split_required": 7,
+    "conditional_product": 12,
+    "protected_keep": 6,
+    "missing_ui_asset": 3,
+    "missing_exact_product": 12,
+    "hold_same_product_angle": 2,
+    "input_reference_only": 1,
+    "ai_output_requires_real_result": 1
+  },
+  "style_tiers": {
+    "priority": 55,
+    "alternative": 35,
+    "reserve": 38,
+    "exclude_from_huna": 5
+  },
+  "unique_photos": 133,
+  "exact_duplicates": 0,
+  "corrupt_files": 0,
+  "minimum_longest_edge": 2160,
+  "unassigned_photos": 107,
+  "ai_reference_candidates": 6,
+  "ai_input_approved": 0,
+  "ai_result_slots_held": 50,
+  "global_find_replace_allowed": false,
+  "review_notes": [
+    "Một Image ID có thể cần nhiều đề xuất theo slot vì được dùng cho cả ảnh sản phẩm, người dùng và kết quả AI.",
+    "Ảnh stock chưa xác minh đúng SKU/chất liệu Huna; các vị trí thiếu ảnh đúng mẫu được đánh dấu chờ, không gán ảnh sai để lấp đủ.",
+    "Không đủ nhiều góc đúng chiếc blazer/nhẫn/vòng đang mang tên sản phẩm hiện tại; không tạo gallery bằng sản phẩm gần giống.",
+    "Giữ nguyên sáu Image ID logo/favicon.",
+    "Không chạy AI inference, không thay ảnh người dùng/camera hoặc tạo kết quả Before/After giả."
+  ]
+}

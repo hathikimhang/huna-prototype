@@ -1,8 +1,44 @@
-/* Shared responsive navigation, footer, back control and catalog drawer. */
+/* Shared responsive navigation, footer and catalog drawer. */
 (() => {
   'use strict';
   const $ = (s, root=document) => root.querySelector(s);
   const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+  const responsiveImages = new WeakSet();
+  function prepareImage(img) {
+    const src = img.getAttribute('src') || '';
+    if (!src.includes('/assets/images/')) return;
+    const keepEager = Boolean(img.closest('header,#hero-banner')) || /pexels-(7578401|36823005)\.jpg/i.test(src);
+    if (!img.hasAttribute('loading')) img.loading = keepEager ? 'eager' : 'lazy';
+    if (!img.hasAttribute('decoding')) img.decoding = 'async';
+    if (/\.webp(?:\?|$)/i.test(src) && !/\/banners\//i.test(src) && !/\/virtual-tryon\//i.test(src) && !responsiveImages.has(img)) {
+      const thumb = src.replace(/\.webp(?=\?|$)/i, '-600.webp');
+      img.setAttribute('srcset', `${thumb} 600w, ${src} 1600w`);
+      const setSizes = () => { const width = Math.ceil(img.getBoundingClientRect().width); if (width > 0) img.setAttribute('sizes', `${width}px`); };
+      setSizes();
+      if (window.ResizeObserver) new ResizeObserver(setSizes).observe(img);
+      responsiveImages.add(img);
+    }
+  }
+  $$('img').forEach(prepareImage);
+  if (window.MutationObserver && document.body) {
+    new MutationObserver(records => records.forEach(record => record.addedNodes.forEach(node => {
+      if (node.nodeType !== 1) return;
+      if (node.matches?.('img')) prepareImage(node);
+      node.querySelectorAll?.('img').forEach(prepareImage);
+    }))).observe(document.body, { childList: true, subtree: true });
+  }
+  const announcement = $('#announcement-bar');
+  if(announcement){
+    const text=$('p',announcement), shell=announcement.firstElementChild;
+    if(text&&shell){
+      const messages=['Khám phá bộ sưu tập Xuân – Hè 2027','Ưu đãi đến 20% cho các sản phẩm chọn lọc','Miễn phí vận chuyển cho đơn hàng từ 500.000đ','Trải nghiệm thử đồ ảo cùng công nghệ AI','Khám phá trang sức và trang phục mới mỗi tuần','Tỏa sáng theo phong cách riêng cùng HUNA','Đặt hàng qua Hotline: (028) 3839 9009','Mua sắm trực tuyến – Giao hàng toàn quốc'];
+      text.classList.remove('text-balance');text.classList.add('huna-announcement-track');
+      const group=document.createElement('span');group.className='huna-announcement-group';
+      messages.forEach(message=>{const item=document.createElement('span');item.textContent=message;const separator=document.createElement('span');separator.textContent='•';separator.setAttribute('aria-hidden','true');group.append(item,separator);});
+      const copy=group.cloneNode(true);copy.setAttribute('aria-hidden','true');text.replaceChildren(group,copy);
+      announcement.classList.add('huna-announcement');shell.classList.add('huna-announcement-window');
+    }
+  }
   const nav = $('#primary-nav');
   const path = '../../pages/';
   const route = {
@@ -35,13 +71,20 @@
     const wrapper=$$('div',nav).find(d=>d.querySelector('button')?.textContent.includes('Phòng thử đồ ảo'));
     if(wrapper){
       const button=$('button',wrapper), menu=$('[role=menu]',wrapper);
-      button.setAttribute('aria-expanded','false');
+      const setTryonMenuOpen=open=>{menu.classList.toggle('huna-sub-open',open);menu.classList.toggle('hidden',!open);button.setAttribute('aria-expanded',String(open));};
+      setTryonMenuOpen(false);
       const items=$$('a',menu); setLink(items[0],route.tryon+'?tab=apparel','Thử trang phục'); setLink(items[1],route.tryon+'?tab=jewelry','Thử trang sức');
-      button.addEventListener('click',e=>{e.preventDefault();const open=!menu.classList.contains('huna-sub-open');menu.classList.toggle('huna-sub-open',open);menu.classList.toggle('hidden',!open);button.setAttribute('aria-expanded',String(open));});
-      document.addEventListener('click',e=>{if(!wrapper.contains(e.target)){menu.classList.remove('huna-sub-open');menu.classList.add('hidden');button.setAttribute('aria-expanded','false');}});
+      const mobileMenu=()=>matchMedia('(max-width:1199px)').matches;
+      button.addEventListener('click',e=>{e.preventDefault();setTryonMenuOpen(mobileMenu()?!menu.classList.contains('huna-sub-open'):true);});
+      wrapper.addEventListener('mouseenter',()=>{if(!mobileMenu())setTryonMenuOpen(true);});
+      wrapper.addEventListener('mouseleave',()=>{if(!mobileMenu()&&!wrapper.contains(document.activeElement))setTryonMenuOpen(false);});
+      wrapper.addEventListener('focusin',()=>{if(!mobileMenu())setTryonMenuOpen(true);});
+      wrapper.addEventListener('focusout',e=>{if(!wrapper.contains(e.relatedTarget))setTryonMenuOpen(false);});
+      wrapper.addEventListener('keydown',e=>{if(e.key==='Escape'){setTryonMenuOpen(false);button.focus();}});
+      document.addEventListener('click',e=>{if(!wrapper.contains(e.target))setTryonMenuOpen(false);});
     }
     nav.classList.add('huna-mobile-nav');
-    $$('a[aria-haspopup="true"]',nav).filter(a=>!a.closest('.group\\/tryon')).forEach(a=>a.addEventListener('click',e=>{if(matchMedia('(max-width:1023px)').matches){e.preventDefault();const menu=a.parentElement.querySelector('[role=menu]');if(!menu)return;const open=!menu.classList.contains('huna-sub-open');menu.classList.toggle('huna-sub-open',open);menu.classList.toggle('hidden',!open);a.setAttribute('aria-expanded',String(open));}}));
+    $$('a[aria-haspopup="true"]',nav).filter(a=>!a.closest('.group\\/tryon')).forEach(a=>a.addEventListener('click',e=>{if(matchMedia('(max-width:1199px)').matches){e.preventDefault();const menu=a.parentElement.querySelector('[role=menu]');if(!menu)return;const open=!menu.classList.contains('huna-sub-open');menu.classList.toggle('huna-sub-open',open);menu.classList.toggle('hidden',!open);a.setAttribute('aria-expanded',String(open));}}));
     const header=$('#site-header'), shell=header?.firstElementChild;
     if(shell){
       const toggle=document.createElement('button'); toggle.id='huna-menu-toggle';toggle.type='button';toggle.setAttribute('aria-label','Mở menu');toggle.setAttribute('aria-expanded','false');toggle.innerHTML='<span class="material-symbols-outlined" aria-hidden="true">menu</span>';
@@ -76,7 +119,7 @@
   const footer=$('#site-footer');
   if(footer){
     const logo=$('#brand-logo img')?.getAttribute('src')||'';
-    footer.innerHTML=`<div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin"><div class="huna-footer-grid"><section><a href="${path}01-home-brand/home.html" class="huna-footer-logo"><img src="${logo}" alt="Huna — Fashion &amp; Jewelry" class="h-9 w-auto object-contain"></a><p class="font-body text-body-sm text-light-on-surface-variant mt-3">Thời trang &amp; Trang sức</p><p class="font-body text-body-sm text-light-on-surface-variant mt-2">Khám phá phong cách riêng cùng công nghệ thử đồ ảo AI.</p></section><section><h2 class="font-body text-label-lg font-semibold">Chính sách</h2><a href="${path}07-blog-support/shopping-policy.html">Chính sách mua hàng</a><a href="${path}07-blog-support/return-policy.html">Chính sách đổi trả</a><a href="${path}07-blog-support/privacy-policy.html">Chính sách bảo mật</a></section><section><h2 class="font-body text-label-lg font-semibold">Hỗ trợ khách hàng</h2><a href="${path}04-shopping-checkout/order-lookup.html">Tra cứu đơn hàng</a><a href="${path}03-virtual-tryon/try-on-guide.html#faq">Câu hỏi thường gặp</a></section><section class="huna-contact-column"><h2 class="font-body text-label-lg font-semibold">Thông tin liên hệ</h2><p class="huna-contact-row mt-3"><span class="material-symbols-outlined" aria-hidden="true">call</span><span class="huna-contact-text"><a href="tel:+842838399009">(028) 3839 9009</a></span></p><p class="huna-contact-row"><span class="material-symbols-outlined" aria-hidden="true">mail</span><span class="huna-contact-text"><a href="mailto:hello@huna.vn">hello@huna.vn</a></span></p><p class="huna-contact-row huna-contact-address"><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span class="huna-contact-text">502 Nguyễn Huệ, Quận 1, TP. HCM</span></p></section></div><div class="border-t border-light-outline-variant mt-8 pt-5 text-center font-body text-body-sm text-light-on-surface-variant">© 2026 Huna. All rights reserved.</div></div>`;
+    footer.innerHTML=`<div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin"><div class="huna-footer-grid"><section><a href="${path}01-home-brand/home.html" class="huna-footer-logo"><img src="${logo}" alt="Huna — Fashion &amp; Jewelry" class="h-9 w-auto object-contain"></a><p class="font-body text-body-sm text-light-on-surface-variant mt-3">Thời trang &amp; Trang sức</p><p class="font-body text-body-sm text-light-on-surface-variant mt-2">Khám phá phong cách riêng cùng công nghệ thử đồ ảo AI.</p></section><section><h2 class="font-body text-label-lg font-semibold">Chính sách</h2><a href="${path}07-blog-support/shopping-policy.html">Chính sách mua hàng</a><a href="${path}07-blog-support/return-policy.html">Chính sách đổi trả</a><a href="${path}07-blog-support/privacy-policy.html">Chính sách bảo mật</a></section><section><h2 class="font-body text-label-lg font-semibold">Hỗ trợ khách hàng</h2><a href="${path}01-home-brand/about.html">Giới thiệu</a><a href="${path}04-shopping-checkout/order-lookup.html">Tra cứu đơn hàng</a><a href="${path}03-virtual-tryon/try-on-guide.html#faq">Câu hỏi thường gặp</a></section><section class="huna-contact-column"><h2 class="font-body text-label-lg font-semibold">Thông tin liên hệ</h2><p class="huna-contact-row mt-3"><span class="material-symbols-outlined" aria-hidden="true">call</span><span class="huna-contact-text"><a href="tel:+842838399009">(028) 3839 9009</a></span></p><p class="huna-contact-row"><span class="material-symbols-outlined" aria-hidden="true">mail</span><span class="huna-contact-text"><a href="mailto:hello@huna.vn">hello@huna.vn</a></span></p><p class="huna-contact-row huna-contact-address"><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span class="huna-contact-text">502 Nguyễn Huệ, Quận 1, TP. HCM</span></p></section></div><div class="border-t border-light-outline-variant mt-8 pt-5 text-center font-body text-body-sm text-light-on-surface-variant">© 2026 Huna. All rights reserved.</div></div>`;
   }
   const hero=$('#hero-banner'); if(hero){hero.classList.add('huna-fullscreen-hero');const header=$('#site-header'),announcement=$('#announcement-bar');const measure=()=>document.documentElement.style.setProperty('--huna-header-height',`${(header?.getBoundingClientRect().height||0)+(announcement?.getBoundingClientRect().height||0)}px`);measure();window.addEventListener('resize',measure,{passive:true});if(window.ResizeObserver){const observer=new ResizeObserver(measure);if(header)observer.observe(header);if(announcement)observer.observe(announcement);hero._hunaViewportObserver=observer;}document.fonts?.ready?.then(measure);}
   if(location.pathname.includes('/03-virtual-tryon/try-on-guide')){
@@ -91,11 +134,6 @@
     });
     const cta=$$('section').find(s=>/Trải nghiệm ngay hôm nay/i.test(s.textContent)&&/Sẵn sàng trải nghiệm/i.test(s.textContent));if(cta)cta.remove();
     const faq=$$('#faq-heading')[0]?.closest('section');if(faq)faq.id='faq';
-  }
-  const main=$('main'), hasBanner=main&&$$('section',main).some(s=>/banner/i.test(s.id)||s.hasAttribute('data-component-type')&&s.getAttribute('data-component-type')==='banner'||s.hasAttribute('data-component-id')&&s.getAttribute('data-component-id')==='page-title-banner');
-  if(hasBanner&&!/\/home\.html$/.test(location.pathname)){
-    const banner=$$('section',main).find(s=>/banner/i.test(s.id)||s.getAttribute('data-component-type')==='banner'||s.getAttribute('data-component-id')==='page-title-banner');
-    if(banner){const back=document.createElement('button');back.className='huna-page-back';back.type='button';back.innerHTML='<span class="material-symbols-outlined" aria-hidden="true">arrow_back</span><span>Quay lại</span>';back.addEventListener('click',()=>{const ref=document.referrer;try{if(ref&&new URL(ref).origin===location.origin&&history.length>1)history.back();else location.href=route.about.replace('about.html','home.html')}catch{location.href=route.about.replace('about.html','home.html')}});banner.prepend(back);}
   }
   const sidebar=$('#filter-sidebar'), catalog=$('#shop-catalog');
   if(sidebar&&catalog){

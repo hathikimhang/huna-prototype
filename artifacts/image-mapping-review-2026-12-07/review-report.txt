@@ -1,0 +1,63 @@
+HUNA — KẾT QUẢ REVIEW MAPPING (07/12/2026)
+
+TRẠNG THÁI: Chờ người dùng review; chưa tích hợp vào source.
+
+CHẤT LƯỢNG
+133/133 ảnh giải mã được; kích thước và SHA-256 khớp bộ thu thập.
+0 trùng byte; dHash 256-bit không tìm thấy cặp gần trùng dưới ngưỡng 40; 8 nhóm cảnh được ghi chú thủ công để hạn chế lặp thị giác.
+Không phát hiện watermark nhìn thấy trong lượt rà soát. Đây không phải kiểm định forensic.
+55 ưu tiên · 35 thay thế · 38 dự phòng · 5 không đề xuất theo Soft Minimal Luxury.
+Ảnh 18054143 được chuyển dự phòng vì hạt film/nét mặt mềm; ảnh texture/bokeh không bị loại chỉ theo metric nét.
+
+MAPPING
+70 Image ID được đối chiếu với 1.002 binding source hiện tại. Inventory lịch sử có 1.010 usage.
+6 Image ID nhận diện/logo/favicon giữ nguyên.
+Có những URL dùng cho nhiều vai trò, do đó không được global find/replace.
+
+12 IMAGE ID CHƯA CÓ ẢNH ĐÚNG MẪU SẢN PHẨM:
+IMG-D60D895A217F — Vòng tay kim cương mảnh
+IMG-245EE68ECF05 — Chân váy xếp ly satin
+IMG-757CA5CFC9C5 — Áo Polo Dệt Kim Merino Nam
+IMG-D42DB0DAE120 — Áo khoác wool cắt ngắn charcoal
+IMG-1FBE56033501 — Nhẫn Signet Vàng Khối Unisex
+IMG-5EC34D4119E9 — Quần Tây Wool Ống Suông
+IMG-47522C95ED0B — Áo Măng Tô Dạ Camel
+IMG-8B7A96BC0CA3 — Đầm Lụa Midi Cổ Đổ / Cổ V
+IMG-0D4BA88D1B13 — Áo Khoác Trench Lụa Kem
+IMG-D966006C0E77 — Áo Blouse Lụa Champagne
+IMG-409AC15B622F — Lắc Tay Bạc Thanh Mảnh
+IMG-5714EA8E19BB — Áo Len Cashmere Cổ Tròn
+
+2 GÓC CHỤP CHƯA CÓ ẢNH CÙNG CHIẾC:
+IMG-8DD9374EBEF9 — Blazer Linen Pháp — góc nghiêng
+IMG-127E4A725917 — Blazer Linen Pháp — chi tiết ve áo/khuy
+
+CÁC VỊ TRÍ GIAO DIỆN / AI CẦN GIỮ CHỜ:
+IMG-27761D0145B7 — Gương thử đồ ảo thông minh — Chỉ có ảnh mua sắm trên laptop; không có gương thông minh hoặc giao diện Huna. Không đề xuất thay trực tiếp vị trí này.
+IMG-9FC9321B513C — Phòng thử đồ ảo / không gian thử đồ — Không có ảnh phòng thử hoặc giao diện Huna. Ảnh atelier và laptop không thể đại diện trực tiếp cho phòng thử AI.
+IMG-6F3FB48C8086 — Mockup điện thoại AI Huna — Ảnh laptop chỉ có thể dùng cho bài viết mua sắm trực tuyến. Chưa có mockup điện thoại chứa giao diện Huna, không thay trực tiếp.
+IMG-6899C571D0F4 — Chân dung / ảnh camera mẫu — Chỉ tham khảo chân dung cho thử trang sức; ảnh đã có trang sức, chưa đạt kiểm thử AI. Không tự gán stock vào camera thật hay ảnh người dùng tải lên.
+IMG-BDF37FB01D08 — Kết quả thử trang sức / resultImg — Ảnh người mẫu stock chỉ tham khảo phong cách; không phải kết quả của ảnh đầu vào và trang sức Huna. Không thay trực tiếp các vùng kết quả AI.
+
+SẢN PHẨM NHIỀU GÓC
+Các family blazer, sơ mi, cuff và nhẫn chỉ có một phương án chính hoặc các mẫu thay thế khác nhau; không dùng chúng như nhiều góc cùng SKU.
+Bộ đầm olive 7789137/7789139/7789140/7789143 thể hiện cùng chiếc về mặt thị giác, nhưng chưa tương ứng SKU Huna hiện tại và không thay cho đầm satin champagne p1.
+
+AI VIRTUAL TRY-ON
+6 ảnh chỉ là tham khảo person/garment/pose; chưa chạy thử pipeline nên 0 ảnh được chứng nhận input AI.
+50 binding ảnh kết quả được giữ chờ kết quả thật. Camera/upload không gán stock tự động.
+
+ẢNH CHƯA GÁN
+107 ảnh chưa được chọn vào binding hiện tại, bao gồm ảnh dự phòng và tham khảo. Từng ảnh có đề xuất vị trí/nội dung trong unused-assets.csv/json.
+5 ảnh lệch phong cách không được đề xuất để lấp chỗ trống trên Huna.
+
+FILE REVIEW
+index.html: gallery offline; giữ thư mục image-assets-review-2026-12-07 cạnh thư mục này để preview hoạt động.
+mapping-70.csv/json: quyết định theo Image ID.
+placement-mapping.csv/json: đề xuất cụ thể từng vị trí.
+asset-review-133.csv/json: kiểm tra và vai trò từng ảnh.
+product-consistency.json: nhóm sản phẩm và các góc thiếu.
+ai-input-review.json: phân biệt hiển thị / person / garment / kết quả.
+unused-assets.csv/json: vị trí dự phòng cho ảnh dư.
+
+Không chỉnh ảnh, không sửa app/source/dist, không commit hoặc push.

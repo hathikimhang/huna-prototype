@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Homepage entry point, query preserved, header/footer routing",
+    "status": "FAIL",
+    "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('footer a[href*=\"about.html\"]').first()\u001b[22m\n"
+  },
+  {
+    "name": "Header search loading, results, Enter and result product identity",
+    "status": "PASS"
+  },
+  {
+    "name": "Homepage wishlist one click and persistence",
+    "status": "PASS"
+  },
+  {
+    "name": "Homepage cart adds once; mini cart opens/closes without scroll loss",
+    "status": "FAIL",
+    "error": "Expected values to be strictly equal:\n\n0 !== 300\n"
+  },
+  {
+    "name": "Product card detail identity, variant, qty, cart and wishlist",
+    "status": "PASS"
+  },
+  {
+    "name": "Wishlist add-to-cart keeps wishlist, remove persists",
+    "status": "PASS"
+  },
+  {
+    "name": "Cart quantity and selected items persist through reload",
+    "status": "PASS"
+  },
+  {
+    "name": "Guest checkout only selected items, success, order detail and leftover cart",
+    "status": "FAIL",
+    "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/pages/04-shopping-checkout/order-success.html\" until \"load\"\n============================================================"
+  },
+  {
+    "name": "Email OTP invalid, valid, reset password success",
+    "status": "PASS"
+  },
+  {
+    "name": "Login, account dropdown and logout synchronize state",
+    "status": "FAIL",
+    "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#account-dropdown .logout-trigger')\u001b[22m\n"
+  },
+  {
+    "name": "Virtual Try-On guest sample processing result tabs error retry and cart",
+    "status": "PASS"
+  },
+  {
+    "name": "Reset demo clears shared and session order/auth state",
+    "status": "PASS"
+  },
+  {
+    "name": "Runtime errors during flow tests",
+    "status": "PASS",
+    "errors": []
+  }
+]

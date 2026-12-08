@@ -1,0 +1,64 @@
+5A6147B3A8E1|4735885,19564918,13924051|editorial_proposal|Bộ sưu tập Dây chuyền|Flat-lay dây chuyền tông vàng, nền ngà phù hợp Soft Minimal Luxury. Không xác nhận vàng 18K hay mặt đá đúng SKU.
+0CD03BBA4FA3|36823005,31605846|context_split_required|Khuyên tai ngọc trai / các minh họa dùng chung URL|Ưu tiên khoen ngọc trai trên đĩa ngà cho nhóm khuyên tai. Những vị trí hướng dẫn trang phục phải tách khỏi ảnh trang sức; không thay toàn bộ URL.
+1EFBA0CF0186|30541171,33222151|conditional_product|Nhẫn vàng chế tác|Hợp danh mục nhẫn tông vàng; cần xác nhận hình dáng, số nhẫn và vật liệu trước khi gắn tên sản phẩm.
+27761D0145B7|7007174|missing_ui_asset|Gương thử đồ ảo thông minh|Chỉ có ảnh mua sắm trên laptop; không có gương thông minh hoặc giao diện Huna. Không đề xuất thay trực tiếp vị trí này.
+ED750491748C|6461325,9850083|editorial_proposal|Không gian trưng bày|Giá treo tông trung tính phù hợp ảnh minh họa. Không mô tả cửa hàng stock là không gian Huna thật.
+29AD6D2A41FD|10619446,39655098|editorial_proposal|Bộ sưu tập Tối Giản Unisex|Nhóm người mẫu tailoring trung tính; là ảnh editorial, không chứng minh từng sản phẩm nằm trong bộ sưu tập.
+F5CFA8C31564|14509641|conditional_product|Lắc tay xích mảnh|Cổ tay, vòng mảnh và áo kem phù hợp tông Huna; cấu trúc xích và vàng 18K chưa xác nhận.
+2B1D59890E61|4735885,13924051|conditional_product|Dây chuyền hai tầng|Có cấu trúc layer; cần xác nhận đúng số tầng, mặt dây và chất liệu. Không ghép hai ảnh này làm góc chụp cùng SKU.
+D60D895A217F||missing_exact_product|Vòng tay kim cương mảnh|Bộ stock chưa có ảnh xác nhận vòng tennis kim cương mảnh. Không dùng vòng cuff hoặc vòng mặt treo thay cho sản phẩm này.
+245EE68ECF05||missing_exact_product|Chân váy xếp ly satin|Không có chân váy xếp ly phù hợp. Quần culottes trong ảnh 3153460 không phải chân váy; ảnh resultImg dùng chung phải giữ trống chờ kết quả thật.
+9FC9321B513C||missing_ui_asset|Phòng thử đồ ảo / không gian thử đồ|Không có ảnh phòng thử hoặc giao diện Huna. Ảnh atelier và laptop không thể đại diện trực tiếp cho phòng thử AI.
+3A4215253DCA|6461325,17281873|editorial_proposal|Giá treo tủ đồ tối giản|Giá treo gọn, màu kem và be; phù hợp mục giới thiệu phong cách. Chọn một ảnh chính, ảnh còn lại dự phòng.
+8DD9374EBEF9|7578401|hold_same_product_angle|Blazer Linen Pháp — góc nghiêng|Chỉ dùng 7578401 làm tham chiếu cùng phương án ảnh chính. Chưa có góc nghiêng chứng minh đúng chiếc blazer đó; không lấp thumbnail góc nghiêng bằng ảnh blazer khác.
+BA27258D3DB7|12585697|conditional_product|Khuyên tai khoen xoắn|Có khoen tông vàng trên gương, nhưng chưa xác nhận chi tiết xoắn hoặc chất liệu Champagne. Cần duyệt hình dáng trước khi dùng cho SKU.
+C247FD7EC7C4|6461325,22441297|editorial_proposal|Bộ sưu tập Atelier Linen|Tủ đồ trung tính hoặc sơ mi ngà phù hợp chủ đề linen; không dùng làm ảnh kết quả AI trong các binding result dùng chung.
+A704DEBBE270|8465934,14935628|editorial_proposal|Vải lụa kem và phụ kiện|Ảnh vải kem phù hợp chất liệu và màu. Không có kẹp tóc vàng, vì vậy mô tả nhắc kẹp tóc cần được duyệt chỉnh khi tích hợp.
+0E1BD2C86966|4889719|conditional_product|Dây chuyền mặt tròn tối giản|Đúng dạng mặt tròn, dây mảnh và tông vàng. Chưa xác nhận vàng 18K hoặc đúng mẫu Huna.
+2662233BD3DA|4735888,9585690|editorial_proposal|Editorial cận trang sức|Flat-lay trung tính phù hợp. Bề mặt là đĩa/nền be, không phải khối đá gốc; cần duyệt alt mới thay vì giữ mô tả sai.
+757CA5CFC9C5||missing_exact_product|Áo Polo Dệt Kim Merino Nam|Không có áo polo nam đúng kiểu trong 133 ảnh. Không dùng sơ mi, blazer hoặc đầm thay thế.
+6F3FB48C8086|7007174|missing_ui_asset|Mockup điện thoại AI Huna|Ảnh laptop chỉ có thể dùng cho bài viết mua sắm trực tuyến. Chưa có mockup điện thoại chứa giao diện Huna, không thay trực tiếp.
+6899C571D0F4|14030665,9509659|input_reference_only|Chân dung / ảnh camera mẫu|Chỉ tham khảo chân dung cho thử trang sức; ảnh đã có trang sức, chưa đạt kiểm thử AI. Không tự gán stock vào camera thật hay ảnh người dùng tải lên.
+D42DB0DAE120||missing_exact_product|Áo khoác wool cắt ngắn charcoal|Không có đúng áo wool cắt ngắn. Blazer xám hay suit đen là sản phẩm khác; resultImg liên quan phải là kết quả thật của sản phẩm được chọn.
+1FBE56033501||missing_exact_product|Nhẫn Signet Vàng Khối Unisex|Không có nhẫn signet mặt phẳng tương ứng. Nhẫn solitaire hoặc nhẫn band không phải phương án thay đúng sản phẩm.
+5EC34D4119E9||missing_exact_product|Quần Tây Wool Ống Suông|Không có ảnh riêng quần wool dài đúng mẫu. Không dùng culottes, jeans hoặc cả bộ suit làm ảnh xác nhận sản phẩm này.
+61C730A7B9B3|8483832|context_split_required|Suit ngà / ảnh kết quả AI dùng chung|Ảnh có hai bộ suit mint và trắng, chỉ hợp editorial bộ sưu tập. Chưa có ảnh riêng bộ suit ngà đúng SKU; không dùng làm kết quả AI hoặc ảnh Sau khi thử.
+F2F2D222DDC8|38827915,39144951|context_split_required|Editorial vòng tay / result mẫu|Cuff hở hoặc cổ tay phối váy ngà phù hợp bài viết. Ảnh resultImg dùng chung không được thay bằng stock chưa chạy AI.
+77C89FB1B73D|12753202,8105129|editorial_proposal|Bộ sưu tập Phụ kiện|Flat-lay phụ kiện tông vàng, nền sáng. Nếu dùng cho sản phẩm Nhẫn Hoa Vàng Hồng, chưa có mẫu hình hoa đúng và cần để chờ.
+C94BDA9CFDF6|14030665,10403793,4735888|editorial_proposal|Bộ sưu tập Lumina|Ưu tiên chân dung ngọc trai nền be hoặc flat-lay trang sức sáng. Không tự gán ảnh này vào resultImg trong hướng dẫn AI.
+DADCB29D291F|13924051|editorial_proposal|Blog phối dây chuyền cùng áo trắng|Hợp chủ đề phối dây chuyền; ảnh là áo len trắng, không phải áo lụa. Cần duyệt sửa mô tả chất liệu tương ứng khi tích hợp.
+57BFC0597DE2|7789137,7789139,7789143|conditional_product|Váy tối giản|Bộ ảnh cùng đầm olive có thể review cho phương án thay mẫu. Không xác nhận chất liệu lụa, màu kem hoặc thiết kế như tên gốc; chưa gắn vào SKU lụa.
+AE3EF74535FB|7578401|context_split_required|Người mẫu / gallery Blazer Linen Pháp / input mẫu|Tại gallery chỉ tham chiếu cùng ảnh chính 7578401, chưa có góc người mẫu riêng cùng blazer. Tại upload/camera không tự dùng ảnh sản phẩm thay ảnh người dùng.
+4CBD656EFA79|38827915,4735888|editorial_proposal|Bộ sưu tập Di Sản Vàng|Bề mặt vàng và bố cục tĩnh tối giản phù hợp chủ đề; tên 18K là nội dung danh mục, không phải thông tin vật liệu được xác minh từ stock.
+6BEE0937E568|14509641,39144951|editorial_proposal|Người mẫu phối vòng tay|Phù hợp chủ đề phụ kiện trên cổ tay; không có cùng áo lụa xanh gốc, cần duyệt alt/caption.
+0748E24F4578|12427696,33222151|editorial_proposal|Blog nhẫn trên nền xám|Nền xám và ánh sáng mềm phù hợp. Nhẫn có tông bạc hoặc vàng hồng, không khẳng định vàng 18K.
+47522C95ED0B||missing_exact_product|Áo Măng Tô Dạ Camel|Không có măng tô dáng dài trong bộ stock. Blazer camel ngắn 7970146 không phải áo măng tô.
+7B3A8B345313|4816596|conditional_product|Áo Blazer Linen Cát / blazer-linen|Blazer màu cát phù hợp màu và phom tổng thể; chưa xác nhận linen, chi tiết khuy hoặc cùng mẫu Huna. Chỉ có một ảnh chính, không ghép với các blazer kem/camel khác.
+4C4E54A84E02|14030665,10619446|editorial_proposal|Page Banner Bộ sưu tập Lumina|Chân dung ngọc trai cho mobile/card dọc; studio trắng cho khung ngang. Cần review crop desktop trước khi chốt, không thay kích thước banner.
+CFDEA81970EB|10619446,14030665|editorial_proposal|Hero Banner Trang chủ|Ưu tiên ảnh ngang nhóm tailoring trắng cho desktop; chân dung nền be là lựa chọn mobile. Không dùng ảnh dọc cắt ngang làm mất mặt hoặc trang sức; giữ bố cục và slider hiện tại.
+1C638C3F6787|6461325,22441297,7789137|editorial_proposal|Bộ sưu tập Hè Tối Giản|Bảng màu kem, olive và linen-look, ánh sáng tự nhiên. Không khẳng định thành phần vải của sản phẩm stock.
+8B7A96BC0CA3||missing_exact_product|Đầm Lụa Midi Cổ Đổ / Cổ V|Không có đầm satin champagne với đúng cổ đổ/cổ V. Đầm olive có cổ và chất liệu khác; không thay cho p1 hoặc dress-silk-midi và không dùng làm kết quả AI.
+0D4BA88D1B13||missing_exact_product|Áo Khoác Trench Lụa Kem|Không có trench đúng kiểu. Blazer trắng/camel ngắn không phù hợp tên và kiểu áo trench.
+969049127810|10543120,12074236|editorial_proposal|Bộ sưu tập Dạ Tiệc Champagne|Đầm đen/ngọc trai và chân dung đơn sắc là lựa chọn editorial. Ảnh 10543120 ánh đèn mạnh hơn Huna; chỉ là phương án phụ.
+1493F3181D42|10182310,7148007|editorial_proposal|Bộ sưu tập Studio Tinh Xảo|Suit đen trên nền trung tính làm ảnh chính; ảnh atelier chỉnh mannequin làm phương án kể chuyện thiết kế.
+D966006C0E77||missing_exact_product|Áo Blouse Lụa Champagne|Không có blouse satin champagne đúng kiểu. Không dùng sơ mi cotton/linen hoặc blazer làm ảnh thay SKU.
+A8DDD4051D11|22441297|conditional_product|Áo Sơ Mi Linen Trắng Ngà|Sơ mi trắng ngà chụp một sản phẩm trên mắc, phù hợp danh mục. Chưa xác nhận linen, giới tính, cổ và khuy đúng mẫu gốc; không dùng dãy sơ mi khác làm góc cận cùng chiếc.
+F12AD7FC52C7|22441297,7789137|editorial_proposal|Bộ Sưu Tập Mùa Hạ|Màu ngà và olive phù hợp chủ đề mùa hạ, dùng editorial không suy ra đúng SKU.
+409AC15B622F||missing_exact_product|Lắc Tay Bạc Thanh Mảnh|Chưa có lắc bạc mảnh đúng mẫu. Không thay bằng vòng tông vàng và giữ tên bạc.
+73231FDE2B27|12427696|editorial_proposal|Editorial vòng tennis và nhẫn|Có cặp nhẫn trên nền xám nhưng không có vòng tennis. Chỉ phù hợp nếu duyệt đổi nội dung thành nhẫn; chưa thay trực tiếp với caption gốc.
+EC75BBD8C6D8|36823005,12585697|editorial_proposal|Editorial Bông tai tinh xảo|Khuyên ngọc trai hoặc khoen trên gương phù hợp bố cục tối giản. Không trộn hai ảnh thành một bộ góc chụp cùng sản phẩm.
+4E54BCA657E2|30541171,33222151|context_split_required|Bộ sưu tập Nhẫn / Nhẫn Bản Phẳng|Dùng ảnh nhẫn cho collection card. Sản phẩm Nhẫn Bản Phẳng chưa có ảnh đúng thiết kế, không tự dùng nhẫn đính đá cho SKU bản phẳng.
+D54E42EAE068|36823005|conditional_product|Khuyên tai ngọc trai baroque|Có giọt ngọc trai trên khoen tông vàng, không xác nhận baroque, vàng hồng hoặc đúng mẫu Huna. Không ghép với ảnh model đeo khuyên khác kiểu.
+109D625F9F3D|12427696,10976653|context_split_required|Cặp Nhẫn Đôi Lumina / result mẫu|Chọn một ảnh cặp nhẫn làm phương án sản phẩm; hai nguồn có thiết kế khác nhau, không phải hai góc cùng cặp. Chưa có bản xoắn vàng/bạch kim đúng mô tả; resultImg cần kết quả thật.
+BDF37FB01D08|14030665|ai_output_requires_real_result|Kết quả thử trang sức / resultImg|Ảnh người mẫu stock chỉ tham khảo phong cách; không phải kết quả của ảnh đầu vào và trang sức Huna. Không thay trực tiếp các vùng kết quả AI.
+A63EBE7DF45B|12753202,4735888|editorial_proposal|Blog khay trang sức|Khay trắng và phụ kiện tông vàng phù hợp. Không có cùng vòng tay/nhẫn kim cương gốc; alt không được khẳng định loại đá chưa xác minh.
+17EBA5E3CCE9|7578401|conditional_product|Áo Blazer Linen Pháp — ảnh chính|Chọn một blazer kem duy nhất làm phương án review cho family blazer_france; không chứng minh chất liệu linen hoặc đúng mẫu. Chưa có ảnh nghiêng, sau và macro của cùng chiếc.
+E181B7B67628|38827915,28933800|conditional_product|Vòng Cuff Vàng Champagne|Cuff hở và vòng trên bục là hai sản phẩm khác nhau. Ưu tiên một ảnh 38827915; không dùng 28933800 như góc thứ hai của cùng cuff. Chưa xác nhận vàng 18K.
+D6397808B129|10799226|editorial_proposal|Blog nhẫn trên tay|Phù hợp ảnh minh họa nhẫn và bàn tay, không coi ảnh tay cầm cốc là input ring AI đã đạt chuẩn.
+5714EA8E19BB||missing_exact_product|Áo Len Cashmere Cổ Tròn|Không có áo cashmere kem cổ tròn đúng kiểu trong 133 ảnh. Không thay bằng áo sơ mi, blazer hoặc texture vải.
+127E4A725917|7578401|hold_same_product_angle|Blazer Linen Pháp — chi tiết ve áo/khuy|Chưa có ảnh macro đúng chiếc blazer của phương án chính. Không lấy cận khuy từ blazer tối màu hoặc crop phóng lớn rồi gọi là góc chụp mới.
+F359579C7306|6766734,9585690,14935628|editorial_proposal|Bộ sưu tập Ngọc Trai & Lụa|Ngọc trai cùng áo trắng hoặc flat-lay nền be phù hợp phong cách. Không khẳng định chất liệu lụa của trang phục model.
+C00F5937A319|4889719,19564918|editorial_proposal|Mặt dây chuyền / phối trang sức|Mặt tròn trên sách là lựa chọn đúng hình dáng; ảnh trên satin hồng là phương án editorial khác, không cùng sản phẩm/góc.
+A7C3026E0540|39144951,14509641|editorial_proposal|Phối vòng tay cho dạ tiệc|Cổ tay cùng trang phục ngà và bố cục dịu phù hợp. Không xác nhận vàng hoặc nhẫn đồng bộ như ảnh gốc.
+55F945B40919|10976653,12427696|conditional_product|Nhẫn Solitaire / Bộ Nhẫn Đôi|Có ảnh cặp nhẫn, nhưng màu kim loại và kiểu đá khác nhau giữa hai nguồn. Chọn một phương án; không gắn nhãn cả hai là nhiều góc của cùng SKU.
+89EAD076FB55||context_split_required|Bộ sưu tập Khuyên tai / Hoa Tai Dây Leo Ánh Kim|Collection card có thể đề xuất 36823005. Chưa có khuyên dạng dây leo/lá đúng mẫu, nên các product thumb của mẫu này cần chờ ảnh đúng.

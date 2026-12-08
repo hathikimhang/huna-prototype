@@ -9,6 +9,9 @@
   --huna-secondary-container: #F3E6E8;
   --huna-primary-soft: #F8EFF1;
 }
+body {
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
 .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
   display: inline-block;
   width: 1em;

@@ -9,7 +9,7 @@
       price: '2.950.000₫',
       oldPrice: '',
       badge: 'MỚI',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrCJNaDIFBT27N3Yz7vBPuc0l6Lqxn5BydPNrpd5GzpWlqCcoHroCM8mcprBMbxy6Id5KhdK2_Bfzzvr85m6kMUWHcv68KYCAJ0bpIVuxGjBiSX7SvZvHch4fkjKsLoRFxB0TEUKMuKQFeT7ny58gIdc3SOfYHytvVQPCs0hsGTLqzH0phwLMwL88mHhHtQIFam1oJwedYf8A_E81lxKSsTNDx-oXZDdgkFTd0E8-EtnKCcSJlOHhaVygf0nUZE491I',
+      image: '/assets/images/products/clothing/linen-clothing-pexels-7789137.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=apparel'
     },
@@ -22,7 +22,7 @@
       price: '4.250.000₫',
       oldPrice: '',
       badge: 'NỔI BẬT',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrAZZksb3IXs4VeMxuzaKWhxoZM_6aIIAWg5t-yibTtTjbheadpC5nI5ieIsdJKhewIaEr2ZBw-SHW9KZTIceaVHQzBIpAj_fFdsbEpK6NmhEvq3bxHyEnwSP185tNioYUuUcGcvvaKyRE_qkdlLkRRPFNS68g5wd15-8pJwbvcluySxWLaOFMt7YxBVd108b-eUaTFauUKkcfi60j8_J6LxMEXt7UmbT_qoZruUbMLV9fWO1ZxG920kas-F5Q',
+      image: '/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=jewelry'
     },
@@ -35,7 +35,7 @@
       price: '3.250.000₫',
       oldPrice: '',
       badge: 'MỚI',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrBzLhBjWIK9Mwonq9kMQGVDUXit1nUkhscYkxJ1zQSKDaFeReBr7Hd2tt8gxRqvUuGkYpthIPUBqaVDBdwusYxmlWlOuXmhxnkEhUpxrtB-91NS3LssExbIghoj8FQc4Suh6ih-ZEw0jbI1z9rIgo6nTnmGiYSAMlPztSjTh7wDn2lBZmFlUBk5rF_o7jsLcLpd_BE6W8T9ewgGoqit4YfDrpZVURm66ZxEctzNNKiE9OeiusAG84cYtig2KP8',
+      image: '/assets/images/products/clothing/woman-blazer-pexels-4816596.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=apparel'
     },
@@ -48,7 +48,7 @@
       price: '3.350.000₫',
       oldPrice: '3.750.000₫',
       badge: '-10%',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrDvC8pj7MybgshqiaCih35AZCW01RvdZ07tdiqvItzv-i_8BFPVU9ojxVJ_YBcSyItx8s_b2NX_hUQgDANmH5PqiDtZ3XbzQECwShV6xTDoWdCBFeAU7r6Wvxp0bXDd7fRa_kWht2klvBd7Jpv20mos_LgAhpjdRWskAN7DB-_VrDr2fZ1RLZXuYUdu4je0q8hQQKuU3qwp70rv7CX9ptxhVMoO2uK9s9jX-UBeR2cE2iQUlzIqMyqrgItSoQ',
+      image: '/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=jewelry'
     },
@@ -61,7 +61,7 @@
       price: '2.450.000₫',
       oldPrice: '',
       badge: 'MỚI',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrDOWWDC8gRdJm-Xrk7mu8eBKIQIm_kCVyo5iqK2vqN1vNWC03SqVLjru19Z-ZIdC_pg20ywa_Ddh3Ve682sqqU_YRKAaU41A_2mWv42nv-FdsLUyUhuIp7yII8SBYptKoy5VWp7sY_v63s9v3eSq0ePvAZehiBe_h68OJv2l9h06D7AiHvtjhUtQ6KwgGMYv4PzZ8BQ5UVVSGy39w8oClOTGwqluY5Bj7isH0DiDsRyiT96v_pIFNpjyFz5LHeFVQ',
+      image: '/assets/images/products/clothing/linen-clothing-pexels-22441297.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=apparel'
     },
@@ -74,7 +74,7 @@
       price: '3.100.000₫',
       oldPrice: '3.480.000₫',
       badge: '-11%',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrCwpu2JfTw8AIraOStBK5bjWxRCSQSGci52cP2Qzmj7_drQyMf0K8d1Wg9JmXs3XzJtmio5sObZox9Z1VD2Gt3uNcoZ6-jPWWvVrLealxIwCOM0D1Yi93BlPweUh0I3E5_2AjyGX_qiFBPdCLEZRc2zgJ-ezD3PMFfO8mJ3kKxNezQR2_A1pU15oPBS1DgBHAOiD_IbxSUR_1l26_oHJ1VpsvsxyK_bB9mOxT01mHZZgU5Tg9hkMCwY',
+      image: '/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=jewelry'
     },
@@ -87,7 +87,7 @@
       price: '3.600.000₫',
       oldPrice: '4.800.000₫',
       badge: '-25%',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrCKUvX77qdJMNsdY3vln9rZBKyJCGEv0i26MfniI1hNM-wvm8mLe093Zj3fPEVSOSNq0bs1OmzEugH28naf_N7ShUZ8UL87GLxJXH8nW9YpCBDwpaJJSRiFIDgCwOezPzPt6KqMn0ruJWRuxonNCsNO8Vyrm-fnGzsxkRo-31hwLy_4RX7Ix_ygqdRpBFqM54hxc4JGn4A_gVWdCQNK2tio6iDA61F_R1hbZDleKxN_BC9R8MwN7HF0UhjBywk',
+      image: '/assets/images/products/clothing/woman-blazer-pexels-7970146.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=apparel'
     },
@@ -100,7 +100,7 @@
       price: '3.850.000₫',
       oldPrice: '',
       badge: 'MỚI',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrAWZ2h7k6plmwZRzUFbxxN8Fycsin8E6f7G2jpDzNcrSykE-Atj_7wDRlaw9VjJRo_3nhPSiSwKAOW4TusqLTJyWYcNKEicCki4irkSjR168mWe7EiC-tm9dJxQYgCjpGbo4X9Y7QqltWw24YuNHRGIrE3qD-4gHdgmf8791UUJxTUWgCOdze_gJXWw7_A_Ti155Ms8JdKkHhc0hV5KFWVVDAd3Mger7pJZW98UMLBLF-D_5AgtlH7ii6GAcgE',
+      image: '/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=jewelry'
     },
@@ -113,7 +113,7 @@
       price: '2.650.000₫',
       oldPrice: '',
       badge: 'MỚI',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrCPvca00Se6yl7C_LNg6X3WhRnKPKG3BymZT08wLmt2XS05tRuurL-KraB6lFKJd4_29QR8SuD_e7UIETygDkEvYC4zDLHR1Lpj1GrvbXQ2lPuJyD6Lw1TjBYcP46Rt-jRKTJHXe5Rs09LiSl_YaW9I0mdGtv-ob1AsYoBCLeiPCHI4NEZAUZtnS_UOJ2e17PSBWxYJMvtEPxMamnuSzft_5o1pxOWlaNNjLg5yvl4vWrDt6UAYEdn2sQw89gQxJ15egxe4',
+      image: '/assets/images/products/clothing/linen-clothing-pexels-22441297.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=apparel'
     },
@@ -126,7 +126,7 @@
       price: '2.890.000₫',
       oldPrice: '',
       badge: 'NỔI BẬT',
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrA1kxYGVWcvvp09IE_e0t1mgznZmCE9Pp3b4eKvNDbCIGC-JRL-mf29JxtJ5mG2w4_rZ2zIDYAVMIMbsWFNL9KWMok_X0cT5VUKXoIwH6j8pgbxICB4JYZw8xYjwSSyWM866xhVZ99LkBZfJJx-ao5YM7vntV6DayxdvvuDV41ZzbstWa1_VrzKwe9rgoWKPXpmitSbGor3hoH2UOq1Lh0cVK7JWGHm4ci1FLqT49MAQzyNtsPqjRw-TJAlPX_T2zg',
+      image: '/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp',
       detailHref: '../../pages/02-product-catalog/product-detail-clothing.html',
       tryonHref: '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=jewelry'
     }
