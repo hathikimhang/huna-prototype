@@ -56,7 +56,7 @@
     if(!journal){ journal=document.createElement('a'); journal.className=collection?.className||'inline-flex items-center font-body text-body-md text-light-on-surface hover:text-light-primary whitespace-nowrap'; journal.innerHTML='<span data-design-text-token="body-md">Tạp chí HUNA</span>'; if(collection)collection.after(journal); else nav.append(journal); }
     setLink(journal,route.news,'Tạp chí HUNA'); journal.querySelector('.material-symbols-outlined')?.remove();
     const currentPath=location.pathname;
-    const active=currentPath.includes('/01-home-brand/about')?'Về chúng tôi':currentPath.includes('clothing-list')?'Trang phục':currentPath.includes('jewelry-list')?'Trang sức':currentPath.includes('collection-')?'Bộ sưu tập':currentPath.includes('/07-blog-support/news-list')||currentPath.includes('/07-blog-support/blog-post')?'Tạp chí HUNA':currentPath.includes('/03-virtual-tryon/try-on-clothing')?'Phòng thử đồ ảo':currentPath.includes('/03-virtual-tryon/try-on-guide')?'Hướng dẫn sử dụng':'';
+    const active=currentPath.includes('/01-home-brand/about')?'Về chúng tôi':currentPath.includes('clothing-list')?'Trang phục':currentPath.includes('jewelry-list')?'Trang sức':currentPath.includes('collection-')?'Bộ sưu tập':currentPath.includes('/07-blog-support/news-list')||currentPath.includes('/07-blog-support/blog-post')?'Tạp chí HUNA':currentPath.includes('/03-virtual-tryon/try-on-guide')?'Hướng dẫn sử dụng':'';
     const primaryItems=[...nav.querySelectorAll(':scope > a,:scope > div > a,:scope > div > button')];
     primaryItems.forEach(item=>{
       item.removeAttribute('aria-current');
@@ -74,6 +74,7 @@
       const setTryonMenuOpen=open=>{menu.classList.toggle('huna-sub-open',open);menu.classList.toggle('hidden',!open);button.setAttribute('aria-expanded',String(open));};
       setTryonMenuOpen(false);
       const items=$$('a',menu); setLink(items[0],route.tryon+'?tab=apparel','Thử trang phục'); setLink(items[1],route.tryon+'?tab=jewelry','Thử trang sức');
+      if(currentPath.includes('/03-virtual-tryon/try-on-clothing')){const selected=items[new URLSearchParams(location.search).get('tab')==='jewelry'?1:0];selected?.setAttribute('aria-current','page');selected?.classList.add('huna-submenu-active');}
       const mobileMenu=()=>matchMedia('(max-width:1199px)').matches;
       button.addEventListener('click',e=>{e.preventDefault();setTryonMenuOpen(mobileMenu()?!menu.classList.contains('huna-sub-open'):true);});
       wrapper.addEventListener('mouseenter',()=>{if(!mobileMenu())setTryonMenuOpen(true);});
@@ -88,7 +89,7 @@
     const header=$('#site-header'), shell=header?.firstElementChild;
     if(shell){
       const toggle=document.createElement('button'); toggle.id='huna-menu-toggle';toggle.type='button';toggle.setAttribute('aria-label','Mở menu');toggle.setAttribute('aria-expanded','false');toggle.innerHTML='<span class="material-symbols-outlined" aria-hidden="true">menu</span>';
-      const logo=$('#brand-logo'); logo?.after(toggle);
+      const logo=$('#brand-logo'); if(logo) shell.insertBefore(toggle,logo);
       toggle.addEventListener('click',()=>{const open=!nav.classList.contains('is-open');nav.classList.toggle('is-open',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Đóng menu':'Mở menu');toggle.firstElementChild.textContent=open?'close':'menu';});
     }
   }
@@ -138,12 +139,14 @@
   const sidebar=$('#filter-sidebar'), catalog=$('#shop-catalog');
   if(sidebar&&catalog){
     const trigger=document.createElement('button');trigger.id='huna-filter-trigger';trigger.type='button';trigger.className='hidden items-center gap-2 border border-light-outline-variant rounded-full px-4 py-2';trigger.innerHTML='<span class="material-symbols-outlined">tune</span>Bộ lọc';catalog.prepend(trigger);
-    const overlay=document.createElement('div');overlay.id='huna-filter-overlay';overlay.hidden=true;const drawer=document.createElement('div');drawer.id='huna-filter-drawer';drawer.hidden=true;drawer.setAttribute('role','dialog');drawer.setAttribute('aria-modal','true');drawer.setAttribute('aria-label','Bộ lọc sản phẩm');document.body.append(overlay,drawer);
+    const overlay=document.createElement('div');overlay.id='huna-filter-overlay';overlay.hidden=true;const drawer=document.createElement('div');drawer.id='huna-filter-drawer';drawer.hidden=true;drawer.setAttribute('role','dialog');drawer.setAttribute('aria-modal','true');drawer.setAttribute('aria-label','Bộ lọc sản phẩm');const catalogList=!!$('#category-strip');if(catalogList)drawer.classList.add('huna-catalog-filter-drawer');document.body.append(overlay,drawer);trigger.setAttribute('aria-controls','huna-filter-drawer');trigger.setAttribute('aria-expanded','false');
     const placeholder=document.createComment('filter-sidebar');sidebar.before(placeholder);
-    function close(){drawer.hidden=true;overlay.hidden=true;document.body.style.overflow='';placeholder.after(sidebar);}
-    function open(){drawer.append(sidebar);drawer.hidden=false;overlay.hidden=false;document.body.style.overflow='hidden';}
+    let closeTimer,previousOverflow='';
+    function close(){clearTimeout(closeTimer);drawer.classList.remove('is-open');overlay.hidden=true;document.body.style.overflow=previousOverflow;trigger.setAttribute('aria-expanded','false');if(catalogList){closeTimer=setTimeout(()=>{if(!drawer.classList.contains('is-open')){placeholder.after(sidebar);drawer.hidden=true;}},matchMedia('(prefers-reduced-motion: reduce)').matches?0:270);}else{drawer.hidden=true;placeholder.after(sidebar);}if(innerWidth<(catalogList?1200:1024))trigger.focus();}
+    function open(){clearTimeout(closeTimer);previousOverflow=document.body.style.overflow;drawer.append(sidebar);drawer.hidden=false;overlay.hidden=false;document.body.style.overflow='hidden';trigger.setAttribute('aria-expanded','true');if(catalogList){drawer.getBoundingClientRect();drawer.classList.add('is-open');}closeBtn.focus();}
     trigger.addEventListener('click',open);overlay.addEventListener('click',close);
-    const closeBtn=document.createElement('button');closeBtn.type='button';closeBtn.className='mb-4 flex items-center gap-2';closeBtn.innerHTML='<span class="material-symbols-outlined">close</span>Đóng';closeBtn.addEventListener('click',close);drawer.prepend(closeBtn);
-    window.addEventListener('resize',()=>{if(innerWidth>=1024&&!drawer.hidden)close()});
+    const closeBtn=document.createElement('button');closeBtn.type='button';if(catalogList){const heading=document.createElement('div');heading.className='flex items-center justify-between mb-4';heading.innerHTML='<h2 class="font-body text-title-sm font-semibold text-light-on-surface">Bộ lọc</h2>';closeBtn.className='inline-flex items-center justify-center w-10 h-10 text-light-on-surface';closeBtn.setAttribute('aria-label','Đóng bộ lọc');closeBtn.innerHTML='<span class="material-symbols-outlined" aria-hidden="true">close</span>';heading.append(closeBtn);drawer.prepend(heading);}else{closeBtn.className='mb-4 flex items-center gap-2';closeBtn.innerHTML='<span class="material-symbols-outlined">close</span>Đóng';drawer.prepend(closeBtn);}closeBtn.addEventListener('click',close);
+    drawer.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+    window.addEventListener('resize',()=>{if(innerWidth>=(catalogList?1200:1024)&&!drawer.hidden)close()});
   }
 })();
