@@ -1,0 +1,840 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — HUNA Admin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C68E9B',
+        'on-primary': '#382C32',
+        'primary-dark': '#965E6E',
+        'on-primary-dark': '#FFFFFF',
+        'primary-soft': '#F9EEEF',
+        'on-primary-soft': '#955E6E',
+        'secondary': '#E8D1D5',
+        'on-secondary': '#382C32',
+        'background': '#FAF6F2',
+        'on-background': '#382C32',
+        'surface': '#FFFFFF',
+        'on-surface': '#382C32',
+        'surface-subtle': '#F6F0EC',
+        'on-surface-subtle': '#665960',
+        'text-secondary': '#6E6268',
+        'border': '#E8E0E3',
+        'success': '#388E3C',
+        'on-success': '#131313',
+        'success-soft': '#EDF7ED',
+        'on-success-soft': '#256029',
+        'warning': '#D69E2E',
+        'on-warning': '#382C32',
+        'warning-soft': '#FEF7E6',
+        'on-warning-soft': '#7A540E',
+        'error': '#D64545',
+        'on-error': '#0A0A0A',
+        'error-soft': '#FDECEC',
+        'on-error-soft': '#9E2424',
+        'info': '#4285C5',
+        'on-info': '#191919',
+        'info-soft': '#EBF3FA',
+        'on-info-soft': '#235380',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Quicksand"', 'sans-serif'],
+        'headline': ['"Quicksand"', 'sans-serif'],
+        'title': ['"Quicksand"', 'sans-serif'],
+        'body': ['"Quicksand"', 'sans-serif'],
+        'label': ['"Quicksand"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .sidebar-scroll::-webkit-scrollbar { width: 4px; }
+    .sidebar-scroll::-webkit-scrollbar-thumb { background: #E8E0E3; border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex bg-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Backdrop -->
+    <div id="sidebar-backdrop" hidden class="fixed inset-0 bg-on-surface/35 z-30 lg:hidden"></div>
+
+    <!-- Fixed Left Sidebar (260px expanded) -->
+    <aside id="admin-sidebar" class="fixed lg:sticky top-0 left-0 z-40 w-[260px] shrink-0 bg-surface border-r border-border min-h-[1024px] lg:h-[1024px] flex flex-col transition-transform duration-surface-enter -translate-x-full lg:translate-x-0" data-stitch-vh="min-h-[1024px]===min-h-screen|||lg:h-[1024px]===lg:h-screen">
+      <!-- Brand Logo -->
+      <div class="h-16 px-5 border-b border-border flex items-center justify-between shrink-0">
+        <a href="../admin-dashboard/Dashboard.html" class="inline-flex items-center gap-2.5 text-on-surface">
+          <svg class="w-7 h-7 text-primary-dark shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="32" height="32" rx="8" stroke="currentColor" stroke-width="1.6"></rect>
+            <path d="M11 10V26M25 10V26M11 18H25" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+            <circle cx="18" cy="18" r="2.2" fill="currentColor"></circle>
+          </svg>
+          <span class="sidebar-label font-display text-title-lg tracking-widest font-bold text-on-surface">HUNA</span>
+        </a>
+        <button type="button" id="sidebar-close-mobile" aria-label="Đóng menu" class="lg:hidden p-1.5 rounded-sm text-text-secondary hover:bg-primary-soft hover:text-on-primary-soft">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <!-- 16-Section WordPress/WooCommerce Navigation -->
+      <nav aria-label="Menu quản trị HUNA" class="flex-1 overflow-y-auto sidebar-scroll px-3 py-4 flex flex-col gap-1">
+        <!-- 01. Tổng quan -->
+        <a href="../admin-dashboard/Dashboard.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-sm bg-primary-soft text-on-primary-soft font-semibold transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-lg" class="sidebar-label text-label-lg">Dashboard</span>
+        </a>
+
+        <!-- 02. Sản phẩm -->
+        <div class="nav-group">
+          <button type="button" data-submenu-toggle="menu-products" aria-expanded="true" class="w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">inventory_2</span>
+              <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Sản phẩm</span>
+            </span>
+            <span class="sidebar-label material-symbols-outlined text-[18px] text-text-secondary transition-transform">expand_more</span>
+          </button>
+          <div id="menu-products" class="sidebar-label pl-9 pr-2 py-1 flex flex-col gap-0.5">
+            <a href="../product-list/DanhSachSanPham.html" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Tất cả sản phẩm</a>
+            <a href="#" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Thêm sản phẩm</a>
+            <a href="#" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Danh mục sản phẩm</a>
+            <a href="#" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Thuộc tính &amp; Tồn kho</a>
+            <a href="#" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Đánh giá sản phẩm</a>
+          </div>
+        </div>
+
+        <!-- 03. Bộ sưu tập -->
+        <a href="#" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="flex items-center gap-3 min-w-0">
+            <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">style</span>
+            <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Bộ sưu tập</span>
+          </span>
+          <span class="sidebar-label material-symbols-outlined text-[18px] text-text-secondary">chevron_right</span>
+        </a>
+
+        <!-- 04. Đơn hàng -->
+        <div class="nav-group">
+          <button type="button" data-submenu-toggle="menu-orders" aria-expanded="false" class="w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">shopping_bag</span>
+              <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Đơn hàng</span>
+            </span>
+            <span class="sidebar-label flex items-center gap-1.5">
+              <span class="px-1.5 py-0.5 rounded-full bg-primary-dark text-on-primary-dark text-label-sm tabular-nums">18</span>
+              <span class="material-symbols-outlined text-[18px] text-text-secondary">chevron_right</span>
+            </span>
+          </button>
+          <div id="menu-orders" hidden class="sidebar-label pl-9 pr-2 py-1 flex flex-col gap-0.5">
+            <a href="../order-list/DanhSachDonHang.html" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Tất cả đơn hàng</a>
+            <a href="../order-list/DanhSachDonHang.html" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Chờ xác nhận</a>
+            <a href="../order-list/DanhSachDonHang.html" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Đang xử lý</a>
+            <a href="../order-list/DanhSachDonHang.html" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Đang giao</a>
+          </div>
+        </div>
+
+        <!-- 05. Khách hàng -->
+        <a href="#" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="flex items-center gap-3 min-w-0">
+            <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Khách hàng</span>
+          </span>
+          <span class="sidebar-label material-symbols-outlined text-[18px] text-text-secondary">chevron_right</span>
+        </a>
+
+        <!-- 06. Khuyến mãi -->
+        <a href="#" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="flex items-center gap-3 min-w-0">
+            <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">confirmation_number</span>
+            <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Khuyến mãi</span>
+          </span>
+          <span class="sidebar-label material-symbols-outlined text-[18px] text-text-secondary">chevron_right</span>
+        </a>
+
+        <!-- 07. Phòng thử đồ ảo – AI Virtual Try-on -->
+        <div class="nav-group">
+          <button type="button" data-submenu-toggle="menu-vto" aria-expanded="false" class="w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] shrink-0 text-primary-dark" aria-hidden="true">view_in_ar</span>
+              <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Phòng thử đồ ảo</span>
+            </span>
+            <span class="sidebar-label material-symbols-outlined text-[18px] text-text-secondary">chevron_right</span>
+          </button>
+          <div id="menu-vto" hidden class="sidebar-label pl-9 pr-2 py-1 flex flex-col gap-0.5">
+            <a href="../virtual-tryon-dashboard/TongQuanVirtualTryOn.html" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Tổng quan Virtual Try-on</a>
+            <a href="#" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Sản phẩm hỗ trợ thử ảo</a>
+            <a href="#" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Thử trang phục &amp; Trang sức</a>
+            <a href="#" class="px-2.5 py-1.5 rounded-sm text-body-sm text-text-secondary hover:text-on-primary-soft hover:bg-primary-soft/40">Lịch sử &amp; Cấu hình AI</a>
+          </div>
+        </div>
+
+        <!-- 08. Cá nhân hóa trải nghiệm -->
+        <a href="#" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="flex items-center gap-3 min-w-0">
+            <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Cá nhân hóa</span>
+          </span>
+          <span class="sidebar-label material-symbols-outlined text-[18px] text-text-secondary">chevron_right</span>
+        </a>
+
+        <div class="my-2 border-t border-border"></div>
+        <p class="sidebar-label px-3 py-1 text-label-sm text-text-secondary uppercase tracking-wider">Nội dung &amp; Hệ thống</p>
+
+        <!-- 09. Bài viết -->
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">article</span>
+          <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Bài viết</span>
+        </a>
+        <!-- 10. Trang nội dung -->
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">description</span>
+          <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Trang nội dung</span>
+        </a>
+        <!-- 11. Thư viện Media -->
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">perm_media</span>
+          <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Thư viện Media</span>
+        </a>
+        <!-- 12. Giao diện website -->
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">palette</span>
+          <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Giao diện website</span>
+        </a>
+        <!-- 13. Liên hệ -->
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">mail</span>
+          <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Liên hệ</span>
+        </a>
+        <!-- 14. Báo cáo & Thống kê -->
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">bar_chart</span>
+          <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Báo cáo &amp; Thống kê</span>
+        </a>
+        <!-- 15. Người dùng & Phân quyền -->
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">admin_panel_settings</span>
+          <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Người dùng &amp; Quyền</span>
+        </a>
+        <!-- 16. Cài đặt -->
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-sm text-on-surface hover:bg-primary-soft/60 hover:text-on-primary-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-text-secondary" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-lg" class="sidebar-label text-label-lg truncate">Cài đặt</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Header -->
+      <header class="h-16 bg-surface border-b border-border px-4 md:px-6 flex items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="flex items-center gap-3 min-w-0">
+          <button type="button" id="sidebar-toggle" aria-label="Thu gọn hoặc mở rộng menu" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-border bg-surface text-on-surface hover:bg-primary-soft hover:text-on-primary-soft transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+          <nav aria-label="Breadcrumb" class="hidden sm:flex items-center gap-1.5 text-body-sm text-text-secondary truncate">
+            <span data-design-text-token="body-sm">HUNA Admin</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+            <span data-design-text-token="label-md" class="text-label-md text-on-surface">Dashboard</span>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-2.5 md:gap-3">
+          <!-- Global Search -->
+          <div class="hidden md:flex relative items-center w-64 lg:w-72">
+            <span class="material-symbols-outlined text-[18px] text-text-secondary absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Tìm sản phẩm, mã đơn, SKU..." class="w-full rounded-sm border border-border bg-background pl-9 pr-3 py-1.5 text-body-sm text-on-surface placeholder:text-text-secondary focus:border-primary-dark focus:ring-1 focus:ring-primary-dark focus:outline-none">
+          </div>
+
+          <!-- Xem website -->
+          <a href="#website" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm border border-border bg-surface text-on-surface hover:bg-primary-soft hover:text-on-primary-soft transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[17px]" aria-hidden="true">open_in_new</span>
+            <span data-design-text-token="label-md" class="text-label-md">Xem website</span>
+          </a>
+
+          <!-- Notifications -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Thông báo (5 thông báo mới)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface border border-border text-on-surface hover:bg-primary-soft hover:text-on-primary-soft transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[19px]" aria-hidden="true">notifications</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-primary-dark text-on-primary-dark text-label-sm tabular-nums">5</span>
+          </button>
+
+          <!-- Admin Profile Dropdown -->
+          <div class="relative">
+            <button type="button" id="profile-menu-btn" aria-expanded="false" class="inline-flex items-center gap-2.5 pl-1.5 pr-2.5 py-1 rounded-full border border-border bg-surface hover:bg-primary-soft/50 transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAm_VRWrwJK0zZtG8XRsxgyr_LzDCcvSsJHfGrJaRRH6GC4mCU8p0TTSOa0IijKx66IWIFfWyTp4Imy6Sc4hmzqEo7lbaca2R2JeyDOkr2Kn-PxWpuwVoZqeQKhS9DNLZP4UAz9_OtjuanvEYjBAihDfI5w_9OELH6EZ6OfE68OkH-7NhkCJns7L8VFfUh0HOiak01ER6PQrEPZQpNQ6Hq32Z_L2eVAybpt3wQiVhiE_V-CSMy_" alt="Ảnh đại diện Ngọc Hân" class="w-7 h-7 rounded-full object-cover">
+              <div class="hidden md:flex flex-col items-start text-left">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface leading-tight">Ngọc Hân</span>
+                <span data-design-text-token="label-sm" class="text-label-sm text-text-secondary leading-tight">Quản trị viên</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-text-secondary" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="profile-dropdown" hidden class="absolute right-0 mt-2 w-52 bg-surface border border-border rounded-md shadow-sm py-1.5 z-30">
+              <a href="#" class="flex items-center gap-2.5 px-4 py-2 text-body-sm text-on-surface hover:bg-primary-soft hover:text-on-primary-soft">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_circle</span>
+                <span>Hồ sơ cá nhân</span>
+              </a>
+              <a href="#" class="flex items-center gap-2.5 px-4 py-2 text-body-sm text-on-surface hover:bg-primary-soft hover:text-on-primary-soft">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">key</span>
+                <span>Đổi mật khẩu</span>
+              </a>
+              <div class="my-1 border-t border-border"></div>
+              <a href="../admin-login/DangNhapQuanTri.html" class="flex items-center gap-2.5 px-4 py-2 text-body-sm text-on-error-soft hover:bg-error-soft">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+                <span>Đăng xuất</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-4 md:p-6 flex flex-col gap-6">
+        <!-- Page Title & Time Range Filter -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+              Tổng quan kinh doanh HUNA
+            </h1>
+            <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary mt-0.5">
+              Theo dõi doanh thu thời trang, trang sức, đơn hàng và hiệu suất AI Virtual Try-on.
+            </p>
+          </div>
+          <!-- Time Filter Tabs -->
+          <div class="inline-flex flex-wrap items-center gap-1 p-1 bg-surface border border-border rounded-sm">
+            <button type="button" class="px-3 py-1.5 rounded-xs text-label-md text-text-secondary hover:text-on-surface">Hôm nay</button>
+            <button type="button" class="px-3 py-1.5 rounded-xs text-label-md text-text-secondary hover:text-on-surface">7 ngày</button>
+            <button type="button" class="px-3 py-1.5 rounded-xs text-label-md bg-primary-soft text-on-primary-soft">30 ngày</button>
+            <button type="button" class="px-3 py-1.5 rounded-xs text-label-md text-text-secondary hover:text-on-surface">Tháng này</button>
+            <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xs text-label-md text-text-secondary hover:text-on-surface">
+              <span class="material-symbols-outlined text-[15px]" aria-hidden="true">calendar_today</span>
+              <span>Tùy chỉnh</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Actions Row -->
+        <section aria-label="Thao tác nhanh" class="flex flex-wrap items-center gap-2.5">
+          <a href="../product-list/DanhSachSanPham.html" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-sm bg-primary-dark text-on-primary-dark hover:bg-primary hover:text-on-primary text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_box</span>
+            <span>Thêm sản phẩm</span>
+          </a>
+          <a href="#" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-sm bg-surface border border-border text-on-surface hover:bg-primary-soft hover:text-on-primary-soft text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">collections_bookmark</span>
+            <span>Tạo bộ sưu tập</span>
+          </a>
+          <a href="#" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-sm bg-surface border border-border text-on-surface hover:bg-primary-soft hover:text-on-primary-soft text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">confirmation_number</span>
+            <span>Tạo mã giảm giá</span>
+          </a>
+          <a href="#" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-sm bg-surface border border-border text-on-surface hover:bg-primary-soft hover:text-on-primary-soft text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_note</span>
+            <span>Viết bài mới</span>
+          </a>
+          <a href="#" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-sm bg-surface border border-border text-on-surface hover:bg-primary-soft hover:text-on-primary-soft text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">cloud_upload</span>
+            <span>Tải lên hình ảnh</span>
+          </a>
+        </section>
+
+        <!-- 6 Statistic Cards -->
+        <section aria-label="Chỉ số tổng quan" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 items-stretch">
+          <!-- 1. Tổng doanh thu -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary">Tổng doanh thu</p>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums mt-1">1.284.500.000 ₫</p>
+              </div>
+              <div class="w-10 h-10 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-success-soft text-on-success-soft text-label-md tabular-nums">+14,2%</span>
+              <span class="text-body-sm text-text-secondary">so với 30 ngày trước</span>
+            </div>
+          </article>
+
+          <!-- 2. Tổng đơn hàng -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary">Tổng đơn hàng</p>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums mt-1">642 đơn</p>
+              </div>
+              <div class="w-10 h-10 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-success-soft text-on-success-soft text-label-md tabular-nums">+8,7%</span>
+              <span class="text-body-sm text-text-secondary">18 đơn chờ xác nhận</span>
+            </div>
+          </article>
+
+          <!-- 3. Tổng sản phẩm -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary">Tổng sản phẩm</p>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums mt-1">318 mẫu</p>
+              </div>
+              <div class="w-10 h-10 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">checkroom</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-primary-soft text-on-primary-soft text-label-md tabular-nums">214 hỗ trợ Try-on</span>
+              <span class="text-body-sm text-text-secondary">7 sắp hết hàng</span>
+            </div>
+          </article>
+
+          <!-- 4. Tổng khách hàng -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary">Tổng khách hàng</p>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums mt-1">4.890</p>
+              </div>
+              <div class="w-10 h-10 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-success-soft text-on-success-soft text-label-md tabular-nums">+126 mới</span>
+              <span class="text-body-sm text-text-secondary">trong 30 ngày qua</span>
+            </div>
+          </article>
+
+          <!-- 5. Tổng lượt thử đồ ảo -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary">Tổng lượt thử đồ ảo</p>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums mt-1">18.420 lượt</p>
+              </div>
+              <div class="w-10 h-10 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">view_in_ar</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-success-soft text-on-success-soft text-label-md tabular-nums">+28,4%</span>
+              <span class="text-body-sm text-text-secondary">96,8% xử lý thành công</span>
+            </div>
+          </article>
+
+          <!-- 6. Tỷ lệ chuyển đổi mua hàng -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary">Tỷ lệ chuyển đổi mua hàng</p>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums mt-1">6,84%</p>
+              </div>
+              <div class="w-10 h-10 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">trending_up</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-primary-soft text-on-primary-soft text-label-md tabular-nums">9,4% sau Try-on</span>
+              <span class="text-body-sm text-text-secondary">cao hơn 2,1x thông thường</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Primary Charts Grid: Revenue Over Time & Order Volume -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Biểu đồ doanh thu theo thời gian (2 cols) -->
+          <article class="lg:col-span-2 bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col gap-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Biểu đồ doanh thu theo thời gian</h2>
+                <p class="text-body-sm text-text-secondary">So sánh doanh thu Trang phục &amp; Trang sức (triệu ₫)</p>
+              </div>
+              <div class="flex items-center gap-4 text-label-md">
+                <span class="inline-flex items-center gap-1.5 text-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-primary-dark"></span>Trang phục</span>
+                <span class="inline-flex items-center gap-1.5 text-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span>Trang sức</span>
+              </div>
+            </div>
+            <div class="w-full overflow-x-auto">
+              <svg viewBox="0 0 680 220" class="w-full h-56 min-w-[480px]" role="img" aria-label="Biểu đồ đường doanh thu Trang phục và Trang sức">
+                <g stroke="#E8E0E3" stroke-dasharray="3 3" stroke-width="1">
+                  <line x1="40" y1="25" x2="660" y2="25"></line>
+                  <line x1="40" y1="70" x2="660" y2="70"></line>
+                  <line x1="40" y1="115" x2="660" y2="115"></line>
+                  <line x1="40" y1="160" x2="660" y2="160"></line>
+                  <line x1="40" y1="190" x2="660" y2="190"></line>
+                </g>
+                <g fill="#6E6268" font-size="11" font-family="Quicksand">
+                  <text x="6" y="29">200tr</text>
+                  <text x="6" y="74">150tr</text>
+                  <text x="6" y="119">100tr</text>
+                  <text x="12" y="164">50tr</text>
+                  <text x="24" y="194">0</text>
+                  <text x="55" y="212">T7</text>
+                  <text x="155" y="212">T8</text>
+                  <text x="255" y="212">T9</text>
+                  <text x="355" y="212">T10</text>
+                  <text x="455" y="212">T11</text>
+                  <text x="555" y="212">T12</text>
+                  <text x="635" y="212">Hiện tại</text>
+                </g>
+                <!-- Trang phục line -->
+                <path d="M60,130 C110,115 140,95 165,98 C215,102 235,72 265,78 C310,86 335,54 365,58 C415,64 435,42 465,45 C515,48 535,34 565,32 C605,30 630,24 650,26" fill="none" stroke="#965E6E" stroke-width="2.5" stroke-linecap="round"></path>
+                <!-- Trang sức line -->
+                <path d="M60,162 C110,152 140,145 165,138 C215,126 235,132 265,120 C310,104 335,112 365,98 C415,82 435,92 465,80 C515,72 535,66 565,60 C605,54 630,50 650,48" fill="none" stroke="#C68E9B" stroke-width="2.5" stroke-linecap="round"></path>
+                <!-- Data points -->
+                <g fill="#965E6E">
+                  <circle cx="60" cy="130" r="3.5"></circle><circle cx="165" cy="98" r="3.5"></circle><circle cx="265" cy="78" r="3.5"></circle><circle cx="365" cy="58" r="3.5"></circle><circle cx="465" cy="45" r="3.5"></circle><circle cx="565" cy="32" r="3.5"></circle><circle cx="650" cy="26" r="4"></circle>
+                </g>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Biểu đồ tỷ lệ Live Camera vs Upload Image (1 col) -->
+          <article class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col justify-between gap-4">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Phương thức Virtual Try-on</h2>
+              <p class="text-body-sm text-text-secondary">Tỷ lệ Live Camera và Upload Image</p>
+            </div>
+            <div class="flex items-center justify-center py-2">
+              <svg viewBox="0 0 180 180" class="w-40 h-40" role="img" aria-label="64% Upload Image, 36% Live Camera">
+                <circle cx="90" cy="90" r="66" fill="none" stroke="#F9EEEF" stroke-width="20"></circle>
+                <!-- 64% Upload Image -->
+                <circle cx="90" cy="90" r="66" fill="none" stroke="#965E6E" stroke-width="20" stroke-dasharray="265 415" stroke-dashoffset="0" transform="rotate(-90 90 90)"></circle>
+                <!-- 36% Live Camera -->
+                <circle cx="90" cy="90" r="66" fill="none" stroke="#C68E9B" stroke-width="20" stroke-dasharray="149 415" stroke-dashoffset="-265" transform="rotate(-90 90 90)"></circle>
+                <text x="90" y="86" text-anchor="middle" fill="#382C32" font-size="22" font-weight="700" font-family="Quicksand">18.420</text>
+                <text x="90" y="106" text-anchor="middle" fill="#6E6268" font-size="11" font-family="Quicksand">lượt thử</text>
+              </svg>
+            </div>
+            <div class="flex flex-col gap-2.5 pt-2 border-t border-border">
+              <div class="flex items-center justify-between text-body-sm">
+                <span class="inline-flex items-center gap-2 text-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-primary-dark"></span>Upload Image</span>
+                <span class="font-semibold text-on-surface tabular-nums">64% (11.789 lượt)</span>
+              </div>
+              <div class="flex items-center justify-between text-body-sm">
+                <span class="inline-flex items-center gap-2 text-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span>Live Camera</span>
+                <span class="font-semibold text-on-surface tabular-nums">36% (6.631 lượt)</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Secondary Charts: Orders, Revenue by Category, Try-on Trend -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Số lượng đơn hàng -->
+          <article class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-title text-title-md text-on-surface">Số lượng đơn hàng</h2>
+              <span class="text-label-md text-on-primary-soft">7 ngày gần nhất</span>
+            </div>
+            <svg viewBox="0 0 280 120" class="w-full h-28" role="img" aria-label="Biểu đồ cột số lượng đơn hàng 7 ngày">
+              <g fill="#E8D1D5">
+                <rect x="14" y="48" width="22" height="52" rx="4"></rect>
+                <rect x="52" y="34" width="22" height="66" rx="4"></rect>
+                <rect x="90" y="54" width="22" height="46" rx="4"></rect>
+                <rect x="128" y="28" width="22" height="72" rx="4"></rect>
+                <rect x="166" y="40" width="22" height="60" rx="4"></rect>
+                <rect x="204" y="20" width="22" height="80" rx="4" fill="#965E6E"></rect>
+                <rect x="242" y="30" width="22" height="70" rx="4" fill="#C68E9B"></rect>
+              </g>
+              <g fill="#6E6268" font-size="10" font-family="Quicksand" text-anchor="middle">
+                <text x="25" y="114">T2</text><text x="63" y="114">T3</text><text x="101" y="114">T4</text><text x="139" y="114">T5</text><text x="177" y="114">T6</text><text x="215" y="114">T7</text><text x="253" y="114">CN</text>
+              </g>
+            </svg>
+          </article>
+
+          <!-- Doanh thu theo danh mục -->
+          <article class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col gap-3.5">
+            <h2 class="font-title text-title-md text-on-surface">Doanh thu theo danh mục</h2>
+            <div class="flex flex-col gap-3">
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span>Váy / Đầm thiết kế</span><span class="font-semibold tabular-nums">42%</span></div>
+                <div class="w-full h-2 bg-primary-soft rounded-full overflow-hidden"><div class="h-full bg-primary-dark rounded-full w-[42%]"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span>Trang sức (Nhẫn, Dây chuyền)</span><span class="font-semibold tabular-nums">31%</span></div>
+                <div class="w-full h-2 bg-primary-soft rounded-full overflow-hidden"><div class="h-full bg-primary rounded-full w-[31%]"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span>Áo khoác &amp; Set đồ</span><span class="font-semibold tabular-nums">27%</span></div>
+                <div class="w-full h-2 bg-primary-soft rounded-full overflow-hidden"><div class="h-full bg-secondary rounded-full w-[27%]"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Biểu đồ lượt thử đồ ảo -->
+          <article class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <h2 class="font-title text-title-md text-on-surface">Lượt thử đồ ảo</h2>
+              <span class="px-2 py-0.5 rounded-full bg-success-soft text-on-success-soft text-label-sm">AI Online</span>
+            </div>
+            <svg viewBox="0 0 280 105" class="w-full h-24" role="img" aria-label="Xu hướng lượt thử đồ ảo">
+              <path d="M10,82 L55,70 L100,74 L145,50 L190,44 L235,28 L270,18 L270,96 L10,96 Z" fill="#F9EEEF"></path>
+              <path d="M10,82 L55,70 L100,74 L145,50 L190,44 L235,28 L270,18" fill="none" stroke="#965E6E" stroke-width="2.2" stroke-linecap="round"></path>
+            </svg>
+            <div class="flex items-center justify-between text-body-sm text-text-secondary">
+              <span>Trang phục: <strong class="text-on-surface tabular-nums">12.140</strong></span>
+              <span>Trang sức: <strong class="text-on-surface tabular-nums">6.280</strong></span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Data Sections: Recent Orders & Best Selling + Low Stock -->
+        <section class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+          <!-- Đơn hàng gần đây (2 cols) -->
+          <article class="xl:col-span-2 bg-surface border border-border rounded-md shadow-sm flex flex-col">
+            <div class="px-5 py-4 border-b border-border flex items-center justify-between gap-3">
+              <h2 class="font-title text-title-md text-on-surface">Đơn hàng gần đây</h2>
+              <a href="../order-list/DanhSachDonHang.html" class="text-label-md text-on-primary-soft hover:text-primary-dark">Xem tất cả</a>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-surface-subtle border-b border-border">
+                  <tr>
+                    <th class="px-4 py-3 text-label-md text-text-secondary">Mã đơn</th>
+                    <th class="px-4 py-3 text-label-md text-text-secondary">Khách hàng</th>
+                    <th class="px-4 py-3 text-label-md text-text-secondary">Tổng tiền</th>
+                    <th class="px-4 py-3 text-label-md text-text-secondary">Trạng thái</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border">
+                  <tr class="hover:bg-primary-soft/20">
+                    <td class="px-4 py-3 font-mono text-mono-sm text-on-surface tabular-nums">#HN-261214</td>
+                    <td class="px-4 py-3 text-body-md text-on-surface">Trần Thảo Vy</td>
+                    <td class="px-4 py-3 text-body-md text-on-surface tabular-nums">4.250.000 ₫</td>
+                    <td class="px-4 py-3"><span class="px-2.5 py-0.5 rounded-full bg-warning-soft text-on-warning-soft text-label-md">Chờ xác nhận</span></td>
+                  </tr>
+                  <tr class="hover:bg-primary-soft/20">
+                    <td class="px-4 py-3 font-mono text-mono-sm text-on-surface tabular-nums">#HN-261213</td>
+                    <td class="px-4 py-3 text-body-md text-on-surface">Lê Minh Thư (Khách lẻ)</td>
+                    <td class="px-4 py-3 text-body-md text-on-surface tabular-nums">2.890.000 ₫</td>
+                    <td class="px-4 py-3"><span class="px-2.5 py-0.5 rounded-full bg-info-soft text-on-info-soft text-label-md">Đang giao</span></td>
+                  </tr>
+                  <tr class="hover:bg-primary-soft/20">
+                    <td class="px-4 py-3 font-mono text-mono-sm text-on-surface tabular-nums">#HN-261212</td>
+                    <td class="px-4 py-3 text-body-md text-on-surface">Phạm Bảo Ngọc</td>
+                    <td class="px-4 py-3 text-body-md text-on-surface tabular-nums">6.120.000 ₫</td>
+                    <td class="px-4 py-3"><span class="px-2.5 py-0.5 rounded-full bg-success-soft text-on-success-soft text-label-md">Hoàn thành</span></td>
+                  </tr>
+                  <tr class="hover:bg-primary-soft/20">
+                    <td class="px-4 py-3 font-mono text-mono-sm text-on-surface tabular-nums">#HN-261211</td>
+                    <td class="px-4 py-3 text-body-md text-on-surface">Nguyễn Khánh Linh</td>
+                    <td class="px-4 py-3 text-body-md text-on-surface tabular-nums">1.950.000 ₫</td>
+                    <td class="px-4 py-3"><span class="px-2.5 py-0.5 rounded-full bg-primary-soft text-on-primary-soft text-label-md">Đang xử lý</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Sản phẩm bán chạy & Sắp hết hàng (1 col) -->
+          <article class="bg-surface border border-border rounded-md shadow-sm flex flex-col">
+            <div class="px-5 py-4 border-b border-border flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-md text-on-surface">Sản phẩm bán chạy</h2>
+              <a href="../product-list/DanhSachSanPham.html" class="text-label-md text-on-primary-soft hover:text-primary-dark">Chi tiết</a>
+            </div>
+            <div class="p-4 flex flex-col gap-3.5">
+              <div class="flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_pH3uHQCGY6x5Yexi74-lRJV0AOgCfYAE6sV42qo8NR4sGNMkld3_B7R0G_qxbVkvTLZBAppck52LC3_jaAPFJD1Kb-HFYsv3axGPC88U6tkp5gPQk7XdeaS46W6iVzI3f2v9Iq4wCq0KDSZssEjIHyK3qceeaY7Z6M_Xc7QV8ljW_k3jtT5T1q-D2QS86-hozps1fvDGiTUwOO7O8vLd8Ob5QuVmaq1K7TilNeJ-uHZnFr-9m_jz_A" alt="Đầm lụa tơ tằm Blush" class="w-11 h-11 rounded-sm object-cover border border-border shrink-0">
+                <div class="flex-1 min-w-0">
+                  <p class="text-label-lg text-on-surface truncate">Đầm lụa tơ tằm Blush</p>
+                  <p class="text-body-sm text-text-secondary tabular-nums">148 đã bán • 2.890.000 ₫</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEWx9jxGbQrTdEMBj12MzF9wvrm60qdPjpyKbRkHNtld7pm5EAjiZnO26pTKNRKygLDhWFy0Xl_kHWsyBayDITN38-G-Z4o2WQHkF3CxeFRzyrMLRZmhrohfaiFbQzkmZkm7qeNUdcVvQsrSxAMS6Dkd_QJ96pJ_aypUEVjmhtX4VbDbshkHBapJp5mBL0OLeMxIZ8ihIpYIWndpCRLpxX8YR-qlvonziRt5HWgZU7x-Bgcovf6bfhZ32mBw" alt="Dây chuyền ngọc trai 18K" class="w-11 h-11 rounded-sm object-cover border border-border shrink-0">
+                <div class="flex-1 min-w-0">
+                  <p class="text-label-lg text-on-surface truncate">Dây chuyền ngọc trai 18K</p>
+                  <p class="text-body-sm text-text-secondary tabular-nums">112 đã bán • 4.450.000 ₫</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBfKwSEVP2UfU3gp6G4TFFKwP7BxjrPCNHCNJ2OHFIFP5abnOEuXV31WHqaWH0umV__6YPhec13E2zmUZ-xkiWgYyHHS8Uj3_HLQk-jI4hwhQgTXBaR377GRmyxlAwaGWlAK2g-ujHupMB0Fv6Y_gx_BF6lXs2d7XShyCIvoqhJVqybfzERrxuLtTcJpParEXLMCGrALwo68hvKdd7JAAL6auCJP6cx_WgQPhb86WQzJU5CjfDUaIsWmt0" alt="Áo khoác Tweed Rose" class="w-11 h-11 rounded-sm object-cover border border-border shrink-0">
+                <div class="flex-1 min-w-0">
+                  <p class="text-label-lg text-on-surface truncate">Áo khoác Tweed Rose</p>
+                  <p class="text-body-sm text-text-secondary tabular-nums">89 đã bán • 3.290.000 ₫</p>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-border">
+                <p class="text-label-md text-on-warning-soft mb-2 flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">warning</span>
+                  <span>Cảnh báo sắp hết hàng</span>
+                </p>
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="text-on-surface truncate">Nhẫn vàng hồng Pavé (Size 12)</span>
+                  <span class="px-2 py-0.5 rounded-full bg-warning-soft text-on-warning-soft text-label-sm tabular-nums shrink-0">Còn 3</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Bottom Row: New Customers, Recent Activities, Virtual Try-on Performance -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col gap-3">
+            <h2 class="font-title text-title-md text-on-surface">Khách hàng mới</h2>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between text-body-sm">
+                <span class="font-semibold text-on-surface">Võ Quỳnh Anh</span>
+                <span class="text-text-secondary">Hôm nay, 10:24</span>
+              </div>
+              <div class="flex items-center justify-between text-body-sm">
+                <span class="font-semibold text-on-surface">Đặng Hoàng Yến</span>
+                <span class="text-text-secondary">Hôm nay, 09:12</span>
+              </div>
+              <div class="flex items-center justify-between text-body-sm">
+                <span class="font-semibold text-on-surface">Bùi Gia Hân</span>
+                <span class="text-text-secondary">Hôm qua, 19:45</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col gap-3">
+            <h2 class="font-title text-title-md text-on-surface">Hoạt động gần đây</h2>
+            <div class="flex flex-col gap-2.5 text-body-sm text-text-secondary">
+              <p><strong class="text-on-surface">Ngọc Hân</strong> đã xuất bản bộ sưu tập <span class="text-on-primary-soft">Thu Đông Velvet</span></p>
+              <p><strong class="text-on-surface">Minh Tú</strong> đã cập nhật tài nguyên Try-on cho 4 mẫu nhẫn mới</p>
+              <p><strong class="text-on-surface">Hệ thống AI</strong> hoàn tất đồng bộ 120 ảnh chuẩn hóa</p>
+            </div>
+          </article>
+
+          <article class="bg-surface border border-border rounded-md p-5 shadow-sm flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between">
+              <h2 class="font-title text-title-md text-on-surface">Hiệu suất Virtual Try-on</h2>
+              <a href="../virtual-tryon-dashboard/TongQuanVirtualTryOn.html" class="text-label-md text-on-primary-soft hover:text-primary-dark">Chi tiết</a>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3 rounded-sm bg-surface-subtle">
+                <p class="text-label-md text-text-secondary">Thời gian xử lý TB</p>
+                <p class="font-headline text-headline-md text-on-surface tabular-nums mt-0.5">1,42 giây</p>
+              </div>
+              <div class="p-3 rounded-sm bg-surface-subtle">
+                <p class="text-label-md text-text-secondary">Tỷ lệ thành công</p>
+                <p class="font-headline text-headline-md text-on-success-soft tabular-nums mt-0.5">96,8%</p>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="border-t border-border bg-surface px-6 py-4 flex flex-wrap items-center justify-between gap-2 text-body-sm text-text-secondary">
+        <span data-design-text-token="body-sm">© 2026 HUNA. All rights reserved.</span>
+        <span data-design-text-token="body-sm">HUNA Admin Portal • Soft Minimal Luxury</span>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var sidebar = document.getElementById('admin-sidebar');
+      var backdrop = document.getElementById('sidebar-backdrop');
+      var toggleBtn = document.getElementById('sidebar-toggle');
+      var closeMobileBtn = document.getElementById('sidebar-close-mobile');
+      var profileBtn = document.getElementById('profile-menu-btn');
+      var profileDropdown = document.getElementById('profile-dropdown');
+
+      if (toggleBtn && sidebar) {
+        toggleBtn.addEventListener('click', function () {
+          if (window.innerWidth < 1024) {
+            sidebar.classList.toggle('-translate-x-full');
+            if (backdrop) backdrop.hidden = sidebar.classList.contains('-translate-x-full');
+          } else {
+            var isCollapsed = sidebar.classList.toggle('w-[72px]');
+            sidebar.classList.toggle('w-[260px]', !isCollapsed);
+            var labels = sidebar.querySelectorAll('.sidebar-label');
+            labels.forEach(function (el) { el.hidden = isCollapsed; });
+          }
+        });
+      }
+
+      if (closeMobileBtn && sidebar && backdrop) {
+        closeMobileBtn.addEventListener('click', function () {
+          sidebar.classList.add('-translate-x-full');
+          backdrop.hidden = true;
+        });
+        backdrop.addEventListener('click', function () {
+          sidebar.classList.add('-translate-x-full');
+          backdrop.hidden = true;
+        });
+      }
+
+      document.querySelectorAll('[data-submenu-toggle]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetId = btn.getAttribute('data-submenu-toggle');
+          var target = document.getElementById(targetId);
+          if (!target) return;
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+          target.hidden = expanded;
+        });
+      });
+
+      if (profileBtn && profileDropdown) {
+        profileBtn.addEventListener('click', function () {
+          var isHidden = profileDropdown.hidden;
+          profileDropdown.hidden = !isHidden;
+          profileBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

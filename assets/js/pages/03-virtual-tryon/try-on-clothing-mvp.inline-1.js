@@ -607,7 +607,7 @@
   window.HunaStudio = { getActiveItems, state, renderSelectedItems, renderWorkspace };
   const params = new URLSearchParams(window.location.search);
   const requested = params.get('product');
-  const product = HunaProto.catalog.find(p => p.id === requested);
+  const product = [...(window.HunaSourceProducts||[]),...HunaProto.catalog].find(p => p.id === requested);
   if (product) {
     const item = { id: product.id, name: product.name, price: product.priceNum, slot: product.group === 'jewelry' ? 'earrings' : 'top', slotLabel: product.group === 'jewelry' ? 'Trang sức' : 'Trang phục', color: product.variant, size: '', thumb: product.image, resultImg: product.image, kind: product.group === 'jewelry' ? 'jewelry' : 'clothing' };
     if (item.kind === 'jewelry') state.selectedJewelry = [item]; else state.selectedClothing = [item];

@@ -155,5 +155,42 @@
     "my-account-password": "pages/06-my-account/account-password.html",
     "payment-result": "pages/04-shopping-checkout/payment-result.html",
     "order-lookup": "pages/04-shopping-checkout/order-lookup.html"
+  },
+  "admin": {
+    "entry": "pages/09-admin/index.html",
+    "routing": "hash",
+    "screens": {
+      "login": "pages/09-admin/index.html#/login",
+      "forgot-password": "pages/09-admin/index.html#/forgot-password",
+      "dashboard": "pages/09-admin/index.html#/dashboard",
+      "products": "pages/09-admin/index.html#/products",
+      "cpt": "pages/09-admin/index.html#/cpt",
+      "taxonomies": "pages/09-admin/index.html#/taxonomies",
+      "terms": "pages/09-admin/index.html#/terms",
+      "categories": "pages/09-admin/index.html#/categories",
+      "audiences": "pages/09-admin/index.html#/audiences",
+      "collections": "pages/09-admin/index.html#/collections",
+      "attributes": "pages/09-admin/index.html#/attributes",
+      "variations": "pages/09-admin/index.html#/variations",
+      "field-groups": "pages/09-admin/index.html#/field-groups",
+      "fields": "pages/09-admin/index.html#/fields",
+      "tryon": "pages/09-admin/index.html#/tryon",
+      "tryon-config": "pages/09-admin/index.html#/tryon-config",
+      "tryon-assets": "pages/09-admin/index.html#/tryon-assets",
+      "orders": "pages/09-admin/index.html#/orders",
+      "inventory": "pages/09-admin/index.html#/inventory",
+      "customers": "pages/09-admin/index.html#/customers",
+      "content": "pages/09-admin/index.html#/content",
+      "promotions": "pages/09-admin/index.html#/promotions",
+      "analytics": "pages/09-admin/index.html#/analytics",
+      "appearance-menus": "pages/09-admin/index.html#/appearance-menus",
+      "appearance-menu-create": "pages/09-admin/index.html#/appearance-menu-create",
+      "site-identity": "pages/09-admin/index.html#/site-identity",
+      "admin-branding": "pages/09-admin/index.html#/admin-branding",
+      "media-library": "pages/09-admin/index.html#/media-library",
+      "banners": "pages/09-admin/index.html#/banners",
+      "customize": "pages/09-admin/index.html#/customize",
+      "appearance-locations": "pages/09-admin/index.html#/appearance-menus/locations"
+    }
   }
 }

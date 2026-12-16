@@ -22,6 +22,7 @@
 <script src="../../assets/js/router.js"></script>
   <link rel="stylesheet" href="../../assets/css/components/global-feedback.css">
   <link rel="stylesheet" href="../../assets/css/components/ui-feedback.css">
+  <link rel="stylesheet" href="../../assets/css/components/i18n.css">
 </head>
 <body class="bg-light-background text-light-on-background font-body antialiased">
 
@@ -315,73 +316,45 @@
 
             <div id="payment-method-list" class="flex flex-col gap-unit-sm">
               <!-- Option 1: COD -->
-              <label class="payment-option flex flex-col gap-unit-sm p-unit-md border border-light-primary bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
-                <div class="flex items-center justify-between gap-unit-md">
-                  <div class="flex items-center gap-unit-sm">
-                    <input type="radio" name="paymentMethod" value="cod" data-label="Thanh toán khi nhận hàng (COD)" checked class="w-4 h-4 text-light-primary-container border-light-outline focus:ring-light-primary">
-                    <span class="font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">
-                      Thanh toán khi nhận hàng (COD)
-                    </span>
-                  </div>
-                  <span class="material-symbols-outlined text-headline-sm text-light-on-surface-variant" aria-hidden="true">payments</span>
-                </div>
-                <p class="payment-desc pl-unit-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              <label class="payment-option grid grid-cols-[6rem_minmax(0,1fr)_1rem] items-center gap-x-unit-sm p-unit-md border border-light-primary bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
+                <span class="payment-icon w-24 h-8 shrink-0 inline-flex items-center justify-center"><img src="../../assets/icons/payment/cash.png" alt="Tiền mặt" width="48" height="32" class="h-8 w-12 object-contain"></span>
+                <span class="payment-content min-w-0 flex flex-col gap-1.5">
+                  <span class="payment-title font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">
+                    Thanh toán khi nhận hàng (COD)
+                  </span>
+                  <span class="payment-desc font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
                   Quý khách thanh toán bằng tiền mặt hoặc chuyển khoản cho nhân viên giao hàng khi nhận sản phẩm.
-                </p>
+                  </span>
+                </span>
+                <input type="radio" name="paymentMethod" value="cod" data-label="Thanh toán khi nhận hàng (COD)" checked class="w-4 h-4 shrink-0 text-light-primary-container border-light-outline focus:ring-light-primary">
               </label>
 
               <!-- Option 2: MoMo (Official Brand Colors) -->
-              <label class="payment-option flex flex-col gap-unit-sm p-unit-md border border-light-outline-variant bg-light-background hover:bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
-                <div class="flex items-center justify-between gap-unit-md">
-                  <div class="flex items-center gap-unit-sm">
-                    <input type="radio" name="paymentMethod" value="momo" data-label="Thanh toán qua MoMo" class="w-4 h-4 text-light-primary-container border-light-outline focus:ring-light-primary">
-                    <span class="font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">
-                      Thanh toán qua Ví MoMo
-                    </span>
-                  </div>
-                  <!-- Official MoMo Brand Mark -->
-                  <svg class="w-8 h-8 shrink-0" viewBox="0 0 36 36" fill="none" aria-label="Logo MoMo">
-  <rect width="36" height="36" rx="6" fill="#A50064">
-  </rect>
-  <circle cx="11.5" cy="13" r="3" fill="#FFFFFF">
-  </circle>
-  <circle cx="24.5" cy="13" r="3" fill="#FFFFFF">
-  </circle>
-  <path d="M8 21.5C8 19.567 9.567 18 11.5 18C13.433 18 15 19.567 15 21.5V26H12.5V21.5C12.5 20.948 12.052 20.5 11.5 20.5C10.948 20.5 10.5 20.948 10.5 21.5V26H8V21.5Z" fill="#FFFFFF">
-  </path>
-  <path d="M21 21.5C21 19.567 22.567 18 24.5 18C26.433 18 28 19.567 28 21.5V26H25.5V21.5C25.5 20.948 25.052 20.5 24.5 20.5C23.948 20.5 23.5 20.948 23.5 21.5V26H21V21.5Z" fill="#FFFFFF">
-  </path>
-</svg>
-                </div>
-                <p class="payment-desc hidden pl-unit-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              <label class="payment-option grid grid-cols-[6rem_minmax(0,1fr)_1rem] items-center gap-x-unit-sm p-unit-md border border-light-outline-variant bg-light-background hover:bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
+                <span class="payment-icon w-24 h-8 shrink-0 inline-flex items-center justify-center"><img src="../../assets/icons/payment/momo.svg" alt="Logo MoMo" width="32" height="32" class="h-8 w-8 object-contain"></span>
+                <span class="payment-content min-w-0 flex flex-col gap-1.5">
+                  <span class="payment-title font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">
+                    Thanh toán qua Ví MoMo
+                  </span>
+                  <span class="payment-desc hidden font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
                   Thanh toán nhanh chóng và bảo mật bằng cách quét mã QR trên ứng dụng Ví điện tử MoMo.
-                </p>
+                  </span>
+                </span>
+                <input type="radio" name="paymentMethod" value="momo" data-label="Thanh toán qua MoMo" class="w-4 h-4 shrink-0 text-light-primary-container border-light-outline focus:ring-light-primary">
               </label>
 
               <!-- Option 3: VNPAY (Official Brand Colors) -->
-              <label class="payment-option flex flex-col gap-unit-sm p-unit-md border border-light-outline-variant bg-light-background hover:bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
-                <div class="flex items-center justify-between gap-unit-md">
-                  <div class="flex items-center gap-unit-sm">
-                    <input type="radio" name="paymentMethod" value="vnpay" data-label="Thanh toán qua VNPAY" class="w-4 h-4 text-light-primary-container border-light-outline focus:ring-light-primary">
-                    <span class="font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">
-                      Thanh toán qua VNPAY
-                    </span>
-                  </div>
-                  <!-- Official VNPAY Brand Mark -->
-                  <svg class="h-7 w-16 shrink-0" viewBox="0 0 80 28" fill="none" aria-label="Logo VNPAY">
-  <rect width="80" height="28" rx="4" fill="#FFFFFF" stroke="#E9E9E9">
-  </rect>
-  <text x="8" y="19" font-family="Be Vietnam Pro, sans-serif" font-weight="800" font-size="13" fill="#005BAA">
-    VN
-  </text>
-  <text x="27" y="19" font-family="Be Vietnam Pro, sans-serif" font-weight="800" font-size="13" fill="#ED1C24">
-    PAY
-  </text>
-</svg>
-                </div>
-                <p class="payment-desc hidden pl-unit-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              <label class="payment-option grid grid-cols-[6rem_minmax(0,1fr)_1rem] items-center gap-x-unit-sm p-unit-md border border-light-outline-variant bg-light-background hover:bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
+                <span class="payment-icon w-24 h-8 shrink-0 inline-flex items-center justify-center"><img src="../../assets/icons/payment/vnpay.svg" alt="Logo VNPAY" width="92" height="28" class="h-7 w-auto max-w-full object-contain"></span>
+                <span class="payment-content min-w-0 flex flex-col gap-1.5">
+                  <span class="payment-title font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">
+                    Thanh toán qua VNPAY
+                  </span>
+                  <span class="payment-desc hidden font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
                   Hỗ trợ thanh toán qua cổng VNPAY-QR, thẻ ATM nội địa và thẻ quốc tế Visa/Mastercard.
-                </p>
+                  </span>
+                </span>
+                <input type="radio" name="paymentMethod" value="vnpay" data-label="Thanh toán qua VNPAY" class="w-4 h-4 shrink-0 text-light-primary-container border-light-outline focus:ring-light-primary">
               </label>
             </div>
           </section>
@@ -605,5 +578,6 @@
 <script src="../../assets/js/account-orders.js"></script>
 <script src="../../assets/js/shop-navigation.js"></script>
 <script src="../../assets/js/ui-states.js"></script>
-<script src="../../assets/js/completion.js"></script><script src="../../assets/js/ui-feedback.js"></script></body>
+<script src="../../assets/js/completion.js"></script><script src="../../assets/js/ui-feedback.js"></script>
+<script src="../../assets/js/i18n/storefront.js"></script></body>
 </html>

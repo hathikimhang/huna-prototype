@@ -95,37 +95,51 @@
   position:relative;
   z-index:50;
 }
-/* Keep the shared header geometry consistent while giving the cropped wordmark
-   its intended desktop width and allowing it to scale down on narrow screens. */
+/* Shared header sizes include the border; the logo keeps its native ratio. */
+#site-header { --header-height:96px; --logo-height:68px; }
 #site-header > div {
-  align-items: center;
-  padding-top: 8px;
-  padding-bottom: 8px;
+  height:calc(var(--header-height) - 1px);
+  box-sizing:border-box;
+  align-items:center;
+  padding-top:0;
+  padding-bottom:0;
+  gap:16px;
+  transition:height .18s ease;
 }
-#brand-logo {
-  align-items: center;
-  flex: 0 1 120px;
-  width: 120px;
-  min-width: 0;
-}
+#brand-logo { align-items:center; flex:0 0 auto; width:auto; min-width:0; }
 #brand-logo img {
-  display: block;
-  width: 120px;
-  max-width: 100%;
-  height: auto !important;
-  flex: 0 1 120px;
-  object-fit: contain;
+  display:block;
+  width:auto;
+  max-width:none;
+  height:var(--logo-height) !important;
+  flex:none;
+  object-fit:contain;
+  transition:height .18s ease;
 }
-@media (max-width: 639px) {
-  #site-header > div {
-    padding-top: 14px;
-    padding-bottom: 14px;
-  }
-  #brand-logo,
-  #brand-logo img {
-    width: 88px;
-    flex-basis: 88px;
-  }
+#site-header.huna-header-fixed { --header-height:80px; --logo-height:58px; }
+@media (min-width:1200px) {
+  #site-header > div { padding-left:24px; padding-right:24px; }
+  #primary-nav { gap:16px; flex-wrap:nowrap; }
+  #header-actions { gap:4px; }
+}
+@media (min-width:1200px) and (max-width:1350px) {
+  #site-header > div { gap:8px; padding-left:16px; padding-right:16px; }
+  #primary-nav { gap:8px; }
+  #header-actions { gap:0; }
+}
+@media (max-width:1199px) {
+  #site-header, #site-header.huna-header-fixed { --header-height:76px; --logo-height:52px; }
+  #site-header > div { gap:8px; }
+}
+@media (max-width:639px) {
+  #site-header, #site-header.huna-header-fixed { --logo-height:48px; }
+  #site-header > div { padding-left:12px; padding-right:12px; gap:4px; }
+  #header-actions { gap:0; }
+  #header-actions > a, #header-actions > button { width:32px; }
+  #huna-menu-toggle { width:32px; flex-shrink:0; }
+}
+@media (prefers-reduced-motion:reduce) {
+  #site-header > div, #brand-logo img { transition:none; }
 }
 #primary-nav > a,#primary-nav > div > a,#primary-nav > div > button {
   border-bottom:2px solid transparent;
