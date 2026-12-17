@@ -1,0 +1,33 @@
+{
+  "results": [
+    {
+      "name": "Field Groups render and persist fields on arbitrary content CPTs",
+      "status": "PASS"
+    },
+    {
+      "name": "Two-attribute variation saves and unordered duplicate combinations are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Cross-tab synchronization updates existing list",
+      "status": "PASS"
+    },
+    {
+      "name": "Storage write failure surfaces an error and preserves unsaved form",
+      "status": "PASS"
+    },
+    {
+      "name": "Real empty collection, retry and sample reset",
+      "status": "PASS"
+    },
+    {
+      "name": "Built Admin works under dist subdirectory and logs no runtime errors",
+      "status": "PASS"
+    },
+    {
+      "name": "Latest Try-On and login screenshots at desktop/tablet/mobile",
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}

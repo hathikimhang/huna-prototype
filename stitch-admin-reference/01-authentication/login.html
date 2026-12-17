@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập quản trị — HUNA Admin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C68E9B',
+        'on-primary': '#382C32',
+        'primary-dark': '#965E6E',
+        'on-primary-dark': '#FFFFFF',
+        'primary-soft': '#F9EEEF',
+        'on-primary-soft': '#955E6E',
+        'secondary': '#E8D1D5',
+        'on-secondary': '#382C32',
+        'background': '#FAF6F2',
+        'on-background': '#382C32',
+        'surface': '#FFFFFF',
+        'on-surface': '#382C32',
+        'surface-subtle': '#F6F0EC',
+        'on-surface-subtle': '#665960',
+        'text-secondary': '#6E6268',
+        'border': '#E8E0E3',
+        'success': '#388E3C',
+        'on-success': '#131313',
+        'success-soft': '#EDF7ED',
+        'on-success-soft': '#256029',
+        'warning': '#D69E2E',
+        'on-warning': '#382C32',
+        'warning-soft': '#FEF7E6',
+        'on-warning-soft': '#7A540E',
+        'error': '#D64545',
+        'on-error': '#0A0A0A',
+        'error-soft': '#FDECEC',
+        'on-error-soft': '#9E2424',
+        'info': '#4285C5',
+        'on-info': '#191919',
+        'info-soft': '#EBF3FA',
+        'on-info-soft': '#235380',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Quicksand"', 'sans-serif'],
+        'headline': ['"Quicksand"', 'sans-serif'],
+        'title': ['"Quicksand"', 'sans-serif'],
+        'body': ['"Quicksand"', 'sans-serif'],
+        'label': ['"Quicksand"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col justify-between relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Hero Background with Dusty Rose Overlay & Curved Transition (Velzon-inspired) -->
+    <div class="relative w-full h-[360px] md:h-[380px] shrink-0 overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjXDIyleZEKWsNzFy2SUMSA09laGU71VzPTLVXOJ4QP0J_hKdQvf9JU9jVZW4-HRpFeOALcYHMedBY-_L0f2HFA1kp3cJzmzLj2jLzBVkI5E2AvEWxbPT2nUaU7sqElPHl9__cxsoGyPxB1uUOXFLoFWbRHxjduZEAjKzJ_lbRapBFxv12EYbCoWbHmM4yXxQZaeGJpISOgYT5c7T6YfgtfO9eFh_Kg0WdqowLcwEET-xylshOliE" alt="Không gian thời trang và trang sức cao cấp HUNA" class="w-full h-full object-cover object-center">
+      <div class="absolute inset-0 bg-on-surface/65"></div>
+      <div class="absolute inset-0 bg-primary-dark/35"></div>
+
+      <!-- Brand Header inside Hero -->
+      <div class="relative z-10 flex flex-col items-center justify-center pt-12 md:pt-14 px-4 text-center">
+        <div class="inline-flex items-center gap-2.5 text-on-primary-dark">
+          <svg class="w-8 h-8 text-secondary" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="32" height="32" rx="8" stroke="currentColor" stroke-width="1.5"></rect>
+            <path d="M11 10V26M25 10V26M11 18H25" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"></path>
+            <circle cx="18" cy="18" r="2.2" fill="currentColor"></circle>
+          </svg>
+          <span data-design-text-token="display-md" class="font-display text-headline-lg tracking-widest font-bold text-on-primary-dark">HUNA</span>
+        </div>
+        <p data-design-text-token="body-md" class="text-body-md text-secondary mt-2">
+          Hệ thống Quản trị Thời trang, Trang sức &amp; AI Virtual Try-on
+        </p>
+      </div>
+
+      <!-- Curved Transition to #FAF6F2 -->
+      <svg class="absolute bottom-0 left-0 w-full h-16 md:h-20 text-background z-10 pointer-events-none" viewBox="0 0 1440 80" preserveAspectRatio="none" fill="currentColor" aria-hidden="true">
+        <path d="M0,0 C420,76 1020,76 1440,0 L1440,80 L0,80 Z"></path>
+      </svg>
+    </div>
+
+    <!-- Centered Login Card -->
+    <main class="relative z-20 flex-1 flex flex-col items-center px-4 -mt-32 md:-mt-36 pb-12">
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full max-w-[440px] bg-surface border border-border rounded-md p-7 md:p-8 shadow-sm" aria-labelledby="login-heading">
+        <div class="text-center mb-7">
+          <div class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-primary-soft text-on-primary-soft mb-3">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shield_person</span>
+          </div>
+          <h1 id="login-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+            Đăng nhập quản trị
+          </h1>
+          <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary mt-1">
+            Chào mừng trở lại. Vui lòng nhập thông tin tài khoản nội bộ.
+          </p>
+        </div>
+
+        <form id="login-form" class="flex flex-col gap-5" onsubmit="return handleLogin(event)">
+          <!-- Email or Username -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="text-label-md text-on-surface">Email hoặc Tên đăng nhập</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-text-secondary absolute left-3.5 pointer-events-none">person</span>
+              <input type="text" name="username" value="ngochan.admin@huna.vn" placeholder="Nhập email hoặc tên đăng nhập" required class="w-full rounded-sm border border-border bg-surface pl-10 pr-3.5 py-2.5 text-body-md text-on-surface placeholder:text-text-secondary focus:border-primary-dark focus:ring-1 focus:ring-primary-dark focus:outline-none transition-colors duration-state-change">
+            </div>
+          </label>
+
+          <!-- Password -->
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <label for="password-input" data-design-text-token="label-md" class="text-label-md text-on-surface">Mật khẩu</label>
+              <a href="#quen-mat-khau" data-design-text-token="label-md" class="text-label-md text-on-primary-soft hover:text-primary-dark transition-colors duration-state-change">
+                Quên mật khẩu?
+              </a>
+            </div>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-text-secondary absolute left-3.5 pointer-events-none">lock</span>
+              <input id="password-input" type="password" name="password" value="HunaLuxury@2026" placeholder="Nhập mật khẩu" autocomplete="current-password" required class="w-full rounded-sm border border-border bg-surface pl-10 pr-10 py-2.5 text-body-md text-on-surface placeholder:text-text-secondary focus:border-primary-dark focus:ring-1 focus:ring-primary-dark focus:outline-none transition-colors duration-state-change">
+              <button type="button" id="toggle-password" aria-label="Hiện hoặc ẩn mật khẩu" class="absolute right-2.5 p-1 text-text-secondary hover:text-on-surface rounded-xs focus:outline-none focus:ring-1 focus:ring-primary">
+                <span id="toggle-password-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Remember me -->
+          <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+            <input type="checkbox" checked class="rounded-xs border-border text-primary-dark focus:ring-primary-dark">
+            <span data-design-text-token="body-sm" class="text-body-sm text-on-surface">Ghi nhớ đăng nhập</span>
+          </label>
+
+          <!-- Submit Button -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-primary-dark text-on-primary-dark hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change mt-1">
+            <span data-design-text-token="label-lg">Đăng nhập</span>
+          </button>
+
+          <div id="login-feedback" hidden class="rounded-sm bg-success-soft text-on-success-soft px-3.5 py-2.5 text-body-sm flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+            <span>Xác thực thành công. Đang chuyển tới bảng điều khiển HUNA...</span>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Copyright Footer -->
+    <footer class="py-5 px-4 text-center">
+      <p data-design-text-token="body-sm" class="text-body-sm text-text-secondary">
+        © 2026 HUNA. All rights reserved.
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var toggleBtn = document.getElementById('toggle-password');
+      var pwdInput = document.getElementById('password-input');
+      var toggleIcon = document.getElementById('toggle-password-icon');
+      if (toggleBtn && pwdInput && toggleIcon) {
+        toggleBtn.addEventListener('click', function () {
+          var isPassword = pwdInput.type === 'password';
+          pwdInput.type = isPassword ? 'text' : 'password';
+          toggleIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+        });
+      }
+    })();
+
+    function handleLogin(event) {
+      event.preventDefault();
+      var feedback = document.getElementById('login-feedback');
+      if (feedback) {
+        feedback.hidden = false;
+      }
+      return false;
+    }
+  </script>
+
+
+</body></html>

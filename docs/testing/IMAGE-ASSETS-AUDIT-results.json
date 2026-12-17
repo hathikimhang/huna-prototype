@@ -1,0 +1,4421 @@
+{
+  "production_pages": [
+    {
+      "file": "pages/01-home-brand/about.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/about.html",
+      "image_nodes": 4,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/about.html",
+      "image_nodes": 4,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/about.html",
+      "image_nodes": 4,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "index.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/home.html",
+      "image_nodes": 23,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "index.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/home.html",
+      "image_nodes": 23,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "index.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/home.html",
+      "image_nodes": 23,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/home.html",
+      "image_nodes": 23,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/newsletter-popup.html",
+      "image_nodes": 32,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/home.html",
+      "image_nodes": 23,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/home.html",
+      "image_nodes": 23,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/newsletter-popup.html",
+      "image_nodes": 32,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/clothing-list-filter-applied.html?page=1",
+      "image_nodes": 21,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/01-home-brand/newsletter-popup.html",
+      "image_nodes": 32,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/clothing-list-filter-applied.html?page=1",
+      "image_nodes": 21,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/clothing-list-filter-applied.html?page=1",
+      "image_nodes": 21,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/clothing-list.html?page=1",
+      "image_nodes": 21,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/clothing-list.html?page=1",
+      "image_nodes": 21,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/clothing-list.html?page=1",
+      "image_nodes": 21,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/collection-detail.html?page=1",
+      "image_nodes": 16,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/collection-detail.html?page=1",
+      "image_nodes": 16,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/collection-list.html",
+      "image_nodes": 11,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/collection-detail.html?page=1",
+      "image_nodes": 16,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/collection-list.html",
+      "image_nodes": 11,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/collection-list.html",
+      "image_nodes": 11,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-closed.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-closed.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-closed.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-loading.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-loading.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-loading.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-multiple-results.html",
+      "image_nodes": 7,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-multiple-results.html",
+      "image_nodes": 7,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-multiple-results.html",
+      "image_nodes": 7,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-no-results.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-no-results.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-no-results.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-one-result.html",
+      "image_nodes": 4,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-one-result.html",
+      "image_nodes": 4,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-one-result.html",
+      "image_nodes": 4,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-suggested-keywords.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-suggested-keywords.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/header-search-suggested-keywords.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/jewelry-list-filter-applied.html?page=1",
+      "image_nodes": 19,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/jewelry-list-filter-applied.html?page=1",
+      "image_nodes": 19,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/jewelry-list-filter-applied.html?page=1",
+      "image_nodes": 19,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/jewelry-list.html?page=1",
+      "image_nodes": 19,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/jewelry-list.html?page=1",
+      "image_nodes": 19,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/jewelry-list.html?page=1",
+      "image_nodes": 19,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-care.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-care.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-care.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-clothing.html",
+      "image_nodes": 13,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-clothing.html",
+      "image_nodes": 13,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-clothing.html",
+      "image_nodes": 13,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-information.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-information.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-information.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-reviews.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-reviews.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-reviews.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-shipping.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-shipping.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/product-detail-shipping.html",
+      "image_nodes": 10,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/search-results-empty.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/search-results-empty.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/search-results-filtered-empty.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/search-results-empty.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/search-results-filtered-empty.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/search-results-filtered-empty.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/search-results.html",
+      "image_nodes": 9,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/search-results.html",
+      "image_nodes": 9,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/02-product-catalog/search-results.html",
+      "image_nodes": 9,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "image_nodes": 14,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "image_nodes": 14,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "image_nodes": 14,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-clothing.html",
+      "image_nodes": 14,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-clothing.html",
+      "image_nodes": 14,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-clothing.html",
+      "image_nodes": 14,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-guide.html",
+      "image_nodes": 6,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-guide.html",
+      "image_nodes": 6,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/checkout.html",
+      "image_nodes": 8,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/03-virtual-tryon/try-on-guide.html",
+      "image_nodes": 6,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/checkout.html",
+      "image_nodes": 8,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/guest-order-detail.html",
+      "image_nodes": 6,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/checkout.html",
+      "image_nodes": 8,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e",
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/guest-order-detail.html",
+      "image_nodes": 6,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/guest-order-detail.html",
+      "image_nodes": 6,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/guest-order-expired.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/guest-order-expired.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/guest-order-expired.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/guest-order-invalid.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/guest-order-invalid.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/guest-order-invalid.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/mini-cart-empty.html",
+      "image_nodes": 33,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/mini-cart-filled.html",
+      "image_nodes": 33,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/mini-cart-empty.html",
+      "image_nodes": 33,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/mini-cart-filled.html",
+      "image_nodes": 33,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/mini-cart-empty.html",
+      "image_nodes": 33,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/order-lookup.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/order-lookup.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/order-lookup.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/mini-cart-filled.html",
+      "image_nodes": 33,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/order-success.html",
+      "image_nodes": 6,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/order-success.html",
+      "image_nodes": 6,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/order-success.html",
+      "image_nodes": 6,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/payment-result.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/payment-result.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/payment-result.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/shopping-cart.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/shopping-cart.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/shopping-cart.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/shopping-cart.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/shopping-cart.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/shopping-cart.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/wishlist.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/wishlist.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/wishlist.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/wishlist.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/wishlist.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp-expired.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp-expired.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp-expired.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp-expired.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp-expired.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp-expired.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/04-shopping-checkout/wishlist.html",
+      "image_nodes": 5,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp-invalid.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp-invalid.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp-invalid.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp-invalid.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp-resend.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp-resend.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp-invalid.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp-invalid.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp-resend.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp-resend.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp-resend.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp-resend.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/email-otp.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/forgot-password.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/forgot-password.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/forgot-password.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/login.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/login.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/register.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/login.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/reset-password-success.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/register.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/register.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/reset-password-success.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/reset-password-success.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/reset-password.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/reset-password.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-addresses.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/05-authentication/reset-password.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-addresses.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-addresses.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-order-detail.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-orders.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-order-detail.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-order-detail.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-orders.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-orders.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-overview.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-overview.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-overview.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-password.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-password.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-password.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-profile.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-profile.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/06-my-account/account-profile.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/blog-post.html",
+      "image_nodes": 9,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-default.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-default.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/blog-post.html",
+      "image_nodes": 9,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-default.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-default.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/blog-post.html",
+      "image_nodes": 9,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-default.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-default.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-error.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-error.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-error.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-error.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-error.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-error.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-submitting.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-submitting.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-submitting.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-submitting.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-submitting.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-submitting.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-success.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-success.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-success.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-success.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-success.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-success.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-validation-error.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-validation-error.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-validation-error.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-validation-error.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-validation-error.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact-form-validation-error.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/contact.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [
+        "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"
+      ],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/news-list.html",
+      "image_nodes": 15,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/privacy-policy.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/news-list.html",
+      "image_nodes": 15,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/privacy-policy.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/news-list.html",
+      "image_nodes": 15,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/privacy-policy.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/return-policy.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/return-policy.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/return-policy.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/shopping-policy.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/shopping-policy.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/08-system-states/not-found.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/08-system-states/not-found.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/07-blog-support/shopping-policy.html",
+      "image_nodes": 3,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/08-system-states/not-found.html",
+      "image_nodes": 2,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/09-admin/index.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/pages/09-admin/index.html#/login",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/09-admin/index.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/pages/09-admin/index.html#/login",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "pages/09-admin/index.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/pages/09-admin/index.html#/login",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/brand-identity.html",
+      "image_nodes": 7,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/brand-identity.html",
+      "image_nodes": 7,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/brand-identity.html",
+      "image_nodes": 7,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/button-system.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/button-system.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/button-system.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/button-system.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/button-system.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/button-system.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/content-cards.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/content-cards.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/content-cards.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/content-cards.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/content-cards.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/content-cards.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/form-components.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/form-components.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/form-components.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/form-components.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/form-components.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/form-components.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/global-navigation.html",
+      "image_nodes": 1,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/global-navigation.html",
+      "image_nodes": 1,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/global-navigation.html",
+      "image_nodes": 1,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/status-badges.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/status-badges.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/status-badges.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/status-badges.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/status-badges.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/status-badges.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/typography-quicksand.html",
+      "viewport": 1440,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/typography-quicksand.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/typography-quicksand.html",
+      "viewport": 768,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/typography-quicksand.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    },
+    {
+      "file": "design-system/typography-quicksand.html",
+      "viewport": 390,
+      "final_url": "http://127.0.0.1:4199/dist/design-system/typography-quicksand.html",
+      "image_nodes": 0,
+      "broken": [],
+      "visible_zero_size": [],
+      "backgrounds": [],
+      "error": null
+    }
+  ],
+  "asset_http_decode": [
+    {
+      "file": "assets/icons/payment/cash.png",
+      "status": 200,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "file": "assets/icons/payment/momo.svg",
+      "status": 200,
+      "width": 570,
+      "height": 570
+    },
+    {
+      "file": "assets/icons/payment/vnpay.svg",
+      "status": 200,
+      "width": 300,
+      "height": 91
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-1066171-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-1066171.webp",
+      "status": 200,
+      "width": 2400,
+      "height": 3595
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-17228223-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-17228223.webp",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-20194705-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-20194705.webp",
+      "status": 200,
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-3153460-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-3153460.webp",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-31823166-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-31823166.webp",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-31870834-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-31870834.webp",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-32169142-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/banners/fashion-editorial-pexels-32169142.webp",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/banners/huna-home-hero-slide-1.png",
+      "status": 200,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "assets/images/banners/silk-fabric-pexels-4938326-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/banners/silk-fabric-pexels-4938326.webp",
+      "status": 200,
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/banners/woman-blazer-pexels-8367851-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/banners/woman-blazer-pexels-8367851.webp",
+      "status": 200,
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/banners/woman-blazer-pexels-9834544-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/banners/woman-blazer-pexels-9834544.webp",
+      "status": 200,
+      "width": 2333,
+      "height": 3500
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-6665054-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-6665054.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-6665064-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-6665064.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-6665067-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-6665067.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-7147451-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-7147451.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-7148007-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-7148007.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-8769327-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-8769327.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849318-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849318.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849319-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849319.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849637-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849637.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849647-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849647.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849648-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9849648.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9850415-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/blog/fashion-designer-studio-pexels-9850415.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/blog/linen-clothing-pexels-7282433-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/blog/linen-clothing-pexels-7282433.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/blog/silk-fabric-pexels-11585380-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 1096
+    },
+    {
+      "file": "assets/images/blog/silk-fabric-pexels-11585380.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2921
+    },
+    {
+      "file": "assets/images/blog/silk-fabric-pexels-14935628-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 800
+    },
+    {
+      "file": "assets/images/blog/silk-fabric-pexels-14935628.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2133
+    },
+    {
+      "file": "assets/images/blog/silk-fabric-pexels-19191099-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 800
+    },
+    {
+      "file": "assets/images/blog/silk-fabric-pexels-19191099.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2133
+    },
+    {
+      "file": "assets/images/brand/FAVICON tông hồng.png",
+      "status": 200,
+      "width": 723,
+      "height": 723
+    },
+    {
+      "file": "assets/images/brand/fashion-designer-studio-pexels-7779763-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/brand/fashion-designer-studio-pexels-7779763.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/brand/fashion-designer-studio-pexels-9850083-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/brand/fashion-designer-studio-pexels-9850083.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/brand/fashion-designer-studio-pexels-9850411-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/brand/fashion-designer-studio-pexels-9850411.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/brand/fashion-designer-studio-pexels-9853459-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/brand/fashion-designer-studio-pexels-9853459.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/brand/favicon-16x16.png",
+      "status": 200,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "assets/images/brand/favicon-180x180.png",
+      "status": 200,
+      "width": 180,
+      "height": 180
+    },
+    {
+      "file": "assets/images/brand/favicon-192x192.png",
+      "status": 200,
+      "width": 192,
+      "height": 192
+    },
+    {
+      "file": "assets/images/brand/favicon-32x32.png",
+      "status": 200,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "assets/images/brand/favicon-48x48.png",
+      "status": 200,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "assets/images/brand/favicon-512x512.png",
+      "status": 200,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "file": "assets/images/brand/huna-logo-pink.png",
+      "status": 200,
+      "width": 800,
+      "height": 399
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-10356436-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-10356436.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-10619446-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-10619446.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-12942612-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-12942612.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-33976561-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-33976561.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-35024256-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 750
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-35024256.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-37433145-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 800
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-37433145.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2133
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-37849619-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-37849619.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-38290948-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-38290948.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-38291083-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-38291083.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-4355257-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 800
+    },
+    {
+      "file": "assets/images/collections/fashion-editorial-pexels-4355257.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2133
+    },
+    {
+      "file": "assets/images/collections/jewelry-model-pexels-10543120-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/collections/jewelry-model-pexels-10543120.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/collections/jewelry-model-pexels-12074236-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/collections/jewelry-model-pexels-12074236.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/collections/linen-clothing-pexels-6461325-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 401
+    },
+    {
+      "file": "assets/images/collections/linen-clothing-pexels-6461325.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1068
+    },
+    {
+      "file": "assets/images/collections/lumina-hero-pexels-9853293.jpg",
+      "status": 200,
+      "width": 5974,
+      "height": 3983
+    },
+    {
+      "file": "assets/images/collections/woman-blazer-pexels-10182310-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/collections/woman-blazer-pexels-10182310.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-1487809-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-1487809.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-21926656-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-21926656.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-6275998-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-6275998.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-6920410-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-6920410.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-7946640-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-7946640.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-8465934-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 399
+    },
+    {
+      "file": "assets/images/illustrations/silk-fabric-pexels-8465934.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1064
+    },
+    {
+      "file": "assets/images/virtual-tryon/diamond-ring-pexels-10799226-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "file": "assets/images/virtual-tryon/diamond-ring-pexels-10799226.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/virtual-tryon/diamond-ring-pexels-10799226.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/virtual-tryon/diamond-ring-pexels-7354015-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/virtual-tryon/diamond-ring-pexels-7354015.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/virtual-tryon/diamond-ring-pexels-7354015.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-10403793-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-10403793.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3595
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-10403793.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2397
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-10944923-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-10944923.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-10944923.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-14030665-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-14030665.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-14806356-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-14806356.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-14806356.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-17262499-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 902
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-17262499.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3607
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-17262499.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2405
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-17557255-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-17557255.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-17557255.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-2100333-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-2100333.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-2100333.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-8041326-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-8041326.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-8041326.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-8980193-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-8980193.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-8980193.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-9509659-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-9509659.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/virtual-tryon/jewelry-model-pexels-9509659.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/virtual-tryon/online-shopping-pexels-11952304-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/virtual-tryon/online-shopping-pexels-11952304.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/virtual-tryon/online-shopping-pexels-11952304.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/virtual-tryon/online-shopping-pexels-6214129-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/virtual-tryon/online-shopping-pexels-6214129.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/virtual-tryon/online-shopping-pexels-6214129.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/virtual-tryon/online-shopping-pexels-7007174-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 338
+    },
+    {
+      "file": "assets/images/virtual-tryon/online-shopping-pexels-7007174.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 1352
+    },
+    {
+      "file": "assets/images/virtual-tryon/online-shopping-pexels-7007174.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 901
+    },
+    {
+      "file": "assets/images/virtual-tryon/try-on-result-pending.svg",
+      "status": 200,
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/virtual-tryon/woman-blazer-pexels-18054143-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/virtual-tryon/woman-blazer-pexels-18054143.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/virtual-tryon/woman-blazer-pexels-18054143.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/virtual-tryon/woman-blazer-pexels-39655098-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 846
+    },
+    {
+      "file": "assets/images/virtual-tryon/woman-blazer-pexels-39655098.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3382
+    },
+    {
+      "file": "assets/images/virtual-tryon/woman-blazer-pexels-39655098.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2255
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-15923917-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-15923917.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2844
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-17281873-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-17281873.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-17315934-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-17315934.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-22441297-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2398
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-6461394-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-6461394.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2397
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-7789137-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 750
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-7789137.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-7789139-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 750
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-7789139.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-7789140-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-7789140.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2397
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-7789143-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 750
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-7789143.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-8198047-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-8198047.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-8484131-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-8484131.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-8484138-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/products/clothing/linen-clothing-pexels-8484138.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-14631245-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-14631245.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-19014600-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 964
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-19014600.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2571
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-3609704-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 836
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-3609704.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2228
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-4816596-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-4816596.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-7202961-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-7202961.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-7578401-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-7578401.jpg",
+      "status": 200,
+      "width": 2400,
+      "height": 3600
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-7578401.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-7691041-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-7691041.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-7970146-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-7970146.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8483761-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8483761.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8483832-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8483832.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8483838-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8483838.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8483842-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8483842.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8484005-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-8484005.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-9377960-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/clothing/woman-blazer-pexels-9377960.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-10976653-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-10976653.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-12427696-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-12427696.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-15351782-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-15351782.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-2732096-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-2732096.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-2735981-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-2735981.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2397
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-2849742-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-2849742.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2397
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-30162861-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 750
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-30162861.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1999
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-30541171-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-30541171.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2397
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-3091638-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-3091638.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-33222151-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 761
+    },
+    {
+      "file": "assets/images/products/jewelry/diamond-ring-pexels-33222151.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2029
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-14509641-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-14509641.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-32039109-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 800
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-32039109.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2133
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-34399115-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-37401772-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-37401772.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-37401987-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-37401987.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-37485307-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 401
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-37485307.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1069
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-38827915-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 871
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2321
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-39144951-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-bracelet-pexels-39144951.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-12585697-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-12585697.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-12753202-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-28933800-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 750
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-28933800.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-4735888-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-4735888.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-8105129-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 800
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-8105129.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2133
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-9585690-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-jewelry-pexels-9585690.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-13924051-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 1066
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-13924051.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2843
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-14355033-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-14355033.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2397
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-19564918-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-19564918.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-4155254-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-4155254.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-4573790-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-4573790.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-4735885-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-4735885.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-4889719-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-4889719.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-7679654-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-7679654.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-7679824-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/gold-necklace-pexels-7679824.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-20285791-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-20285791.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-31605846-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 899
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-31605846.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2397
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-33154633-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 800
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-33154633.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2133
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-36823005-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-36823005.jpg",
+      "status": 200,
+      "width": 2160,
+      "height": 2160
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-6766734-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-6766734.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-9421333-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-9421333.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-9428790-600.webp",
+      "status": 200,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "file": "assets/images/products/jewelry/pearl-earrings-pexels-9428790.webp",
+      "status": 200,
+      "width": 1600,
+      "height": 2400
+    }
+  ],
+  "interactive_states": [
+    {
+      "width": 1440,
+      "label": "clothing-list pagination 2",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "clothing-list pagination 1",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "jewelry-list pagination 2",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "jewelry-list pagination 1",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "gallery thumbnail",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "zoom modal",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "hero slide",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "hero slide",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "hero slide",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "label": "local brand favicon fixes",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "clothing-list pagination 2",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "clothing-list pagination 1",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "jewelry-list pagination 2",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "jewelry-list pagination 1",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "gallery thumbnail",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "zoom modal",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "hero slide",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "hero slide",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "hero slide",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "label": "local brand favicon fixes",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "clothing-list pagination 2",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "clothing-list pagination 1",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "jewelry-list pagination 2",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "jewelry-list pagination 1",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "gallery thumbnail",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "zoom modal",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "detail tab",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "hero slide",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "hero slide",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "hero slide",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "label": "local brand favicon fixes",
+      "status": "PASS"
+    }
+  ]
+}

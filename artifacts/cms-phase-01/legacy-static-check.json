@@ -1,0 +1,3641 @@
+{
+  "scripts": 80,
+  "missing": [
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/payment-result.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-success.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12585697.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-14509641.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-4735888.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/virtual-tryon/online-shopping-pexels-7007174.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/collections/woman-blazer-pexels-10182310.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/virtual-tryon/diamond-ring-pexels-10799226.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-13924051.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-filled.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-expired.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/shopping-cart-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12585697.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-14509641.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-4735888.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/virtual-tryon/online-shopping-pexels-7007174.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/collections/woman-blazer-pexels-10182310.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/virtual-tryon/diamond-ring-pexels-10799226.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-13924051.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/mini-cart-empty.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/checkout.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-invalid.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/order-lookup.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/wishlist-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/04-shopping-checkout/guest-order-detail.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/06-my-account/account-addresses.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/06-my-account/account-overview.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/06-my-account/account-order-detail.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/06-my-account/account-profile.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/06-my-account/account-password.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/06-my-account/account-orders.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/virtual-tryon/try-on-result-pending.svg"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/virtual-tryon/try-on-result-pending.svg"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing.html",
+      "url": "/assets/images/virtual-tryon/try-on-result-pending.svg"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/virtual-tryon/try-on-result-pending.svg"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/virtual-tryon/try-on-result-pending.svg"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-clothing-mvp.html",
+      "url": "/assets/images/virtual-tryon/try-on-result-pending.svg"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/03-virtual-tryon/try-on-guide-mvp.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/08-system-states/not-found.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/05-authentication/forgot-password.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/05-authentication/register.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/05-authentication/login.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-invalid.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-invalid.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-invalid.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-invalid.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-invalid.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-invalid.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-resend.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-resend.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-resend.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-resend.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-resend.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-resend.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/05-authentication/reset-password-success.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-expired.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-expired.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-expired.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-expired.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-expired.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp-expired.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/05-authentication/email-otp.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-error.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-error.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-error.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-error.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-error.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-error.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-default.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-default.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-default.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-default.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-default.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-default.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/07-blog-support/shopping-policy.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/07-blog-support/privacy-policy.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/07-blog-support/contact.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/07-blog-support/return-policy.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-12427696.webp"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-12427696.webp"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/virtual-tryon/diamond-ring-pexels-10799226.webp"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-13924051.webp"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/07-blog-support/blog-post.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/virtual-tryon/diamond-ring-pexels-10799226.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-13924051.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-12427696.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4889719.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-12427696.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-14509641.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/illustrations/silk-fabric-pexels-8465934.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/virtual-tryon/online-shopping-pexels-7007174.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-39144951.webp"
+    },
+    {
+      "file": "pages/07-blog-support/news-list.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-success.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-success.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-success.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-success.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-success.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-success.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-submitting.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-submitting.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-submitting.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-submitting.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-submitting.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-submitting.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-validation-error.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-validation-error.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-validation-error.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-validation-error.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-validation-error.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/07-blog-support/contact-form-validation-error.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-3609704.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-17281873.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list-filter-applied.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-3609704.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-17281873.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/clothing-list.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-information.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12585697.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-10976653.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4889719.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-14509641.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/collections/lumina-hero-pexels-9853293.jpg"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-12427696.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-detail.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-care.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12585697.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-10976653.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4889719.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-14509641.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/jewelry-list-filter-applied.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/virtual-tryon/try-on-result-pending.svg"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/virtual-tryon/try-on-result-pending.svg"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-clothing.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-shipping.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-multiple-results.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-one-result.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-no-results.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/collections/woman-blazer-pexels-10182310.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-6766734.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/collections/jewelry-model-pexels-10543120.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/collection-list.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-closed.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/product-detail-reviews.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7578401.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-suggested-keywords.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/header-search-loading.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/02-product-catalog/search-results-filtered-empty.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/banners/huna-home-hero-slide-1.png"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-4735888.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/virtual-tryon/online-shopping-pexels-7007174.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/collections/woman-blazer-pexels-10182310.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/virtual-tryon/diamond-ring-pexels-10799226.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-13924051.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/01-home-brand/home.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "pages/01-home-brand/about.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/collections/fashion-editorial-pexels-10619446.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12585697.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-14509641.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-4735888.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/virtual-tryon/online-shopping-pexels-7007174.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/collections/woman-blazer-pexels-10182310.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/virtual-tryon/diamond-ring-pexels-10799226.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-necklace-pexels-13924051.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "pages/01-home-brand/newsletter-popup.html",
+      "url": "/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp"
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "design-system/brand-identity.html",
+      "url": "/assets/images/brand/huna-logo-pink.png"
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "design-system/global-navigation.html",
+      "url": "/assets/images/collections/linen-clothing-pexels-6461325.webp"
+    },
+    {
+      "file": "design-system/form-components.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "design-system/form-components.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "design-system/form-components.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "design-system/form-components.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "design-system/form-components.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "design-system/form-components.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "design-system/button-system.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "design-system/button-system.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "design-system/button-system.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "design-system/button-system.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "design-system/button-system.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "design-system/button-system.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "design-system/content-cards.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "design-system/content-cards.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "design-system/content-cards.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "design-system/content-cards.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "design-system/content-cards.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "design-system/content-cards.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "design-system/typography-quicksand.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "design-system/typography-quicksand.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "design-system/typography-quicksand.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "design-system/typography-quicksand.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "design-system/typography-quicksand.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "design-system/typography-quicksand.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    },
+    {
+      "file": "design-system/status-badges.html",
+      "url": "/assets/images/brand/favicon-16x16.png"
+    },
+    {
+      "file": "design-system/status-badges.html",
+      "url": "/assets/images/brand/favicon-32x32.png"
+    },
+    {
+      "file": "design-system/status-badges.html",
+      "url": "/assets/images/brand/favicon-48x48.png"
+    },
+    {
+      "file": "design-system/status-badges.html",
+      "url": "/assets/images/brand/favicon-192x192.png"
+    },
+    {
+      "file": "design-system/status-badges.html",
+      "url": "/assets/images/brand/favicon-512x512.png"
+    },
+    {
+      "file": "design-system/status-badges.html",
+      "url": "/assets/images/brand/favicon-180x180.png"
+    }
+  ]
+}

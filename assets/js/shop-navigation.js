@@ -4,26 +4,30 @@
  const grid=$('product-grid'), pagination=$('shop-pagination');
  if(grid && pagination){
   let page=Math.max(1,Number(new URLSearchParams(location.search).get('page'))||1);
-  const size=6;
+  const size=Number(grid.dataset.pageSize)||6;
+  const normal='inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant bg-light-background text-light-on-surface hover:border-light-primary font-body text-label-lg font-medium tabular-nums transition-colors duration-state-change';
+  let queued=false;
   function render(){
-   const cards=[...grid.querySelectorAll('article')], filtered=cards.filter(c=>!c.classList.contains('hidden'));
-   const pages=Math.max(1,Math.ceil(filtered.length/size));page=Math.min(page,pages);
-   cards.forEach(c=>c.style.display='');filtered.forEach((c,i)=>{c.style.display=Math.floor(i/size)+1===page?'':'none'});
+   const cards=[...grid.querySelectorAll('article')],filtered=cards.filter(c=>!c.classList.contains('hidden')&&!c.hidden);
+   const pages=Math.ceil(filtered.length/size);page=Math.max(1,Math.min(page,pages||1));
+   cards.forEach(c=>c.style.display='none');filtered.slice((page-1)*size,page*size).forEach(c=>c.style.display='');
    if($('results-count'))$('results-count').textContent=filtered.length ? `Hiển thị ${(page-1)*size+1}–${Math.min(page*size,filtered.length)} trên ${filtered.length} sản phẩm` : 'Không có sản phẩm phù hợp';
-   pagination.querySelectorAll('[data-huna-page]').forEach(a=>{
-    const n=Number(a.dataset.hunaPage);a.hidden=n>pages;
-    if(n===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
-   });
+   pagination.replaceChildren();pagination.classList.toggle('hidden',pages<=1);
+   const add=(n,label,disabled=false,arrow=false)=>{const a=document.createElement('a');const url=new URL(location.href);url.searchParams.set('page',n);a.href=url.href;a.className=normal;a.dataset.hunaPage=String(n);a.textContent=label;
+    if(arrow)a.setAttribute('aria-label',label==='‹'?'Trang trước':'Trang tiếp theo');
+    if(!arrow&&n===page){a.setAttribute('aria-current','page');a.classList.remove('bg-light-background','text-light-on-surface');a.classList.add('bg-light-on-surface','text-light-background');}
+    if(disabled){a.setAttribute('aria-disabled','true');a.tabIndex=-1;a.style.opacity='.4';}pagination.append(a);};
+   add(page-1,'‹',page===1,true);for(let n=1;n<=pages;n++)add(n,String(n));add(page+1,'›',page>=pages,true);
+   const url=new URL(location.href);url.searchParams.set('page',page);history.replaceState({},'',url);
   }
-  pagination.addEventListener('click',e=>{
-   const a=e.target.closest('[data-huna-page]');if(!a)return;e.preventDefault();page=Number(a.dataset.hunaPage);
-   const url=new URL(location.href);url.searchParams.set('page',page);history.pushState({},'',url);render();grid.scrollIntoView({block:'start'});
-  });
-  $('filter-sidebar')?.addEventListener('change',()=>{page=1;render()});
-  $('filter-sidebar')?.addEventListener('input',()=>{page=1;render()});
-  $('sort-select')?.addEventListener('change',render);
-  document.querySelectorAll('#clear-all-filters-btn,#active-clear-all-btn,#active-filter-chips').forEach(el=>el.addEventListener('click',()=>{page=1;queueMicrotask(render)}));
-  window.addEventListener('popstate',()=>{page=Number(new URLSearchParams(location.search).get('page'))||1;render()});
+  const schedule=(reset=false)=>{if(reset)page=1;if(queued)return;queued=true;queueMicrotask(()=>{queued=false;render();});};
+  pagination.addEventListener('click',e=>{const a=e.target.closest('[data-huna-page]');if(!a)return;e.preventDefault();if(a.getAttribute('aria-disabled')==='true')return;page=Number(a.dataset.hunaPage);render();grid.scrollIntoView({block:'start'});});
+  $('filter-sidebar')?.addEventListener('change',()=>schedule(true));
+  $('filter-sidebar')?.addEventListener('input',()=>schedule(true));
+  $('sort-select')?.addEventListener('change',()=>schedule(true));
+  document.querySelectorAll('#clear-all-filters-btn,#active-clear-all-btn,#active-filter-chips').forEach(el=>el.addEventListener('click',()=>schedule(true)));
+  new MutationObserver(records=>{if(records.some(r=>r.type==='childList'&&r.target===grid||r.type==='attributes'&&r.target.matches('article')))schedule();}).observe(grid,{childList:true,subtree:true,attributes:true,attributeFilter:['class','hidden']});
+  window.addEventListener('popstate',()=>{page=Number(new URLSearchParams(location.search).get('page'))||1;schedule();});
   render();
  }
  // The exported down-arrow navigation opens a matching menu using the existing try-on menu styles.

@@ -1,0 +1,10 @@
+#huna-language-desktop{position:relative;flex:none;font-family:Quicksand,sans-serif;color:#382c32}
+#huna-language-toggle{display:inline-flex;align-items:center;gap:4px;padding:7px 8px;border-radius:9999px;font-weight:700;font-size:13px;white-space:nowrap}
+#huna-language-toggle:hover,#huna-language-toggle:focus-visible{background:#f7e9ec;color:#965e6e;outline:2px solid #c68e9b}
+#huna-language-toggle .material-symbols-outlined{font-size:17px}
+#huna-language-menu{position:absolute;top:100%;right:0;min-width:140px;background:#faf6f2;border:1px solid #e8d1d5;border-radius:8px;box-shadow:0 6px 18px #382c3222;z-index:100;padding:5px}
+#huna-language-menu[hidden]{display:none}
+#huna-language-menu button{display:block;width:100%;padding:9px;text-align:left;border-radius:6px;font-size:13px}
+#huna-language-menu button:hover,#huna-language-menu button:focus-visible,#huna-language-menu button.is-active{background:#f7e9ec;color:#965e6e;outline:none}
+#huna-language-mobile{display:none}
+@media(max-width:1199px){#huna-language-desktop{display:none}#primary-nav.huna-mobile-nav #huna-language-mobile{display:block;width:100%;padding:4px 4px 14px;border-bottom:1px solid #eee9e6;margin-bottom:6px}.huna-language-heading{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600}.huna-language-heading .material-symbols-outlined{font-size:18px}.huna-language-choices{display:flex;align-items:center;gap:14px;margin-top:8px}.huna-language-choices button{min-width:44px;min-height:40px;font-size:14px;font-weight:700}.huna-language-choices button.is-active{color:#965e6e}.huna-language-choices button:focus-visible{outline:2px solid #c68e9b;border-radius:4px}}

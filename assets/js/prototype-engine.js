@@ -755,3 +755,444 @@
     initBackToTop();
   }
 })();
+
+/* Source product snapshots: existing exports only; stable IDs survive direct links. */
+window.HunaSourceProducts = [
+  {
+    "name": "Áo Sơ Mi Linen Trắng Ngà",
+    "price": "1.850.000đ",
+    "priceNum": 1850000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": true,
+    "description": "",
+    "id": "huna-847bf09b0e43"
+  },
+  {
+    "name": "Áo Blazer Linen Cát",
+    "price": "3.250.000đ",
+    "priceNum": 3250000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp",
+    "group": "apparel",
+    "tryon": true,
+    "description": "",
+    "id": "huna-70b0ef3fc189"
+  },
+  {
+    "name": "Đầm Lụa Midi Cổ Đổ",
+    "price": "2.950.000đ",
+    "priceNum": 2950000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp",
+    "group": "apparel",
+    "tryon": true,
+    "description": "",
+    "id": "huna-0217f8ef5707"
+  },
+  {
+    "name": "Quần Tây Wool Ống Suông",
+    "price": "2.120.000₫",
+    "priceNum": 2120000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-821c0aa666b3"
+  },
+  {
+    "name": "Áo Len Cashmere Kem",
+    "price": "2.450.000₫",
+    "priceNum": 2450000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-f1e473fb46d4"
+  },
+  {
+    "name": "Áo Khoác Wool Than Chì",
+    "price": "3.420.000₫",
+    "priceNum": 3420000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-3609704.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-1ab51634c7e5"
+  },
+  {
+    "name": "Áo Polo Dệt Kim Merino",
+    "price": "1.950.000₫",
+    "priceNum": 1950000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-17281873.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-d25dfc08c1d3"
+  },
+  {
+    "name": "Áo Blouse Lụa Champagne",
+    "price": "2.250.000₫",
+    "priceNum": 2250000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-bb5a197fd4f7"
+  },
+  {
+    "name": "Áo Khoác Trench Lụa Kem",
+    "price": "3.600.000₫",
+    "priceNum": 3600000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp",
+    "group": "apparel",
+    "tryon": false,
+    "description": "Thiết kế dáng dài thanh lịch với chất liệu lụa pha cao cấp, tôn vinh nét sang trọng tối giản.",
+    "id": "huna-f3c103a55a57"
+  },
+  {
+    "name": "Chân Váy Xếp Ly Satin",
+    "price": "2.150.000₫",
+    "priceNum": 2150000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-32f2f0c51b6b"
+  },
+  {
+    "name": "Bộ Suit Linen Trắng Ngà",
+    "price": "5.100.000₫",
+    "priceNum": 5100000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-e2e47a617fab"
+  },
+  {
+    "name": "Áo Khoác Dạ Camel Tối Giản",
+    "price": "4.650.000₫",
+    "priceNum": 4650000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-814d111e2085"
+  },
+  {
+    "name": "Vòng Tay Kim Cương Mảnh",
+    "price": "4.250.000₫",
+    "priceNum": 4250000,
+    "image": "/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "description": "Lấy cảm hứng từ đường nét tối giản, thiết kế tôn lên vẻ thanh thoát cho cổ tay phái đẹp.",
+    "id": "huna-bcb47de48dc9"
+  },
+  {
+    "name": "Khuyên Tai Lá Vàng Hồng",
+    "price": "3.350.000₫",
+    "priceNum": 3350000,
+    "image": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "description": "Đường nét cành lá mềm mại bằng vàng hồng đính đá quý ôm sát vành tai đầy cuốn hút.",
+    "id": "huna-10b39601a40f"
+  },
+  {
+    "name": "Nhẫn Bản Phẳng Vàng 18K",
+    "price": "3.100.000₫",
+    "priceNum": 3100000,
+    "image": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "description": "Rèn thủ công từ vàng 18K nguyên khối với bề mặt cắt phẳng hiện đại, phù hợp đeo hằng ngày.",
+    "id": "huna-e114addcd72e"
+  },
+  {
+    "name": "Dây Chuyền Hai Tầng Vàng 18K",
+    "price": "3.850.000₫",
+    "priceNum": 3850000,
+    "image": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-b5f08b511eec"
+  },
+  {
+    "name": "Bông Tai Khoen Xoắn Vàng",
+    "price": "1.950.000₫",
+    "priceNum": 1950000,
+    "image": "/assets/images/products/jewelry/gold-jewelry-pexels-12585697.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-160bfef501a6"
+  },
+  {
+    "name": "Cặp Nhẫn Đôi Chế Tác",
+    "price": "4.800.000₫",
+    "priceNum": 4800000,
+    "image": "/assets/images/products/jewelry/diamond-ring-pexels-10976653.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-c24e22432f8c"
+  },
+  {
+    "name": "Vòng Tay Bản Cuff Vàng",
+    "price": "5.400.000₫",
+    "priceNum": 5400000,
+    "image": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-1036725e84ad"
+  },
+  {
+    "name": "Dây Chuyền Mặt Tròn Minimal",
+    "price": "2.460.000₫",
+    "priceNum": 2460000,
+    "image": "/assets/images/products/jewelry/gold-necklace-pexels-4889719.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-245a28dc8cf8"
+  },
+  {
+    "name": "Bông Tai Ngọc Trai Nước Ngọt",
+    "price": "2.650.000₫",
+    "priceNum": 2650000,
+    "image": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-17a68e6f9608"
+  },
+  {
+    "name": "Ghim Cài Áo Fleur Vàng Hồng",
+    "price": "3.150.000₫",
+    "priceNum": 3150000,
+    "image": "/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-c38ebd28103b"
+  },
+  {
+    "name": "Lắc Tay Xích Mảnh Vàng 18K",
+    "price": "1.900.000₫",
+    "priceNum": 1900000,
+    "image": "/assets/images/products/jewelry/gold-bracelet-pexels-14509641.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-42bbd420b731"
+  },
+  {
+    "name": "Nhẫn Signet Vàng Khối",
+    "price": "3.650.000₫",
+    "priceNum": 3650000,
+    "image": "/assets/images/products/jewelry/diamond-ring-pexels-30541171.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-07f059c685af"
+  },
+  {
+    "name": "Áo Blouse Lụa Champagne",
+    "price": "2.450.000₫",
+    "priceNum": 2450000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-dd1b6017203f"
+  },
+  {
+    "name": "Đầm Midi Lụa Satin",
+    "price": "3.420.000₫",
+    "priceNum": 3420000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-c6bd24eef285"
+  },
+  {
+    "name": "Áo Blazer Linen Dáng Suông",
+    "price": "3.250.000₫",
+    "priceNum": 3250000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-4816596.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-6c644c1312f1"
+  },
+  {
+    "name": "Dây Chuyền Hai Tầng 18K",
+    "price": "3.850.000₫",
+    "priceNum": 3850000,
+    "image": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-013c8470e849"
+  },
+  {
+    "name": "Quần Tây Xếp Ly Màu Cát",
+    "price": "2.150.000₫",
+    "priceNum": 2150000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-8483832.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-82299600221a"
+  },
+  {
+    "name": "Bông Tai Ngọc Trai",
+    "price": "2.650.000₫",
+    "priceNum": 2650000,
+    "image": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "id": "huna-92e0605ed42f"
+  },
+  {
+    "name": "Chân Váy Xếp Ly Ngọc Trai",
+    "price": "1.950.000₫",
+    "priceNum": 1950000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-7789137.webp",
+    "group": "apparel",
+    "tryon": false,
+    "id": "huna-fd1936051c86"
+  },
+  {
+    "name": "Khuyên Tai Ngọc Trai Lumina",
+    "price": "1.850.000₫",
+    "priceNum": 1850000,
+    "image": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp",
+    "group": "jewelry",
+    "tryon": true,
+    "description": "",
+    "id": "huna-b2285d9f3518"
+  },
+  {
+    "name": "Áo Len Cashmere Cổ Tròn",
+    "price": "2.450.000₫",
+    "priceNum": 2450000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": true,
+    "description": "",
+    "id": "huna-ea4479615ac7"
+  },
+  {
+    "name": "Nhẫn Vàng 18K Dáng Mảnh",
+    "price": "2.150.000₫",
+    "priceNum": 2150000,
+    "image": "/assets/images/products/jewelry/diamond-ring-pexels-10976653.webp",
+    "group": "jewelry",
+    "tryon": true,
+    "description": "",
+    "id": "huna-1166527237d8"
+  },
+  {
+    "name": "Dây Chuyền Mặt Tối Giản",
+    "price": "2.650.000₫",
+    "priceNum": 2650000,
+    "image": "/assets/images/products/jewelry/gold-necklace-pexels-4889719.webp",
+    "group": "jewelry",
+    "tryon": true,
+    "description": "",
+    "id": "huna-658af8a66214"
+  },
+  {
+    "name": "Áo Sơ Mi Linen Trắng",
+    "price": "1.750.000₫",
+    "priceNum": 1750000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": true,
+    "description": "",
+    "id": "huna-1420847d4297"
+  },
+  {
+    "name": "Áo Dệt Kim Cashmere Kem",
+    "price": "2.450.000₫",
+    "priceNum": 2450000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": false,
+    "description": "Sợi cashmere dệt mịn nhẹ thoáng với hàng khuy ngọc trai tinh tế, thử phối đồ nhanh qua AI.",
+    "id": "huna-4e448be14a68"
+  },
+  {
+    "name": "Dây Chuyền Hai Tầng Vàng",
+    "price": "3.850.000₫",
+    "priceNum": 3850000,
+    "image": "/assets/images/products/jewelry/gold-necklace-pexels-4735885.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "description": "Thiết kế hai tầng mảnh mai kết hợp mặt dây tinh xảo, dễ dàng phối cùng cổ áo chữ V.",
+    "id": "huna-3602c02e9482"
+  },
+  {
+    "name": "Áo Sơ Mi Lụa Champagne",
+    "price": "2.650.000₫",
+    "priceNum": 2650000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": false,
+    "description": "Bề mặt lụa óng nhẹ tự nhiên, cổ áo may đo tinh tế phù hợp cho cả công sở và dạo phố.",
+    "id": "huna-9451dff1dd51"
+  },
+  {
+    "name": "Khuyên Tai Ngọc Trai Vàng 18K",
+    "price": "2.890.000₫",
+    "priceNum": 2890000,
+    "image": "/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp",
+    "group": "jewelry",
+    "tryon": false,
+    "description": "Ngọc trai nước ngọt tuyển chọn kết hợp móc vàng 18K thanh mảnh mang lại vẻ đẹp vượt thời gian.",
+    "id": "huna-b2e2119e092d"
+  },
+  {
+    "name": "Áo Sơ Mi Lụa Cổ Đức",
+    "price": "1.650.000đ",
+    "priceNum": 1650000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": true,
+    "description": "",
+    "id": "huna-7e73dad3853a"
+  },
+  {
+    "name": "Áo Len Cashmere Cổ Tròn",
+    "price": "1.890.000đ",
+    "priceNum": 1890000,
+    "image": "/assets/images/products/clothing/linen-clothing-pexels-22441297.webp",
+    "group": "apparel",
+    "tryon": true,
+    "description": "",
+    "id": "huna-dbaf05fe57e0"
+  },
+  {
+    "name": "Áo Khoác Unisex Charcoal",
+    "price": "2.690.000đ",
+    "priceNum": 2690000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-3609704.webp",
+    "group": "apparel",
+    "tryon": true,
+    "description": "",
+    "id": "huna-a39f4d164ef6"
+  },
+  {
+    "name": "Áo Măng Tô Dạ Camel",
+    "price": "3.490.000đ",
+    "priceNum": 3490000,
+    "image": "/assets/images/products/clothing/woman-blazer-pexels-7970146.webp",
+    "group": "apparel",
+    "tryon": false,
+    "description": "",
+    "id": "huna-8084868d5b22"
+  },
+  {
+    "name": "Nhẫn Bạc Đính Đá Solitaire",
+    "price": "2.950.000đ",
+    "priceNum": 2950000,
+    "image": "/assets/images/products/jewelry/diamond-ring-pexels-10976653.webp",
+    "group": "jewelry",
+    "tryon": true,
+    "description": "",
+    "id": "huna-a22c8c9a8c2a"
+  },
+  {
+    "name": "Vòng Tay Bản Vàng Điêu Khắc",
+    "price": "3.690.000đ",
+    "priceNum": 3690000,
+    "image": "/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp",
+    "group": "jewelry",
+    "tryon": true,
+    "description": "",
+    "id": "huna-a499125f25e4"
+  }
+];
+window.HunaSourceProducts.forEach(p => window.HunaProto.registerProduct(p));
