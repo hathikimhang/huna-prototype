@@ -19,7 +19,7 @@ const fs = require('fs');
     links:[...document.querySelectorAll('[href],[src],form[action]')].flatMap(a=>['href','src','action'].map(k=>a.getAttribute(k)).filter(Boolean)).filter(v=> !/^(#|https?:|data:|tel:|mailto:|javascript:)/.test(v)),
     brokenImages:[...document.images].filter(i=>i.complete && !i.naturalWidth).map(i=>i.getAttribute('src'))
   }));
-  const missing = data.links.filter(v=>!fs.existsSync(require('path').resolve(require('path').dirname(file),v.split(/[?#]/)[0])));
+  const missing = data.links.filter(v=>{const ref=v.split(/[?#]/)[0];return !fs.existsSync(ref.startsWith('/')?require('path').resolve('.',ref.slice(1)):require('path').resolve(require('path').dirname(file),ref));});
   report.push({file,errors:[...errors],missing,badAnchors:data.badAnchors,unavailableOriginalImages:data.brokenImages,assetPolicy:'Original Google image requests blocked: verified sign-in redirects; no substituted images'});
   console.log(file, errors.length ? 'ERROR '+errors.join('; ') : 'OK', missing.length ? 'MISSING '+missing.join(', '):'');
  }

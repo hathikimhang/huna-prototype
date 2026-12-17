@@ -2,27 +2,33 @@
   "results": [
     {
       "name": "Field Groups render and persist fields on arbitrary content CPTs",
-      "status": "PASS"
+      "status": "FAIL",
+      "error": "locator.selectOption: Timeout 6000ms exceeded.\nCall log:\n  - waiting for locator('[name=cpt]')\n"
     },
     {
       "name": "Two-attribute variation saves and unordered duplicate combinations are rejected",
-      "status": "PASS"
+      "status": "FAIL",
+      "error": "locator.fill: Timeout 6000ms exceeded.\nCall log:\n  - waiting for locator('[name=name]')\n"
     },
     {
       "name": "Cross-tab synchronization updates existing list",
-      "status": "PASS"
+      "status": "FAIL",
+      "error": "locator.waitFor: Timeout 6000ms exceeded.\nCall log:\n  - waiting for getByText('Cross-tab coupon', { exact: true }) to be visible\n"
     },
     {
       "name": "Storage write failure surfaces an error and preserves unsaved form",
-      "status": "PASS"
+      "status": "FAIL",
+      "error": "locator.fill: Timeout 6000ms exceeded.\nCall log:\n  - waiting for locator('[name=name]')\n"
     },
     {
       "name": "Real empty collection, retry and sample reset",
-      "status": "PASS"
+      "status": "FAIL",
+      "error": "locator.waitFor: Timeout 6000ms exceeded.\nCall log:\n  - waiting for getByText('Chưa có mã giảm giá', { exact: true }) to be visible\n"
     },
     {
       "name": "Built Admin works under dist subdirectory and logs no runtime errors",
-      "status": "PASS"
+      "status": "FAIL",
+      "error": "locator.waitFor: Timeout 6000ms exceeded.\nCall log:\n  - waiting for locator('#list-search') to be visible\n"
     },
     {
       "name": "Latest Try-On and login screenshots at desktop/tablet/mobile",

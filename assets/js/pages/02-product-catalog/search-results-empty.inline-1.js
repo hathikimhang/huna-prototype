@@ -116,25 +116,21 @@
             </a>
             <div class="flex flex-col gap-unit-xs">
               <span class="font-body text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">${p.category}</span>
-              <a href="../../pages/02-product-catalog/product-detail-clothing.html" class="font-body text-title-md font-medium text-light-on-surface hover:text-light-primary-container transition-colors" data-design-text-token="title-md">${p.name}</a>
+              <a href="../../pages/02-product-catalog/product-detail-clothing.html" class="font-body text-title-md font-medium text-light-on-surface hover:text-light-primary-container no-underline cursor-pointer transition-colors" data-design-text-token="title-md">${p.name}</a>
               <div class="flex items-baseline gap-unit-sm pt-unit-xs">
                 <span class="font-body text-title-md font-bold text-light-on-surface tabular-nums" data-design-text-token="title-md">${formatVND(p.price)}</span>
                 ${p.oldPrice ? `<span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">${formatVND(p.oldPrice)}</span>` : ''}
               </div>
             </div>
           </div>
+          ${p.tryon ? `
           <footer class="pt-unit-xs">
-            ${p.tryon ? `
-              <a href="../../pages/03-virtual-tryon/try-on-clothing-mvp.html?type=${p.group}&product=${p.id}" class="w-full inline-flex items-center justify-center gap-unit-xs bg-light-primary text-light-on-primary px-unit-md py-unit-sm rounded-xs font-body text-label-lg font-semibold hover:opacity-90 transition-opacity">
-                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">auto_awesome</span>
-                <span data-design-text-token="label-lg">Thử đồ ảo</span>
-              </a>
-            ` : `
-              <a href="../../pages/02-product-catalog/product-detail-clothing.html" class="w-full inline-flex items-center justify-center gap-unit-xs border border-light-primary bg-light-background text-light-on-surface hover:bg-light-primary hover:text-light-on-primary px-unit-md py-unit-sm rounded-xs font-body text-label-lg font-semibold transition-colors">
-                <span data-design-text-token="label-lg">Xem chi tiết</span>
-              </a>
-            `}
+            <a href="../../pages/03-virtual-tryon/try-on-clothing-mvp.html?type=${p.group}&product=${p.id}" class="w-full inline-flex items-center justify-center gap-unit-xs bg-light-primary text-light-on-primary px-unit-md py-unit-sm rounded-full font-body text-label-lg font-semibold hover:opacity-90 transition-opacity">
+              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg">Thử đồ ảo</span>
+            </a>
           </footer>
+          ` : ''}
         </article>
       `).join('');
     }

@@ -8,7 +8,8 @@ for(const file of htmlFiles){
  for(const m of html.matchAll(/(?:href|src|action)="([^"?#]+)(?:[?#][^"]*)?"/g)){
   if(m[1].includes('${'))continue;
   if(/^(https?:|data:|tel:|mailto:|javascript:|\/\/)/.test(m[1]))continue;
-  if(!fs.existsSync(path.resolve(path.dirname(file),m[1])))missing.push({file,url:m[1]});
+  const target=m[1].startsWith('/')?path.resolve('.',m[1].slice(1)):path.resolve(path.dirname(file),m[1]);
+  if(!fs.existsSync(target))missing.push({file,url:m[1]});
  }
 }
 for(const file of require('child_process').execFileSync('find',['assets/js','-type','f','-name','*.js'],{encoding:'utf8'}).trim().split('\n').filter(Boolean)){new vm.Script(fs.readFileSync(file,'utf8'),{filename:file});scripts++}

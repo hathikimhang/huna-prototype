@@ -183,6 +183,20 @@
   z-index:10;
   text-decoration:none!important;
 }
+#featured-collections [data-component-id="card-collection"] > div:last-child {
+  width:100%;
+  align-items:flex-start;
+  text-align:left;
+}
+#featured-collections [data-component-id="card-collection"] h3 {
+  width:100%;
+  max-width:none;
+  white-space:normal;
+  word-break:normal;
+  overflow-wrap:normal;
+  text-wrap:wrap;
+  text-align:left;
+}
 #huna-global-account-dropdown {
   max-width:calc(100vw - 24px);
 }
@@ -207,6 +221,27 @@
 #site-footer .huna-footer-grid a {
   display:block;
   margin-top:12px;
+}
+#site-footer .huna-footer-grid a.huna-footer-logo {
+  display:block;
+  width:fit-content;
+  margin:0;
+  padding:0;
+  background:transparent;
+  line-height:0;
+}
+#site-footer .huna-footer-logo-img {
+  display:block;
+  width:172px;
+  max-width:100%;
+  height:auto;
+  margin:0;
+  padding:0;
+  background:transparent;
+  object-fit:contain;
+}
+#site-footer .huna-footer-logo + p {
+  margin-top:16px;
 }
 .huna-contact-row {
   display:flex;
@@ -491,11 +526,19 @@
   display:none
 }
 @media(max-width:1023px) {
+  #site-footer .huna-footer-logo-img {
+    width:152px;
+  }
   #shop-catalog {
     position:relative
   }
   #huna-filter-trigger {
     display:inline-flex!important
+  }
+}
+@media(max-width:639px) {
+  #site-footer .huna-footer-logo-img {
+    width:136px;
   }
 }
 @media(max-width:1199px) {

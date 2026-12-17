@@ -17,11 +17,11 @@
       "status": "PASS"
     },
     {
-      "name": "Actual detail click + wishlist does not navigate",
+      "name": "Actual detail click + wishlist + swatch does not navigate",
       "status": "PASS"
     },
     {
-      "name": "Try-On metadata: enabled, explicitly false, unknown",
+      "name": "Try-On metadata & Admin upload/camera config matrix",
       "status": "PASS"
     },
     {
@@ -42,13 +42,13 @@
     }
   ],
   "counts": {
-    "01-home-brand/home": 8,
-    "02-product-catalog/clothing-list": 12,
-    "02-product-catalog/jewelry-list": 12,
+    "01-home-brand/home": 19,
+    "02-product-catalog/clothing-list": 6,
+    "02-product-catalog/jewelry-list": 6,
     "02-product-catalog/search-results": 6,
-    "02-product-catalog/collection-detail": 12,
+    "02-product-catalog/collection-detail": 6,
     "02-product-catalog/product-detail-clothing": 4,
-    "04-shopping-checkout/wishlist": 2
+    "04-shopping-checkout/wishlist": 0
   },
   "errors": []
 }

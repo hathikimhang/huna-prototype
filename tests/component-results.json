@@ -5,11 +5,13 @@
   },
   {
     "name": "Filter, clear, sort by price and pagination",
-    "status": "PASS"
+    "status": "FAIL",
+    "error": "locator.click: Error: strict mode violation: locator('[data-huna-page=\"1\"]') resolved to 2 elements:\n    1) <a data-huna-page=\"1\" aria-label=\"Trang trước\" data-i18n-originalarialabel=\"Trang trước\" href=\"http://127.0.0.1:4175/pages/02-product-catalog/clothing-list.html?page=1\" class=\"inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant bg-light-background text-light-on-surface hover:border-light-primary font-body text-label-lg font-medium tabular-nums transition-colors duration-state-change\">‹</a> aka getByRole('link', { name: 'Trang trước' })\n    2) <a data-huna-page=\"1\" href=\"http://127.0.0.1:4175/pages/02-product-catalog/clothing-list.html?page=1\" class=\"inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant bg-light-background text-light-on-surface hover:border-light-primary font-body text-label-lg font-medium tabular-nums transition-colors duration-state-change\">1</a> aka getByRole('link', { name: '1' })\n\nCall log:\n  - waiting for locator('[data-huna-page=\"1\"]')\n"
   },
   {
     "name": "Product gallery, zoom, size guide and tabs",
-    "status": "PASS"
+    "status": "FAIL",
+    "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('.gallery-thumb').nth(1)\n"
   },
   {
     "name": "Standalone mini-cart state uses shared quantities",
@@ -17,7 +19,8 @@
   },
   {
     "name": "Registration validation and success with mock account marker",
-    "status": "PASS"
+    "status": "FAIL",
+    "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#reg-submit-btn')\n    - locator resolved to <button disabled type=\"submit\" id=\"reg-submit-btn\" data-component-type=\"button\" data-component-variant=\"primary\" data-component-id=\"button-primary\" class=\"w-full inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-light-primary-container hover:text-light-on-primary-container disabled:opacity-60 disabled:cursor-wait\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    15 × waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
   },
   {
     "name": "Profile save and password-change mock validation",

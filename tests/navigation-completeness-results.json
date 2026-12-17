@@ -1,7 +1,8 @@
 [
   {
     "name": "Collection summer opens its own identity then product detail",
-    "status": "PASS"
+    "status": "FAIL",
+    "error": "page.waitForURL: Timeout 6000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/collection-detail.html?collection=summer\" until \"load\"\n  navigated to \"http://127.0.0.1:4175/pages/02-product-catalog/collection-detail.html?collection=summer&lang=vi&page=1\"\n============================================================"
   },
   {
     "name": "Product detail selects exact item in MVP studio",
@@ -9,7 +10,8 @@
   },
   {
     "name": "Guest account route displays login and lookup recovery",
-    "status": "PASS"
+    "status": "FAIL",
+    "error": "page.waitForURL: Timeout 6000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/login.html\" until \"load\"\n============================================================"
   },
   {
     "name": "Unknown guest order recovers to lookup",

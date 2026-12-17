@@ -144,6 +144,9 @@
 
   let activeTab = 'all';
   let currentIndex = 0;
+  let renderedVisible = getVisibleCount();
+  let isTransitioning = false;
+  let settleTimer = null;
   let wishlistSet = new Set();
   let cartCount = 0;
   let toastTimer = null;
@@ -183,65 +186,98 @@
     return 1;
   }
 
+  function renderCardMarkup(item, isClone) {
+    const isWished = wishlistSet.has(item.id);
+    return `
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"${isClone ? ' data-slider-clone="true"' : ''} class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background">
+        <div class="relative grid aspect-square w-full bg-light-surface-container-low overflow-hidden">
+          <a href="${item.detailHref}" class="col-start-1 row-start-1 w-full h-full block cursor-pointer">
+            <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover/card:scale-105">
+          </a>
+          <button type="button" data-wish-id="${item.id}" aria-label="Thêm vào yêu thích" class="wishlist-toggle-btn col-start-1 row-start-1 self-start justify-self-start m-unit-sm w-8 h-8 rounded-full bg-light-background/90 ${isWished ? 'text-light-primary opacity-100' : 'text-light-on-surface opacity-0 group-hover/card:opacity-100 group-focus-within/card:opacity-100'} inline-flex items-center justify-center transition-opacity duration-300 hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-sm" style="font-variation-settings: 'FILL' ${isWished ? 1 : 0}, 'wght' 300;" aria-hidden="true">favorite</span>
+          </button>
+          <div class="col-start-1 row-start-1 self-start justify-self-end p-unit-sm flex items-center gap-unit-xs pointer-events-none">
+            <span class="bg-light-primary text-light-on-primary px-unit-sm py-unit-xs font-body text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">${item.badge}</span>
+          </div>
+          <div class="col-start-1 row-start-1 self-end p-unit-sm flex items-center gap-unit-xs opacity-0 group-hover/card:opacity-100 group-focus-within/card:opacity-100 transition-opacity duration-300">
+            <a href="${item.tryonHref.includes('tab=') ? item.tryonHref : item.tryonHref + '?tab=apparel'}" class="flex-1 inline-flex items-center justify-center gap-1 bg-light-background/95 text-light-on-surface px-unit-sm py-unit-xs rounded-xs font-body text-label-sm font-semibold hover:bg-light-primary hover:text-light-on-primary transition-colors">
+              <span>Thử ảo ngay</span>
+            </a>
+            <button type="button" data-cart-name="${item.name}" class="add-to-cart-btn flex-1 inline-flex items-center justify-center gap-1 bg-light-on-surface text-light-background px-unit-sm py-unit-xs rounded-xs font-body text-label-sm font-semibold hover:bg-light-primary hover:text-light-on-primary transition-colors">
+              <span>Thêm giỏ hàng</span>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-unit-xs w-full">
+          <span class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">${item.category}</span>
+          <h3 class="w-full font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">
+            <a href="${item.detailHref}" class="block w-full no-underline cursor-pointer hover:text-light-primary transition-colors">${item.name}</a>
+          </h3>
+          <p class="w-full font-body text-body-sm text-light-on-surface-variant line-clamp-3 text-pretty" data-design-text-token="body-sm">${item.desc}</p>
+          <div class="flex items-baseline gap-unit-sm pt-unit-xs">
+            <span class="font-body text-title-sm text-light-on-surface tabular-nums" data-design-text-token="title-sm">${item.price}</span>
+            ${item.oldPrice ? `<span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">${item.oldPrice}</span>` : ''}
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
   function renderCards() {
     const items = getFilteredProducts();
-    track.innerHTML = items.map((item) => {
-      const isWished = wishlistSet.has(item.id);
-      return `
-        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background min-h-[440px]">
-          <div class="relative grid aspect-square w-full bg-light-surface-container-low overflow-hidden">
-            <a href="${item.detailHref}" class="col-start-1 row-start-1 w-full h-full block">
-              <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover/card:scale-105">
-            </a>
-            <button type="button" data-wish-id="${item.id}" aria-label="Thêm vào yêu thích" class="wishlist-toggle-btn col-start-1 row-start-1 self-start justify-self-start m-unit-sm w-8 h-8 rounded-full bg-light-background/90 ${isWished ? 'text-light-primary opacity-100' : 'text-light-on-surface opacity-0 group-hover/card:opacity-100 group-focus-within/card:opacity-100'} inline-flex items-center justify-center transition-opacity duration-300 hover:text-light-primary">
-              <span class="material-symbols-outlined text-title-sm" style="font-variation-settings: 'FILL' ${isWished ? 1 : 0}, 'wght' 300;" aria-hidden="true">favorite</span>
-            </button>
-            <div class="col-start-1 row-start-1 self-start justify-self-end p-unit-sm flex items-center gap-unit-xs pointer-events-none">
-              <span class="bg-light-primary text-light-on-primary px-unit-sm py-unit-xs font-body text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">${item.badge}</span>
-            </div>
-            <div class="col-start-1 row-start-1 self-end p-unit-sm flex items-center gap-unit-xs opacity-0 group-hover/card:opacity-100 group-focus-within/card:opacity-100 transition-opacity duration-300">
-              <a href="${item.tryonHref.includes('tab=') ? item.tryonHref : item.tryonHref + '?tab=apparel'}" class="flex-1 inline-flex items-center justify-center gap-1 bg-light-background/95 text-light-on-surface px-unit-sm py-unit-xs rounded-xs font-body text-label-sm font-semibold hover:bg-light-primary hover:text-light-on-primary transition-colors">
-                <span>Thử ảo ngay</span>
-              </a>
-              <button type="button" data-cart-name="${item.name}" class="add-to-cart-btn flex-1 inline-flex items-center justify-center gap-1 bg-light-on-surface text-light-background px-unit-sm py-unit-xs rounded-xs font-body text-label-sm font-semibold hover:bg-light-primary hover:text-light-on-primary transition-colors">
-                <span>Thêm giỏ hàng</span>
-              </button>
-            </div>
-          </div>
-          <div class="flex flex-col gap-unit-xs">
-            <span class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">${item.category}</span>
-            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">
-              <a href="${item.detailHref}" class="hover:text-light-primary-container transition-colors">${item.name}</a>
-            </h3>
-            <p class="font-body text-body-sm text-light-on-surface-variant line-clamp-3 text-pretty" data-design-text-token="body-sm">${item.desc}</p>
-            <div class="flex items-baseline gap-unit-sm pt-unit-xs">
-              <span class="font-body text-title-sm text-light-on-surface tabular-nums" data-design-text-token="title-sm">${item.price}</span>
-              ${item.oldPrice ? `<span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">${item.oldPrice}</span>` : ''}
-            </div>
-          </div>
-        </article>
-      `;
-    }).join('');
+    renderedVisible = getVisibleCount();
+    const shouldLoop = items.length > renderedVisible;
+    const renderList = shouldLoop ? [...items.map((item) => [item, false]), ...items.slice(0, renderedVisible).map((item) => [item, true])] : items.map((item) => [item, false]);
+    track.innerHTML = renderList.map(([item, isClone]) => renderCardMarkup(item, isClone)).join('');
     updateSliderPosition();
+  }
+
+  function getStepWidth() {
+    const firstCard = track.querySelector('article');
+    const gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 24;
+    return firstCard ? firstCard.getBoundingClientRect().width + gap : 0;
+  }
+
+  function applyTransform(animate) {
+    clearTimeout(settleTimer);
+    if (!animate) track.style.transition = 'none';
+    const step = getStepWidth();
+    track.style.transform = `translateX(-${currentIndex * step}px)`;
+    if (!animate) {
+      track.getBoundingClientRect();
+      track.style.transition = '';
+    }
+  }
+
+  function settleLoop() {
+    clearTimeout(settleTimer);
+    isTransitioning = false;
+    const items = getFilteredProducts();
+    if (items.length > getVisibleCount() && currentIndex >= items.length) {
+      currentIndex = currentIndex % items.length;
+      applyTransform(false);
+    }
   }
 
   function updateSliderPosition() {
     const items = getFilteredProducts();
     const visible = getVisibleCount();
-    const maxIndex = Math.max(0, items.length - visible);
-    if (currentIndex > maxIndex) currentIndex = maxIndex;
-    if (currentIndex < 0) currentIndex = 0;
-
-    const firstCard = track.querySelector('article');
-    const gap = 24;
-    const step = firstCard ? firstCard.getBoundingClientRect().width + gap : 0;
-    track.style.transform = `translateX(-${currentIndex * step}px)`;
-
+    if (visible !== renderedVisible) {
+      currentIndex = currentIndex % Math.max(1, items.length);
+      renderCards();
+      return;
+    }
     const hideNav = items.length <= visible;
+    if (hideNav) currentIndex = 0;
+    else if (currentIndex > items.length) currentIndex = currentIndex % items.length;
+    else if (currentIndex < 0) currentIndex = 0;
+
+    applyTransform(false);
     prevBtn.classList.toggle('hidden', hideNav);
     nextBtn.classList.toggle('hidden', hideNav);
-    prevBtn.disabled = currentIndex === 0;
-    nextBtn.disabled = currentIndex >= maxIndex;
+    prevBtn.disabled = hideNav;
+    nextBtn.disabled = hideNav;
   }
 
   function updateCTAs() {
@@ -290,21 +326,27 @@
     });
   });
 
-  prevBtn.addEventListener('click', () => {
-    if (currentIndex > 0) {
-      currentIndex -= 1;
-      updateSliderPosition();
-    }
+  track.addEventListener('transitionend', (e) => {
+    if (e.target === track && e.propertyName === 'transform') settleLoop();
   });
 
-  nextBtn.addEventListener('click', () => {
+  function slideBy(delta) {
     const items = getFilteredProducts();
-    const maxIndex = Math.max(0, items.length - getVisibleCount());
-    if (currentIndex < maxIndex) {
-      currentIndex += 1;
-      updateSliderPosition();
+    const visible = getVisibleCount();
+    if (items.length <= visible) return;
+    if (isTransitioning) settleLoop();
+    if (delta < 0 && currentIndex === 0) {
+      currentIndex = items.length;
+      applyTransform(false);
     }
-  });
+    currentIndex += delta;
+    isTransitioning = true;
+    applyTransform(true);
+    settleTimer = setTimeout(settleLoop, 360);
+  }
+
+  prevBtn.addEventListener('click', () => slideBy(-1));
+  nextBtn.addEventListener('click', () => slideBy(1));
 
   let touchStartX = 0;
   viewport.addEventListener('touchstart', (e) => {

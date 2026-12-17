@@ -231,9 +231,9 @@
 
           <!-- Slider Viewport -->
           <div id="product-slider-viewport" class="w-full overflow-hidden">
-            <div id="product-slider-track" class="flex gap-unit-lg transition-all duration-300 ease-in-out opacity-100">
+            <div id="product-slider-track" class="flex items-stretch gap-unit-lg transition-all duration-300 ease-in-out opacity-100">
               <!-- Card 1 (Trang phục) -->
-              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background min-h-[440px]">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background">
                 <div class="relative grid aspect-square w-full bg-light-surface-container-low overflow-hidden rounded-md">
                   <a href="../../pages/02-product-catalog/product-detail-clothing.html" class="col-start-1 row-start-1 w-full h-full block">
                     <img src="/assets/images/products/clothing/linen-clothing-pexels-7789137.webp" alt="Đầm Lụa Midi Cổ Đổ" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover/card:scale-105" decoding="async" loading="lazy"></a>
@@ -267,7 +267,7 @@
               </article>
 
               <!-- Card 2 (Trang sức) -->
-              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background min-h-[440px]">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background">
                 <div class="relative grid aspect-square w-full bg-light-surface-container-low overflow-hidden rounded-md">
                   <a href="../../pages/02-product-catalog/product-detail-clothing.html" class="col-start-1 row-start-1 w-full h-full block">
                     <img src="/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp" alt="Vòng Tay Kim Cương Mảnh" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover/card:scale-105" decoding="async" loading="lazy"></a>
@@ -301,7 +301,7 @@
               </article>
 
               <!-- Card 3 (Trang phục) -->
-              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background min-h-[440px]">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background">
                 <div class="relative grid aspect-square w-full bg-light-surface-container-low overflow-hidden rounded-md">
                   <a href="../../pages/02-product-catalog/product-detail-clothing.html" class="col-start-1 row-start-1 w-full h-full block">
                     <img src="/assets/images/products/clothing/woman-blazer-pexels-4816596.webp" alt="Áo Blazer Linen Cát" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover/card:scale-105" decoding="async" loading="lazy"></a>
@@ -335,7 +335,7 @@
               </article>
 
               <!-- Card 4 (Trang sức) -->
-              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background min-h-[440px]">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group/card w-full sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)] shrink-0 flex flex-col gap-unit-md bg-light-background">
                 <div class="relative grid aspect-square w-full bg-light-surface-container-low overflow-hidden rounded-md">
                   <a href="../../pages/02-product-catalog/product-detail-clothing.html" class="col-start-1 row-start-1 w-full h-full block">
                     <img src="/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp" alt="Khuyên Tai Lá Vàng Hồng" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover/card:scale-105" decoding="async" loading="lazy"></a>
@@ -388,6 +388,26 @@
       <!-- 7. Shop Collections (6 Circular Thumbnails) -->
       
 
+      <!-- 8a. Sản phẩm nổi bật / Dành riêng cho bạn (Personalized Recommendation Slider Section) -->
+      <section id="personalized-product-section" data-personalized-state="featured" aria-labelledby="personalized-section-title" class="w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col gap-unit-lg">
+        <div class="flex flex-col items-center text-center gap-unit-xs max-w-2xl mx-auto">
+          <h2 id="personalized-section-title" class="font-headline text-headline-md font-semibold text-light-on-surface" data-design-text-token="headline-md">Sản phẩm nổi bật</h2>
+          <p id="personalized-section-description" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Khám phá những thiết kế nổi bật và được yêu thích tại HUNA.</p>
+        </div>
+        <div id="personalized-slider-container" class="relative group/slider w-full pt-unit-xs">
+          <button id="personalized-slider-prev" type="button" aria-label="Sản phẩm trước" data-component-id="slider-nav-button" data-component-type="button" data-component-variant="slider-nav" class="absolute left-3 top-[148px] -translate-y-1/2 z-20 w-[44px] h-[44px] rounded-full bg-light-background text-light-on-surface border border-light-outline-variant/60 shadow-md inline-flex items-center justify-center transition-all duration-300 ease-in-out opacity-100 pointer-events-auto lg:opacity-0 lg:pointer-events-none lg:-translate-x-2 lg:group-hover/slider:opacity-100 lg:group-hover/slider:pointer-events-auto lg:group-hover/slider:translate-x-0 lg:group-focus-within/slider:opacity-100 lg:group-focus-within/slider:pointer-events-auto lg:group-focus-within/slider:translate-x-0 hover:bg-light-primary hover:text-light-background hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary disabled:opacity-40 disabled:cursor-not-allowed">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">chevron_left</span>
+          </button>
+          <button id="personalized-slider-next" type="button" aria-label="Sản phẩm tiếp theo" data-component-id="slider-nav-button" data-component-type="button" data-component-variant="slider-nav" class="absolute right-3 top-[148px] -translate-y-1/2 z-20 w-[44px] h-[44px] rounded-full bg-light-background text-light-on-surface border border-light-outline-variant/60 shadow-md inline-flex items-center justify-center transition-all duration-300 ease-in-out opacity-100 pointer-events-auto lg:opacity-0 lg:pointer-events-none lg:translate-x-2 lg:group-hover/slider:opacity-100 lg:group-hover/slider:pointer-events-auto lg:group-hover/slider:translate-x-0 lg:group-focus-within/slider:opacity-100 lg:group-focus-within/slider:pointer-events-auto lg:group-focus-within/slider:translate-x-0 hover:bg-light-primary hover:text-light-background hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary disabled:opacity-40 disabled:cursor-not-allowed">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">chevron_right</span>
+          </button>
+          <div id="personalized-slider-viewport" class="w-full overflow-hidden touch-pan-y">
+            <div id="personalized-slider-track" class="flex items-stretch gap-unit-lg transition-transform duration-300 ease-out will-change-transform"></div>
+          </div>
+          <div id="personalized-slider-dots" role="tablist" aria-label="Điều hướng trang sản phẩm" class="flex items-center justify-center gap-2 mt-unit-md"></div>
+        </div>
+      </section>
+
       <!-- 8b. Bộ Sưu Tập (Editorial 4-Column Showcase) -->
       <section id="featured-collections" aria-label="Bộ sưu tập nổi bật" class="w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col gap-unit-lg">
         <!-- Section Header -->
@@ -400,8 +420,8 @@
           <!-- Collection Card 1 -->
           <article data-component-id="card-collection" data-component-type="card" data-component-variant="collection" class="group grid aspect-[2/3] w-full overflow-hidden bg-light-surface-container-low">
             <img src="/assets/images/virtual-tryon/jewelry-model-pexels-14030665.webp" alt="Bộ Sưu Tập Lumina — Trang phục lụa và trang sức vàng 18K" class="col-start-1 row-start-1 w-full h-full object-cover object-center transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 bg-gradient-to-t from-light-on-surface/90 via-light-on-surface/55 to-transparent"></div>
-            <div class="col-start-1 row-start-1 self-end flex flex-col items-center text-center gap-unit-md p-unit-lg pb-unit-xl">
-              <h3 class="font-headline text-title-lg font-semibold text-light-background text-balance" data-design-text-token="title-lg">
+            <div class="col-start-1 row-start-1 self-end w-full flex flex-col items-start text-left gap-unit-md p-unit-lg pb-unit-xl">
+              <h3 class="w-full font-headline text-title-lg font-semibold text-light-background" data-design-text-token="title-lg">
                 Bộ Sưu Tập Lumina
               </h3>
               <a href="../../pages/02-product-catalog/collection-detail.html?collection=lumina" class="inline-flex items-center justify-center bg-light-on-surface text-light-background border border-light-background px-unit-lg py-unit-sm font-body text-label-md font-semibold uppercase tracking-wider transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary">
@@ -413,8 +433,8 @@
           <!-- Collection Card 2 -->
           <article data-component-id="card-collection" data-component-type="card" data-component-variant="collection" class="group grid aspect-[2/3] w-full overflow-hidden bg-light-surface-container-low">
             <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Bộ Sưu Tập Hè Tối Giản — Linen và trang sức ánh vàng" class="col-start-1 row-start-1 w-full h-full object-cover object-center transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 bg-gradient-to-t from-light-on-surface/90 via-light-on-surface/55 to-transparent"></div>
-            <div class="col-start-1 row-start-1 self-end flex flex-col items-center text-center gap-unit-md p-unit-lg pb-unit-xl">
-              <h3 class="font-headline text-title-lg font-semibold text-light-background text-balance" data-design-text-token="title-lg">
+            <div class="col-start-1 row-start-1 self-end w-full flex flex-col items-start text-left gap-unit-md p-unit-lg pb-unit-xl">
+              <h3 class="w-full font-headline text-title-lg font-semibold text-light-background" data-design-text-token="title-lg">
                 Bộ Sưu Tập Hè Tối Giản
               </h3>
               <a href="../../pages/02-product-catalog/collection-detail.html?collection=summer" class="inline-flex items-center justify-center bg-light-on-surface text-light-background border border-light-background px-unit-lg py-unit-sm font-body text-label-md font-semibold uppercase tracking-wider transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary">
@@ -426,8 +446,8 @@
           <!-- Collection Card 3 -->
           <article data-component-id="card-collection" data-component-type="card" data-component-variant="collection" class="group grid aspect-[2/3] w-full overflow-hidden bg-light-surface-container-low">
             <img src="/assets/images/collections/woman-blazer-pexels-10182310.webp" alt="Bộ Sưu Tập Studio Tinh Xảo — Blazer và nhẫn vàng khối" class="col-start-1 row-start-1 w-full h-full object-cover object-center transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 bg-gradient-to-t from-light-on-surface/90 via-light-on-surface/55 to-transparent"></div>
-            <div class="col-start-1 row-start-1 self-end flex flex-col items-center text-center gap-unit-md p-unit-lg pb-unit-xl">
-              <h3 class="font-headline text-title-lg font-semibold text-light-background text-balance" data-design-text-token="title-lg">
+            <div class="col-start-1 row-start-1 self-end w-full flex flex-col items-start text-left gap-unit-md p-unit-lg pb-unit-xl">
+              <h3 class="w-full font-headline text-title-lg font-semibold text-light-background" data-design-text-token="title-lg">
                 Bộ Sưu Tập Studio
               </h3>
               <a href="../../pages/02-product-catalog/collection-detail.html?collection=studio" class="inline-flex items-center justify-center bg-light-on-surface text-light-background border border-light-background px-unit-lg py-unit-sm font-body text-label-md font-semibold uppercase tracking-wider transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary">
@@ -439,8 +459,8 @@
           <!-- Collection Card 4 -->
           <article data-component-id="card-collection" data-component-type="card" data-component-variant="collection" class="group grid aspect-[2/3] w-full overflow-hidden bg-light-surface-container-low">
             <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Bộ Sưu Tập Atelier — Thiết kế may đo và trang sức tối giản" class="col-start-1 row-start-1 w-full h-full object-cover object-center transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 bg-gradient-to-t from-light-on-surface/90 via-light-on-surface/55 to-transparent"></div>
-            <div class="col-start-1 row-start-1 self-end flex flex-col items-center text-center gap-unit-md p-unit-lg pb-unit-xl">
-              <h3 class="font-headline text-title-lg font-semibold text-light-background text-balance" data-design-text-token="title-lg">
+            <div class="col-start-1 row-start-1 self-end w-full flex flex-col items-start text-left gap-unit-md p-unit-lg pb-unit-xl">
+              <h3 class="w-full font-headline text-title-lg font-semibold text-light-background" data-design-text-token="title-lg">
                 Bộ Sưu Tập Atelier
               </h3>
               <a href="../../pages/02-product-catalog/collection-detail.html?collection=atelier" class="inline-flex items-center justify-center bg-light-on-surface text-light-background border border-light-background px-unit-lg py-unit-sm font-body text-label-md font-semibold uppercase tracking-wider transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary">
@@ -534,8 +554,8 @@
       <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-unit-xl">
 
         <!-- Column 1: Brand -->
-        <div class="flex flex-col gap-unit-sm">
-          <a href="../../pages/01-home-brand/home.html" class="inline-flex items-center shrink-0 w-fit"><img src="/assets/images/brand/huna-logo-pink.png" alt="Huna — Fashion &amp; Jewelry" class="h-11 md:h-12 w-auto object-contain select-none"></a>
+        <div class="flex flex-col gap-unit-md">
+          <a href="../../pages/01-home-brand/home.html" class="huna-footer-logo inline-block w-fit"><img src="/assets/images/brand/huna-logo-footer-transparent.png" alt="Huna — Fashion &amp; Jewelry" class="huna-footer-logo-img w-[136px] sm:w-[152px] lg:w-[172px] h-auto object-contain select-none"></a>
           <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Thời Trang &amp; Trang Sức Cao Cấp</p>
         </div>
 
@@ -628,6 +648,7 @@
 
   <script data-stitch-original-script="d9560fe168888536===../../images/apparel_silk_midi_dress.webp|||5d6863b3472bdfd6===../../images/prod_diamond_bangle.webp|||6cd94ecb48cd0731===../../images/apparel_linen_blazer.webp|||c7e6cb7bb44ae380===../../images/prod_vine_earrings.webp|||b5b5a7a02eb271a0===../../images/apparel_cashmere_knit.webp|||fe5527d53491ee2a===../../images/prod_slice_ring.webp|||4aa5318afbd06dbd===../../images/promo_apparel_trench.webp|||73e365120cdf95b5===../../images/prod_layer_necklace.webp|||2da558f3b86ca486===../../images/shop_blouse_silk_champagne.webp|||c466e5011c1eac35===../../images/jewelry_pearl_earrings.webp" src="../../assets/js/pages/01-home-brand/home.inline-1.js"></script>
 
+  <script src="../../assets/js/personalized-product-section.js"></script>
   <script src="../../assets/js/interactions.js"></script>
   <script src="../../assets/js/account-orders.js"></script>
   <script src="../../assets/js/shop-navigation.js"></script>

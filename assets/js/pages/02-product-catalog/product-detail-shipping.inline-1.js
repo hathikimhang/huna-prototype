@@ -166,29 +166,35 @@
   // Tabs
   const tabs = document.querySelectorAll('.pdp-tab');
   const panels = document.querySelectorAll('.pdp-panel');
-  tabs.forEach((tab) => {
-    tab.addEventListener('click', () => {
-      const targetId = tab.getAttribute('data-tab-target');
-      tabs.forEach((t) => {
-        t.setAttribute('aria-selected', 'false');
-        t.classList.remove('border-light-on-surface', 'font-semibold', 'text-light-on-surface');
-        t.classList.add('border-transparent', 'font-medium', 'text-light-on-surface-variant');
-      });
-      tab.setAttribute('aria-selected', 'true');
-      tab.classList.remove('border-transparent', 'font-medium', 'text-light-on-surface-variant');
-      tab.classList.add('border-light-on-surface', 'font-semibold', 'text-light-on-surface');
-
-      panels.forEach((p) => {
-        if (p.id === targetId) {
-          p.classList.remove('hidden');
-          p.classList.add('flex');
-        } else {
-          p.classList.add('hidden');
-          p.classList.remove('flex');
-        }
-      });
+  function activateTab(rawTarget) {
+    let targetId = rawTarget || 'panel-description';
+    if (!targetId.startsWith('panel-')) targetId = 'panel-' + targetId;
+    if (targetId === 'panel-reviews' || !document.getElementById(targetId)) {
+      targetId = 'panel-description';
+    }
+    tabs.forEach((t) => {
+      const isSelected = t.getAttribute('data-tab-target') === targetId;
+      t.setAttribute('aria-selected', String(isSelected));
+      t.classList.toggle('border-light-on-surface', isSelected);
+      t.classList.toggle('font-semibold', isSelected);
+      t.classList.toggle('text-light-on-surface', isSelected);
+      t.classList.toggle('border-transparent', !isSelected);
+      t.classList.toggle('font-medium', !isSelected);
+      t.classList.toggle('text-light-on-surface-variant', !isSelected);
     });
+    panels.forEach((p) => {
+      const active = p.id === targetId;
+      p.classList.toggle('hidden', !active);
+      p.classList.toggle('flex', active);
+    });
+  }
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => activateTab(tab.getAttribute('data-tab-target')));
   });
+  const urlTab = new URLSearchParams(window.location.search).get('tab');
+  const hashTab = (window.location.hash || '').replace(/^#/, '');
+  if (urlTab) activateTab(urlTab);
+  else if (hashTab === 'reviews' || hashTab === 'panel-reviews' || /^panel-/.test(hashTab)) activateTab(hashTab);
 
   // Size Guide Modal
   const sizeGuideModal = document.getElementById('size-guide-modal');

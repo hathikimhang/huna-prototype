@@ -33,18 +33,155 @@
       priceNum: Number(price.replace(/[^\d]/g, '')), variant: known?.variant || 'Tiêu chuẩn',
       group: known?.group || (/vòng|nhẫn|khuyên|hoa tai|dây chuyền/i.test(name) ? 'jewelry' : 'apparel'), category: known?.category || (/vòng|nhẫn|khuyên|hoa tai|dây chuyền/i.test(name) ? 'Trang sức' : 'Trang phục'), inStock: true });
   }
+  const normalizeName = s => String(s || '').trim().toLocaleLowerCase('vi-VN');
+  function readAdminTryOnState() {
+    try {
+      const raw = localStorage.getItem('huna_admin_phase01_v1');
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  }
+  function resolveTryOnSupport(p, card) {
+    const admin = readAdminTryOnState();
+    const adminProducts = Array.isArray(admin?.products) ? admin.products : [];
+    const matchedAdmin = adminProducts.find(item =>
+      (p.id && item.id === p.id) ||
+      (p.sku && item.sku && normalizeName(item.sku) === normalizeName(p.sku)) ||
+      (p.name && item.name && normalizeName(item.name) === normalizeName(p.name))
+    );
+    const group = matchedAdmin?.kind === 'Trang sức' ? 'jewelry'
+      : matchedAdmin?.kind === 'Trang phục' ? 'apparel'
+      : (p.group === 'jewelry' || p.group === 'apparel' ? p.group : null);
+    if (!group) return { group: null, enabled: false, upload: false, camera: false };
+
+    const groupCfg = admin?.config?.[group === 'jewelry' ? 'jewelry' : 'clothing'];
+    if (groupCfg && groupCfg.enabled === false) {
+      return { group, enabled: false, upload: false, camera: false };
+    }
+
+    let upload = false;
+    let camera = false;
+    if (matchedAdmin) {
+      upload = Boolean(matchedAdmin.upload);
+      camera = Boolean(matchedAdmin.camera);
+    } else if (typeof p.upload === 'boolean' || typeof p.camera === 'boolean') {
+      upload = Boolean(p.upload);
+      camera = Boolean(p.camera);
+    } else if (Array.isArray(p.methods) || Array.isArray(p.tryonMethods)) {
+      const methods = p.methods || p.tryonMethods;
+      upload = methods.includes('image') || methods.includes('upload');
+      camera = methods.includes('camera');
+    } else if (card?.dataset?.tryonUpload !== undefined || card?.dataset?.tryonCamera !== undefined) {
+      upload = card.dataset.tryonUpload === 'true';
+      camera = card.dataset.tryonCamera === 'true';
+    } else if (p.tryon === true) {
+      upload = true;
+      camera = true;
+    }
+
+    return { group, enabled: upload || camera, upload, camera };
+  }
+  function annotateCardLayout(card) {
+    const media = card.querySelector('.aspect-square');
+    if (media) {
+      media.classList.add('huna-card-media');
+      if (media.parentElement && media.parentElement !== card) {
+        media.parentElement.classList.add('huna-card-body');
+      }
+    }
+    const title = card.querySelector('h3, h4, a[data-design-text-token="title-md"]');
+    if (title) {
+      title.classList.add('huna-card-title');
+      if (title.classList.contains('line-clamp-1') || card.closest('#live-search-grid')) {
+        title.classList.add('huna-card-title--single');
+      }
+      const info = title.parentElement;
+      if (info && info !== card) {
+        info.classList.add('huna-card-info');
+        const category = info.querySelector('span.uppercase');
+        if (category) category.classList.add('huna-card-category');
+        const desc = info.querySelector('p');
+        if (desc) {
+          desc.classList.add('huna-card-desc');
+          if (desc.classList.contains('line-clamp-3')) desc.classList.add('huna-card-desc--3');
+        }
+        const priceEl = [...info.querySelectorAll('span,p')].find(el => /^\s*[\d.,]+\s*[₫đ]\s*$/.test(el.textContent));
+        if (priceEl?.parentElement && priceEl.parentElement !== info) {
+          priceEl.parentElement.classList.add('huna-card-price');
+        }
+      }
+    }
+  }
   function renderCardActions(card,p) {
     if (card.matches('[data-component-type="wishlist-item"],.wishlist-item-row') || card.closest('#wishlist-items-list,#cart-items-list,#checkout-items-list,#huna-global-mini-cart')) return;
-    card.querySelectorAll('a,button,span').forEach(el=>{if(el.closest('.huna-card-actions'))return;const label=el.textContent.trim();if(['Thử đồ ảo','Thử ảo ngay','Xem chi tiết'].includes(label)&&!el.querySelector('a,button')){const control=el.closest('a,button')||el;control.remove();}});
-    let area=card.querySelector('.huna-card-actions');if(!area){area=document.createElement('div');area.className='huna-card-actions';card.append(area);}
-    const href=detailURL(p);const enabled=p.tryon===true&&['apparel','jewelry'].includes(p.group);
-    const tryURL=router.url('virtual-tryon-clothing','?product='+encodeURIComponent(p.id)+'&type='+(p.group==='jewelry'?'jewelry':'clothing')+'&tab='+p.group);
-    const tryLabel=p.group==='jewelry'?'Thử trang sức ảo':'Thử trang phục ảo';const html=(enabled?'<a class="huna-card-tryon" href="'+tryURL+'"><span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span>'+tryLabel+'</a>':'')+'<a class="huna-card-detail" href="'+href+'">Xem chi tiết</a>';
-    if(area.innerHTML!==html)area.innerHTML=html;
+    card.querySelectorAll('a,button,span').forEach(el=>{if(el.closest('.huna-card-actions'))return;const label=el.textContent.trim();if(['Thử đồ ảo','Thử ảo ngay','Thử trang phục ảo','Thử trang sức ảo','Xem chi tiết'].includes(label)&&!el.querySelector('a,button')){const control=el.closest('a,button')||el;control.remove();}});
+    annotateCardLayout(card);
+    const href=detailURL(p);
+    card.classList.add('huna-product-card','huna-product-card--unified');
+
+    const media=card.querySelector('.huna-card-media');
+    if(media){
+      const img=media.querySelector('img');
+      if(img){
+        const existingMediaLink=img.closest('a');
+        if(existingMediaLink){
+          existingMediaLink.href=href;
+          existingMediaLink.classList.add('huna-card-media-link');
+        }else{
+          const link=document.createElement('a');
+          link.href=href;
+          link.className='huna-card-media-link huna-card-media-link--overlay';
+          img.before(link);
+          link.append(img);
+        }
+      }
+      media.querySelectorAll('.wishlist-toggle-btn, button[aria-label*="yêu thích"], button[title*="yêu thích"]').forEach(w=>{w.style.zIndex='10';});
+    }
+
+    const titleEl=card.querySelector('.huna-card-title');
+    if(titleEl){
+      if(titleEl.tagName==='A'){
+        titleEl.href=href;
+        titleEl.classList.add('huna-card-title-link');
+      }else{
+        let titleLink=titleEl.querySelector('a');
+        if(!titleLink){
+          titleLink=document.createElement('a');
+          titleLink.href=href;
+          titleLink.textContent=titleEl.textContent.trim();
+          titleEl.replaceChildren(titleLink);
+        }else{
+          titleLink.href=href;
+        }
+        titleLink.classList.add('huna-card-title-link');
+      }
+    }
+
+    card.querySelectorAll('[aria-label="Tùy chọn màu sắc"] > *').forEach(sw=>{sw.classList.add('huna-card-swatch');});
+
+    let area=card.querySelector('.huna-card-actions');
+    const tryOn=resolveTryOnSupport(p,card);
+    const group=tryOn.group||p.group;
+    const enabled=tryOn.enabled;
+    const methodParam=tryOn.upload?'image':(tryOn.camera?'camera':'image');
+    const tryURL=router.url('virtual-tryon-clothing','?product='+encodeURIComponent(p.id)+'&type='+(group==='jewelry'?'jewelry':'clothing')+'&tab='+group+'&method='+methodParam);
+    const tryLabel=group==='jewelry'?'Thử trang sức ảo':'Thử trang phục ảo';
+
+    if(!enabled){
+      if(area) area.remove();
+    }else{
+      if(!area){area=document.createElement('div');area.className='huna-card-actions huna-card-actions--single';card.append(area);}
+      else{area.className='huna-card-actions huna-card-actions--single';}
+      const stateKey=[p.id,group,methodParam].join(':');
+      if(area.dataset.cardState!==stateKey){
+        area.dataset.cardState=stateKey;
+        area.innerHTML='<a class="huna-card-tryon" href="'+tryURL+'"><span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span>'+tryLabel+'</a>';
+      }
+    }
     card.querySelectorAll('footer').forEach(f=>{if(!f.textContent.trim()&&!f.querySelector('a,button'))f.remove();});
-    card.classList.add('huna-product-card');
   }
-  const cardStyle=document.createElement('style');cardStyle.textContent='.huna-product-card{display:flex;flex-direction:column;height:100%}.huna-card-actions{display:flex;flex-direction:column;gap:12px;padding-top:12px;margin-top:auto;width:100%}.huna-card-actions a{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;box-sizing:border-box;height:52px;min-height:52px;padding:0 16px;border-radius:9999px;font-size:14px;font-weight:600;text-align:center;line-height:20px}.huna-card-detail{background:#fffaf8;border:1px solid #c68e9b;color:#382c32}.huna-card-tryon{background:#c68e9b;color:#fff;border:1px solid #c68e9b}.huna-card-actions a:hover{filter:brightness(.97)}.huna-card-actions a:focus-visible{outline:2px solid #965e6e;outline-offset:3px}.huna-card-actions .material-symbols-outlined{font-size:18px}';document.head.append(cardStyle);
+  const cardStyle=document.createElement('style');cardStyle.textContent='.huna-product-card{display:flex;flex-direction:column;height:100%;align-self:stretch;min-height:0!important}#product-slider-track>.huna-product-card,#personalized-slider-track>.huna-product-card{height:auto}.huna-card-body{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}.huna-card-media{position:relative;flex-shrink:0;width:100%}.huna-card-media-link{cursor:pointer}.huna-card-media-link--overlay{position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%}.huna-card-media .wishlist-toggle-btn,.huna-card-media button[aria-label*="yêu thích"]{position:relative;z-index:10;cursor:pointer}.huna-card-media > div.absolute,.huna-card-media > .self-start.justify-self-end{z-index:10;pointer-events:none}.huna-card-info{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}.huna-card-category{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:16px;min-height:16px}.huna-card-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:24px;min-height:48px;width:100%;max-width:none;white-space:normal;word-break:normal;overflow-wrap:normal}.huna-card-title--single{-webkit-line-clamp:1;min-height:24px}.huna-card-title-link{display:block;width:100%;cursor:pointer;color:inherit;text-decoration:none!important;transition:color .2s ease}.huna-card-title-link:hover{color:#965e6e;text-decoration:none!important}.huna-card-desc{line-height:24px;min-height:48px;width:100%;max-width:none;white-space:normal;word-break:normal;overflow-wrap:normal}.huna-card-desc--3{min-height:72px}.huna-card-price{min-height:24px;align-items:baseline}.huna-card-swatch{cursor:pointer;transition:transform .15s ease}.huna-card-swatch:hover{transform:scale(1.12)}.huna-card-actions{display:grid;grid-template-rows:52px;gap:0;padding-top:12px;margin-top:auto;width:100%}.huna-card-actions a{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;box-sizing:border-box;height:52px;min-height:52px;padding:0 16px;border-radius:9999px;font-size:14px;font-weight:600;text-align:center;line-height:20px;text-decoration:none}.huna-card-tryon{grid-row:1;background:#c68e9b;color:#fff;border:1px solid #c68e9b}.huna-card-actions a:hover{filter:brightness(.97)}.huna-card-actions a:focus-visible{outline:2px solid #965e6e;outline-offset:3px}.huna-card-actions .material-symbols-outlined{font-size:18px;flex-shrink:0}@media(max-width:639px){.huna-card-actions a{padding:0 12px;line-height:18px}}';document.head.append(cardStyle);
   function prepareCards() {
     document.querySelectorAll('main article, #live-search-grid article').forEach(card => {
       if (card.matches('[data-component-type="wishlist-item"],.wishlist-item-row') || card.closest('#cart-items-list,#wishlist-items-list,#checkout-items-list,#huna-global-mini-cart')) return;
@@ -68,14 +205,7 @@
       if (image) {
         image.src = p.image || image.src;
         image.alt = p.name;
-        if (image.parentElement.tagName !== 'A') {
-          const link = document.createElement('a');
-          link.href = detailURL(p); link.className = 'absolute inset-0 z-0 block';
-          image.before(link); link.append(image);
-        } else image.parentElement.href = detailURL(p);
       }
-      const title = card.querySelector('h3,h4');
-      if (title) { const link=document.createElement('a');link.href=detailURL(p);link.className='text-inherit hover:text-light-primary-container';link.textContent=p.name;title.replaceChildren(link); }
       card.dataset.productId=p.id;
     });
   }
@@ -89,6 +219,16 @@
 
   // Capture only controls whose exported handlers were DOM-only. One action owns each click.
   document.addEventListener('click', e => {
+    const swatch = e.target.closest('.huna-card-swatch, [aria-label="Tùy chọn màu sắc"] > *');
+    if (swatch && swatch.closest('article[data-product-id]')) {
+      e.preventDefault(); e.stopPropagation();
+      const group = swatch.parentElement;
+      if (group) {
+        group.querySelectorAll('.huna-card-swatch, [aria-label="Tùy chọn màu sắc"] > *').forEach(s => s.classList.remove('ring-2', 'ring-offset-1', 'ring-light-on-surface'));
+      }
+      swatch.classList.add('ring-2', 'ring-offset-1', 'ring-light-on-surface');
+      return;
+    }
     const btn = e.target.closest('button,a');
     if (!btn) return;
     if (btn.dataset.hunaUnavailable) {
@@ -96,6 +236,9 @@
     }
     if (btn.dataset.hunaTop) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
     const card = btn.closest('article[data-product-id]');
+    if (btn.matches('.huna-card-tryon')) {
+      e.stopPropagation();
+    }
     const isWish = btn.matches('.wishlist-toggle-btn, button[aria-label*="yêu thích"], button[title*="yêu thích"]');
     const isAdd = btn.matches('.add-to-cart-btn') || /thêm (vào )?giỏ/i.test(btn.textContent);
     if (card && (isWish || isAdd)) {
@@ -151,7 +294,6 @@
         // Export cards only provide summary fields. Never inherit sample-specific specifications.
         const description=$('panel-description');if(description){description.replaceChildren(Object.assign(document.createElement('p'),{className:'font-body text-body-md text-light-on-surface-variant',textContent:p.description||'Chưa có mô tả chi tiết cho sản phẩm này.'}));}
         const material=$('panel-material')||$('panel-care');if(material)material.textContent='Chưa có thông tin chất liệu và bảo quản cho sản phẩm này.';
-        const rating=$('rating-jump-link');if(rating)rating.hidden=true;
         text('stock-status-text','Chưa có thông tin số lượng tồn kho.');
         document.querySelectorAll('.size-btn,.color-swatch').forEach(btn=>{btn.disabled=true;btn.hidden=true;});
         text('selected-color-label','Chưa có dữ liệu');text('selected-size-label','Chưa có dữ liệu');
@@ -319,5 +461,8 @@
       else if (!e.shiftKey && (document.activeElement === last || !modal.contains(document.activeElement))) { e.preventDefault(); first.focus(); }
     }
   });
-  window.addEventListener('storage', e => { if (e.key === 'huna_proto_state_v1') location.reload(); });
+  window.addEventListener('storage', e => {
+    if (e.key === 'huna_proto_state_v1') location.reload();
+    if (e.key === 'huna_admin_phase01_v1') prepareCards();
+  });
 })();
