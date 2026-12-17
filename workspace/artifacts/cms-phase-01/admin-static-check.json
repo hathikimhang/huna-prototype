@@ -1,0 +1,35 @@
+{
+  "scripts": [
+    "admin/js/app.js",
+    "admin/js/appearance.js",
+    "admin/js/mock-data.js",
+    "admin/js/schema.js",
+    "admin/js/service.js",
+    "admin/js/tokens.js",
+    "admin/components/components.js",
+    "admin/components/stitch-templates.js"
+  ],
+  "assets": [
+    "assets/css/vendor/92b7bd48bb54cf80.css",
+    "assets/css/admin/admin.css",
+    "assets/js/vendor/5bff49eb5fe8201e.js",
+    "assets/js/admin/tokens.js",
+    "assets/js/admin/schema.js",
+    "assets/js/admin/mock-data.js",
+    "assets/js/admin/service.js",
+    "assets/js/admin/stitch-templates.js",
+    "assets/js/admin/components.js",
+    "assets/js/admin/appearance.js",
+    "assets/js/admin/app.js",
+    "assets/fonts/admin-source-code-pro-400.ttf",
+    "assets/fonts/admin-source-code-pro-500.ttf",
+    "assets/fonts/admin-source-code-pro-600.ttf",
+    "assets/fonts/admin-quicksand-300.ttf",
+    "assets/fonts/admin-quicksand-400.ttf",
+    "assets/fonts/admin-quicksand-500.ttf",
+    "assets/fonts/admin-quicksand-600.ttf",
+    "assets/fonts/admin-quicksand-700.ttf"
+  ],
+  "buildEntry": true,
+  "routeCount": 31
+}

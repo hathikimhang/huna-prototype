@@ -1,5 +1,6 @@
 /* Public image loading in fresh Chrome context; no login/cookies from the user's browser. */
 const fs=require('fs');const {chromium}=require('./runtime.cjs').playwright;
+const BASE=(process.env.HUNA_BASE_URL||'http://127.0.0.1:4175/').replace(/\/?$/,'/');
 (async()=>{
  const mapping=JSON.parse(fs.readFileSync('data/IMAGE_MAPPING.json'));
  const browser=await chromium.launch({channel:'chrome',headless:true});
@@ -24,9 +25,9 @@ const fs=require('fs');const {chromium}=require('./runtime.cjs').playwright;
    result.checkedAt=new Date().toISOString();result.verification='Real img decode and rendered dimensions in isolated Google Chrome; no request blocking';result.responses=responses;result.requestFailures=failures;
    if(result.loaded){fs.mkdirSync('tests/image-assets-verified',{recursive:true});await page.screenshot({path:'tests/image-assets-verified/'+asset.image_id+'.png'});result.screenshot='tests/image-assets-verified/'+asset.image_id+'.png'}
    if(asset.local_path){
-    await page.goto('http://127.0.0.1:4175/'+asset.local_path);
+    await page.goto(BASE+asset.local_path);
     result.localFileBrowserVerification=await page.evaluate(()=>{const img=document.images[0];return {loaded:!!img?.complete && img?.naturalWidth>0 && img?.naturalHeight>0 && img.getBoundingClientRect().width>0,naturalWidth:img?.naturalWidth||0,naturalHeight:img?.naturalHeight||0}});
-    if (result.localFileBrowserVerification.loaded && asset.applied) {result.originalLoaded=result.loaded;result.loaded=true;result.verifiedLocalURL='http://127.0.0.1:4175/'+asset.local_path;result.verification='Local HTTP image URL rendered in Chromium';}
+    if (result.localFileBrowserVerification.loaded && asset.applied) {result.originalLoaded=result.loaded;result.loaded=true;result.verifiedLocalURL=BASE+asset.local_path;result.verification='Local HTTP image URL rendered in Chromium';}
    }
    asset.browser=result;results.push({image_id:asset.image_id,original_url:asset.original_url,...result});
    page.off('response',response);page.off('requestfailed',failed);

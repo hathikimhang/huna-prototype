@@ -4,6 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
+const staticRoot = path.join(root, 'dist');
 const port = Number(process.env.HUNA_ADMIN_PORT || 4174);
 const email = (process.env.HUNA_ADMIN_EMAIL || '').trim().toLowerCase();
 const passwordHash = process.env.HUNA_ADMIN_PASSWORD_SCRYPT || '';
@@ -41,11 +42,12 @@ http.createServer(async(req,res)=>{
     if(url.pathname==='/api/admin/google'&&req.method==='POST')return send(res,503,{error:'Google OAuth chưa được cấu hình.'});
     return send(res,404,{error:'Not found'});
   }
-  if(url.pathname.startsWith('/pages/09-admin/')&&!session(req)){
+  const relPath=(url.pathname==='/dist'||url.pathname.startsWith('/dist/'))?(url.pathname.slice(5)||'/'):url.pathname;
+  if(relPath.startsWith('/pages/09-admin/')&&!session(req)){
     // Login is rendered by the same Admin HTML shell; its protected routes are guarded in app.js.
-    if(url.pathname!=='/pages/09-admin/index.html'&&url.pathname!=='/pages/09-admin/')return send(res,401,{error:'Unauthorized'});
+    if(relPath!=='/pages/09-admin/index.html'&&relPath!=='/pages/09-admin/')return send(res,401,{error:'Unauthorized'});
   }
-  const file=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));
-  if(!file.startsWith(root+path.sep))return send(res,403,{error:'Forbidden'});
+  const file=path.resolve(staticRoot,'.'+decodeURIComponent(relPath==='/'?'/index.html':relPath));
+  if(!file.startsWith(staticRoot+path.sep))return send(res,403,{error:'Forbidden'});
   try{const stat=fs.statSync(file);if(!stat.isFile())throw Error();res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream','Cache-Control':'no-store'});fs.createReadStream(file).pipe(res);}catch{send(res,404,{error:'Not found'});}
 }).listen(port,'127.0.0.1',()=>console.log(`HUNA CMS auth: http://127.0.0.1:${port}/pages/09-admin/index.html`));

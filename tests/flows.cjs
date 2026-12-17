@@ -4,12 +4,13 @@ const fs=require('fs'); const assert=require('assert/strict');
  const browser=await chromium.launch({channel:'chrome',headless:true});
  const ctx=await browser.newContext({viewport:{width:1440,height:1000}}); await ctx.route('https://lh3.googleusercontent.com/**',r=>r.abort()); const page=await ctx.newPage();
  const routes=JSON.parse(fs.readFileSync('routes.json')).screens;
+ const BASE=(process.env.HUNA_BASE_URL||'http://127.0.0.1:4175/').replace(/\/?$/,'/');
  const report=[]; let errors=[]; page.on('pageerror',e=>errors.push(e.message));
- const go=async(key,q='')=>{await page.goto('http://127.0.0.1:4175/'+routes[key]+q);await page.waitForTimeout(200)};
+ const go=async(key,q='')=>{await page.goto(BASE+routes[key]+q);await page.waitForTimeout(200)};
  const state=()=>page.evaluate(()=>HunaProto.getState());
  async function test(name,fn){try{await fn();report.push({name,status:'PASS'});console.log('PASS',name)}catch(e){report.push({name,status:'FAIL',error:e.message});console.log('FAIL',name,e.message)} }
  await test('Homepage entry point, query preserved, header/footer routing',async()=>{
-  await page.goto('http://127.0.0.1:4175/?demo=1'); await page.waitForURL('**/pages/01-home-brand/home.html?demo=1');
+  await page.goto(BASE+'?demo=1'); await page.waitForURL('**/pages/01-home-brand/home.html?demo=1');
   assert(await page.locator('header').first().isVisible());
   const a=page.locator('header a[href*="clothing-list"]').first();await a.click(); await page.waitForURL('**/pages/02-product-catalog/clothing-list.html');
   await page.locator('footer a[href*="about.html"]').first().click(); await page.waitForURL('**/pages/01-home-brand/about.html');

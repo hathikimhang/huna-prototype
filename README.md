@@ -9,16 +9,24 @@ Prototype static từ Google Stitch, dùng cho usability testing trước giai �
 Yêu cầu Python 3, không cần cài npm để dùng website:
 
 ```sh
-python3 tools/serve.py
+python3 tools/build.py && python3 tools/serve.py
 ```
 
-Mở **http://127.0.0.1:4173/**. `index.html` chuyển tới Homepage, giữ query/fragment. Dừng server bằng Ctrl+C. Nếu cổng đang dùng:
+Hoặc nếu đã có Node/npm:
+
+```sh
+npm start
+```
+
+Server phục vụ bản build từ `dist/` tại **http://127.0.0.1:4173/** (tự động build nếu `dist/` chưa tồn tại). `index.html` chuyển tới Homepage (`pages/01-home-brand/home.html`), giữ query/fragment. Giao diện Admin nằm tại **http://127.0.0.1:4173/pages/09-admin/index.html**. Dừng server bằng Ctrl+C. Nếu cổng đang dùng:
 
 ```sh
 python3 tools/serve.py --port 4175
 ```
 
-Dùng HTTP server, không mở trực tiếp `file://`. Có thể chạy `npm start` nếu đã có Node/npm.
+Để chạy Admin Auth API local (tùy chọn), chạy `npm run build` rồi khởi chạy `node tools/admin-auth-server.cjs` (mặc định cổng `4174`, cấu hình qua biến môi trường theo `.env.example`).
+
+Dùng HTTP server, không mở trực tiếp `file://`. Sau khi chỉnh sửa source HTML/CSS/JS trong `website/`, `admin/` hoặc `shared/`, chạy lại `npm run build` (`python3 tools/build.py`) rồi **tải lại trình duyệt (reload)** — **không cần khởi động lại server** vì cả `serve.py` và `admin-auth-server.cjs` đều đọc file mới nhất trực tiếp từ `dist/` ở mỗi request (nên xóa cache hoặc hard-reload nếu trình duyệt giữ cache CSS/JS).
 
 ## Dữ liệu demo và reset
 
@@ -48,17 +56,16 @@ Các liên kết cần màn hình chưa có sẽ hiện toast thông báo. Chỉ
 
 ## Cấu trúc và bảo trì
 
-- `index.html`: điểm vào, chuyển đến `pages/01-home-brand/home.html` và giữ query/fragment.
-- `pages/`: 65 trang tương tác và UI states, phân nhóm từ `01-home-brand` đến `08-system-states`; tên file dùng lowercase kebab-case.
-- `design-system/`: 7 màn hình tham chiếu. `archive/`: 2 frame cũ và ảnh reference; không tham gia user flow chính.
-- `assets/css/vendor/`, `assets/js/`, `assets/fonts/`, `assets/icons/`, `assets/images/`: CSS, JavaScript, font, icon placeholder và các nhóm ảnh.
-- `routes.json`: route registry tập trung, ánh xạ route Stitch cũ và screen identifier sang file HTML hiện tại; `docs/ROUTE_MAPPING.md` là bảng đọc nhanh.
-- `data/`: Image Mapping, inventory, ví dụ thay ảnh và screen mapping. `docs/`: audit, reports, hướng dẫn, missing screens/images và lịch sử thay đổi.
-- `assets/js/prototype-engine.js`: engine dùng chung, catalog/state, toast/confirm, global search/account/mini cart; trước đây lặp nguyên khối ở 57 trang.
-- `assets/js/router.js`: nạp registry trước khi controller gắn navigation, hỗ trợ hosting dưới subdirectory.
-- `assets/js/interactions.js`, `account-orders.js`, `shop-navigation.js`, `ui-states.js`: nối interaction hiện có với state và route dùng chung. Logic riêng từng trang vẫn nằm trong HTML.
-- `backups/source-original.tar.gz`: bản Stitch gốc; `backups/image-assets-baseline/`: kết quả kiểm thử trước image phase. Không chạy lại script migration lịch sử `repair.py`, `connect_flows.py`, `tryon.py`.
-- `tests/`: Playwright checks, crawl, visual snapshots và reports. `tools/`: server, build và source maintenance.
+- `website/`: Source Frontend Website Storefront tách riêng (`html/` gồm `index.html` và 8 nhóm màn hình `01-home-brand` đến `08-system-states`, `css/`, `js/core/`, `js/features/`, `js/i18n/`, `js/pages/`, `components/`, `assets/`).
+- `admin/`: Source Frontend Admin/CMS tách riêng (`html/index.html` SPA shell hash routing, `css/admin.css`, `js/`, `components/`, `assets/`).
+- `shared/`: Tài nguyên và thư viện dùng chung cho Website & Admin (`assets/images/`, `assets/fonts/`, `assets/icons/`, `assets/*-manifest.json`, `vendor/css/`, `vendor/js/`).
+- `design-system/`: 7 màn hình tham chiếu Design System.
+- `data/`: `collections.json` (runtime mock), Image Mapping, inventory, ví dụ thay ảnh và screen mapping.
+- `routes.json`: route registry tập trung, ánh xạ route Stitch cũ, screen identifier và Admin hash routes sang URL runtime trong `dist/`.
+- `workspace/`: Toàn bộ file phụ trợ ngoài runtime — `stitch-admin-reference/` (51 HTML export Google Stitch tham khảo cho Admin), `artifacts/`, `archive/` (2 frame cũ và ảnh reference), `backups/` (bao gồm `source-original.tar.gz` phục vụ `visual.cjs`). Không chạy lại script migration lịch sử `repair.py`, `connect_flows.py`, `tryon.py`.
+- `tools/`: `build.py` (tổng hợp `website/`, `admin/`, `shared/` vào `dist/` giữ nguyên URL public), `serve.py` (phục vụ `dist/`), `admin-auth-server.cjs` (Auth API local phục vụ `dist/`), `check.cjs`, `prepare_baseline.py` và các công cụ bảo trì.
+- `tests/`: Playwright checks, crawl, visual snapshots và reports. `docs/`: audit, reports, hướng dẫn, missing screens/images và lịch sử thay đổi.
+- `dist/`: Build output tĩnh dùng để chạy local và deploy (Cloudflare Workers `wrangler.jsonc`, Netlify `netlify.toml`, Vercel `vercel.json`). Không chỉnh sửa trực tiếp file trong `dist/`.
 
 ## Chạy kiểm thử
 
@@ -66,17 +73,29 @@ Yêu cầu Node.js và Google Chrome cho các bài browser test; dependency ch�
 
 ```sh
 npm install
+python3 tools/build.py
 python3 tools/serve.py --port 4175
 ```
 
-Mở terminal thứ hai:
+Mở terminal thứ hai (có thể đổi cổng bằng biến môi trường `HUNA_BASE_URL` nếu cổng `4175` đang bị chiếm):
 
 ```sh
 npm test
 npm run test:visual
+# Ví dụ dùng cổng khác:
+# HUNA_BASE_URL=http://127.0.0.1:4185/ npm test
+# HUNA_BASE_URL=http://127.0.0.1:4185/ npm run test:visual
 ```
 
-Chạy `npm run build` trước suite edge nếu đã chỉnh code; suite đó kiểm tra `/dist/`. Browser tests chặn request ảnh Google vì đã xác minh ảnh trả trang đăng nhập. Không dùng kết quả này để khẳng định ảnh hoạt động. Visual test tự dựng baseline từ backup; so sánh 5 viewport desktop, không thay thế kiểm tra thủ công toàn bộ responsive states.
+Kiểm thử Admin CMS (tự khởi chạy `tools/admin-auth-server.cjs` trên cổng trống với tài khoản scrypt tạm thời, hoặc truyền `HUNA_ADMIN_BASE_URL`, `HUNA_ADMIN_EMAIL`, `HUNA_ADMIN_PASSWORD`):
+
+```sh
+node tests/cms/static-check.cjs
+node tests/cms/admin-ui.cjs
+node tests/cms/integration-ui.cjs
+```
+
+Chạy `npm run build` trước suite edge nếu đã chỉnh code; suite đó kiểm tra `/dist/`. Browser tests chặn request ảnh Google vì đã xác minh ảnh trả trang đăng nhập. Không dùng kết quả này để khẳng định ảnh hoạt động. Visual test tự dựng baseline từ backup (`workspace/backups/source-original.tar.gz`); so sánh 5 viewport desktop, không thay thế kiểm tra thủ công toàn bộ responsive states.
 
 ## Deploy static
 
