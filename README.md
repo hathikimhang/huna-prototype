@@ -4,29 +4,68 @@ Prototype static từ Google Stitch, dùng cho usability testing trước giai �
 
 **Giới hạn cần xử lý để xem đầy đủ hình ảnh:** 70 URL ảnh gốc Googleusercontent chuyển hướng sang trang đăng nhập Google trong môi trường kiểm tra. Logo, banner, ảnh sản phẩm và ảnh Try-On có thể không hiển thị. Không có bản ảnh gốc trong ZIP để phục hồi; không thay bằng ảnh khác. Font và Tailwind đã lưu cục bộ. Xem `data/IMAGE_MAPPING.json` và `docs/MISSING_IMAGES.md`.
 
-## Chạy local — một lệnh
+## Chạy local — một server, một port (4174)
 
-Yêu cầu Python 3, không cần cài npm để dùng website:
-
-```sh
-python3 tools/build.py && python3 tools/serve.py
-```
-
-Hoặc nếu đã có Node/npm:
+Cả **Website khách hàng** và **HUNA Admin** (kèm CMS-01 Auth API) dùng chung một server local trên cổng `4174`:
 
 ```sh
 npm start
 ```
 
-Server phục vụ bản build từ `dist/` tại **http://127.0.0.1:4173/** (tự động build nếu `dist/` chưa tồn tại). `index.html` chuyển tới Homepage (`pages/01-home-brand/home.html`), giữ query/fragment. Giao diện Admin nằm tại **http://127.0.0.1:4173/pages/09-admin/index.html**. Dừng server bằng Ctrl+C. Nếu cổng đang dùng:
+Hoặc chạy thủ công:
 
 ```sh
-python3 tools/serve.py --port 4175
+python3 tools/build.py && node tools/admin-auth-server.cjs
 ```
 
-Để chạy Admin Auth API local (tùy chọn), chạy `npm run build` rồi khởi chạy `node tools/admin-auth-server.cjs` (mặc định cổng `4174`, cấu hình qua biến môi trường theo `.env.example`).
+URL truy cập đồng bộ trên mọi môi trường (không hardcode `localhost`, port hay domain trong source runtime):
 
-Dùng HTTP server, không mở trực tiếp `file://`. Sau khi chỉnh sửa source HTML/CSS/JS trong `website/`, `admin/` hoặc `shared/`, chạy lại `npm run build` (`python3 tools/build.py`) rồi **tải lại trình duyệt (reload)** — **không cần khởi động lại server** vì cả `serve.py` và `admin-auth-server.cjs` đều đọc file mới nhất trực tiếp từ `dist/` ở mỗi request (nên xóa cache hoặc hard-reload nếu trình duyệt giữ cache CSS/JS).
+| Môi trường | Website khách hàng (`/`) | HUNA Admin (`/admin/`) | URL Admin cũ (tương thích ngược) |
+|---|---|---|---|
+| **Local** (`npm start`, port `4174`) | `http://localhost:4174/` | `http://localhost:4174/admin/` | `http://localhost:4174/pages/09-admin/index.html` |
+| **Cloudflare Preview** (nhánh phát triển) | `https://<preview-subdomain>.workers.dev/` | `https://<preview-subdomain>.workers.dev/admin/` | `https://<preview-subdomain>.workers.dev/pages/09-admin/index.html` |
+| **Cloudflare Production** (nhánh `main`) | `https://<production-domain>/` | `https://<production-domain>/admin/` | `https://<production-domain>/pages/09-admin/index.html` |
+
+- Truy cập `/admin` (không có dấu `/` cuối) sẽ tự động chuyển hướng sang `/admin/`.
+- Refresh trang trên bất kỳ route hash nào của Admin (`/admin/#/dashboard`, `/admin/#/products`, ...) đều tải `dist/admin/index.html` (`200 OK`), không gây lỗi `404`.
+- Nếu chưa đăng nhập, `/admin/` tự động điều hướng về `/admin/#/login`. Lưu ý: trên Cloudflare Preview/Production (chỉ phục vụ Static Assets từ `dist/`, chưa kết nối Backend API `/api/admin/*`), Route Guard vẫn chặn truy cập chưa xác thực và hiển thị màn hình Login kèm thông báo rõ khi gọi API xác thực.
+
+### Thiết lập tài khoản quản trị mặc định (Development)
+
+Để các thành viên trong nhóm đăng nhập HUNA Admin kiểm thử UI, navigation, CRUD mock data, đồng bộ Website ↔ Admin và rà soát Data Mapping trước giai đoạn Database/Backend:
+
+- **Họ tên mặc định:** `HUNA Administrator`
+- **Email:** `admin@huna.vn`
+- **Vai trò:** `Quản trị viên` (truy cập toàn bộ module Admin, trạng thái `Đang hoạt động`)
+- **Mật khẩu:** chỉ lưu dưới dạng **scrypt hash** trong file `.env` local (không lưu mật khẩu thô, không hardcode trong HTML/JS và `.env` đã được chặn bởi `.gitignore`).
+
+**Hướng dẫn thiết lập lần đầu cho thành viên mới:**
+
+1. Sao chép `.env.example` thành `.env`:
+   ```sh
+   cp .env.example .env
+   ```
+2. Sinh hash scrypt cho mật khẩu test local (tối thiểu 8 ký tự gồm chữ và số) rồi dán vào dòng `HUNA_ADMIN_PASSWORD_SCRYPT=` trong `.env`:
+   ```sh
+   node -e "const c=require('crypto'),s=c.randomBytes(16).toString('hex');console.log(s+':'+c.scryptSync('<mat-khau-test>',s,64).toString('hex'))"
+   ```
+3. Khởi chạy toàn bộ Website & Admin bằng **một lệnh duy nhất**:
+   ```sh
+   npm start
+   ```
+   - Website: `http://localhost:4174/`
+   - Admin: `http://localhost:4174/admin/`
+
+> **Giới hạn phạm vi:** Tài khoản mặc định này **chỉ áp dụng trên môi trường Development local**. Không tự động đăng nhập, không bỏ qua Route Guard, không tạo tài khoản bypass trên Production. Trên Cloudflare Preview/Production (chỉ phục vụ Static Assets từ `dist/`, chưa có Backend Auth API `/api/admin/*`), Admin giữ nguyên màn hình Login theo đúng Route Guard cho tới khi triển khai Backend chính thức. Biến môi trường truyền qua shell (ví dụ `HUNA_ADMIN_PORT=4180 npm start`) luôn ưu tiên ghi đè `.env`.
+
+Nếu chỉ cần chạy bản tĩnh bằng Python (không kèm Auth API `/api/admin/*`):
+
+```sh
+npm run start:static
+# hoặc: python3 tools/build.py && python3 tools/serve.py --port 4174
+```
+
+Dừng server bằng `Ctrl+C`. Dùng HTTP server, không mở trực tiếp `file://`. Sau khi chỉnh sửa source HTML/CSS/JS trong `website/`, `admin/` hoặc `shared/`, chạy lại `npm run build` (`python3 tools/build.py`) rồi **tải lại trình duyệt (reload)** — **không cần khởi động lại server** vì server đọc file mới nhất trực tiếp từ `dist/` ở mỗi request (nên hard-reload nếu trình duyệt giữ cache CSS/JS).
 
 ## Dữ liệu demo và reset
 
@@ -107,6 +146,7 @@ python3 tools/build.py
 
 Upload **nội dung `dist/`** lên static hosting. Bundle có 72 màn hình (65 trang prototype và 7 trang Design System), ngoài `index.html`; không chứa Archive, backups, tests hay tools. Các file gốc ngoài `dist/` vẫn nguyên để làm việc. Không có backend runtime.
 
+- **Cloudflare Workers (Production & Preview):** cấu hình trong `wrangler.jsonc` (`assets.directory: "./dist"`). Website phục vụ tại `/`, Admin phục vụ tại `/admin/` (`dist/admin/index.html`, tự động hỗ trợ `/admin` → `/admin/`) và giữ tương thích URL cũ `/pages/09-admin/index.html`.
 - **Netlify:** build command `python3 tools/build.py`, publish `dist`. Đã có `netlify.toml`; cũng có thể kéo thả `dist/`.
 - **Vercel:** preset Other, build command như trên, Output Directory `dist`. Đã có `vercel.json`.
 - **GitHub Pages:** publish nội dung `dist/` vào nhánh/thư mục Pages hoặc upload artifact bằng workflow; có `.nojekyll`. URL có prefix tên repository được hỗ trợ. Không cần SPA rewrite vì mỗi màn hình là file HTML thật.

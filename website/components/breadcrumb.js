@@ -1,7 +1,7 @@
-/* Shared Breadcrumb component.
- * One route table + dynamic resolvers (product, collection, article) render every storefront breadcrumb.
- * It only re-renders an existing <nav aria-label="Breadcrumb">; it never adds a breadcrumb to a page without one,
- * and it reuses the classes already present on that nav so the visual design is unchanged. */
+/* Component Breadcrumb dùng chung.
+ * Bảng định tuyến kết hợp bộ phân giải động (sản phẩm, bộ sưu tập, bài viết) để hiển thị Breadcrumb toàn Storefront.
+ * Chỉ cập nhật thẻ <nav aria-label="Breadcrumb"> sẵn có, không tự thêm vào trang không có Breadcrumb,
+ * và tái sử dụng các class hiện có để giữ nguyên giao diện. */
 (() => {
   'use strict';
   const P = '../../pages/';
@@ -20,7 +20,7 @@
     account: { label: 'Tài khoản của tôi', href: url('06-my-account', 'account-overview') },
     orders: { label: 'Đơn hàng của tôi', href: url('06-my-account', 'account-orders') }
   };
-  // Static pages: every entry except the last is a link; the last string is the current page.
+  // Trang tĩnh: các mục trước là liên kết điều hướng; mục cuối là tên trang hiện tại.
   const STATIC = {
     'about': [HOME, 'Về chúng tôi'],
     'clothing-list': [HOME, 'Trang phục'],
@@ -64,7 +64,7 @@
     'return-policy': [HOME, 'Chính sách đổi trả'],
     'privacy-policy': [HOME, 'Chính sách bảo mật']
   };
-  // Product sub-category label -> value of the catalog filter checkbox (list pages read ?category=).
+  // Ánh xạ tên danh mục con -> giá trị checkbox bộ lọc danh mục (trang danh sách đọc ?category=).
   const FILTER = {
     'váy lụa': 'Váy/Đầm', 'váy': 'Váy/Đầm', 'đầm': 'Váy/Đầm', 'váy/đầm': 'Váy/Đầm',
     'áo': 'Áo', 'áo len': 'Áo', 'áo sơ mi': 'Áo',

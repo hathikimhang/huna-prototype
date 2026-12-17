@@ -1,4 +1,4 @@
-/* Connect standalone exported overlay states to the same demo cart. */
+/* Kết nối các màn hình overlay độc lập với cùng trạng thái giỏ hàng mẫu. */
 (() => {
  const $=id=>document.getElementById(id), api=HunaProto;
  if($('mini-cart-items-list')){

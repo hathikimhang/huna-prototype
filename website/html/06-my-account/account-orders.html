@@ -3,12 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/brand/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/brand/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/brand/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/brand/favicon-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/brand/favicon-512x512.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/brand/favicon-180x180.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon-website.svg">
+  <link rel="icon" type="image/png" href="../../assets/icons/favicon-website.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/favicon-website.png">
   <title>Huna — Đơn Hàng Của Tôi | Thời Trang &amp; Trang Sức AI Virtual Try-On</title>
   <script src="../../assets/js/vendor/5bff49eb5fe8201e.js"></script>
   <script id="tailwind-config" src="../../assets/js/tailwind-config.js"></script>
@@ -26,28 +23,22 @@
 </head>
 <body class="bg-light-background text-light-on-background font-body antialiased">
 
-  <!-- Root Auto-Layout Frame (Desktop 1440px) -->
+  <!-- Khung bố cục gốc (Desktop 1440px) -->
   <div id="mira-page-shell" class="min-h-[1024px] w-full flex flex-col bg-light-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-    <!-- 1. Top Announcement Bar (Shared Shell) -->
-    <aside id="announcement-bar" aria-label="Khuyến mãi" class="w-full bg-light-primary text-light-on-primary py-unit-sm px-unit-md">
-      <div class="max-w-[1440px] mx-auto flex items-center justify-center text-center">
-        <p class="font-body text-body-sm font-medium tracking-wide text-balance" data-design-text-token="body-sm">
-          Đặt hàng qua hotline: (028) 3839 9009 | Ưu đãi Bộ Sưu Tập Xuân – Hè
-        </p>
-      </div>
-    </aside>
+    <!-- 1. Thanh thông báo đầu trang (Khung dùng chung) -->
+    <!-- @include website/components/mini-cart-drawer.html -->
 
-    <!-- 2. Primary Header & Navigation (Shared Shell) -->
+    <!-- 2. Header và thanh điều hướng chính (Khung dùng chung) -->
     <header id="site-header" class="w-full bg-light-background border-b border-light-outline-variant">
       <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-md flex items-center justify-between gap-unit-lg">
 
-        <!-- Brand Wordmark -->
+        <!-- Logo chữ thương hiệu -->
         <a href="../../pages/01-home-brand/home.html" id="brand-logo" class="flex items-center gap-unit-sm shrink-0">
           <img src="/assets/images/brand/huna-logo-pink.png" alt="Huna — Fashion &amp; Jewelry" class="h-10 md:h-11 w-auto object-contain select-none">
         </a>
 
-        <!-- Navigation Items (Desktop) -->
+        <!-- Các mục điều hướng chính (Desktop) -->
         <nav id="primary-nav" aria-label="Điều hướng chính" class="hidden lg:flex items-center justify-center gap-unit-lg">
           <a href="../../pages/01-home-brand/about.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
             <span data-design-text-token="body-md">Về chúng tôi</span>
@@ -89,13 +80,13 @@
           </a>
         </nav>
 
-        <!-- Utility Actions -->
+        <!-- Các nút tiện ích -->
         <div id="header-actions" class="flex items-center gap-unit-sm shrink-0">
-          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">search</span>
           </button>
 
-          <!-- Logged-In Account Trigger & Global Reusable Component: Account Dropdown -->
+          <!-- Nút tài khoản đã đăng nhập và Menu thả xuống Tài khoản dùng chung -->
           <div id="account-menu-wrapper" class="relative">
             <button id="header-account-btn" data-component-id="button-account-avatar" data-component-type="button" data-component-variant="avatar" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
               <span class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">MA</span>
@@ -123,14 +114,14 @@
             </div>
           </div>
 
-          <a href="../../pages/04-shopping-checkout/wishlist.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Danh sách yêu thích (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <a href="../../pages/04-shopping-checkout/wishlist.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Danh sách yêu thích (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">favorite</span>
             <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
               <span data-design-text-token="label-sm">3</span>
             </span>
           </a>
 
-          <a href="../../pages/04-shopping-checkout/shopping-cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <a href="../../pages/04-shopping-checkout/shopping-cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">shopping_cart</span>
             <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
               <span data-design-text-token="label-sm">3</span>
@@ -142,7 +133,7 @@
     </header>
 
     
-    <!-- 3. Reusable Component: Page Title Banner -->
+    <!-- 3. Component dùng chung: Banner tiêu đề trang -->
     <section data-component-id="page-title-banner" data-component-type="banner" data-component-variant="page-title" aria-label="Tiêu đề trang Tài khoản của tôi" class="relative w-full h-[180px] md:h-[220px] overflow-hidden bg-light-on-surface">
       <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Không gian trưng bày Huna" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy"><div class="absolute inset-0 w-full h-full bg-light-on-surface/70" aria-hidden="true"></div>
       <div class="relative z-10 h-full max-w-[1440px] w-full mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col items-center justify-center text-center gap-unit-xs">
@@ -156,7 +147,7 @@
     </section>
     <main id="main-content" class="flex-1 w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-2xl lg:py-unit-3xl">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-unit-xl xl:gap-unit-2xl items-start">
-        <!-- Left Sidebar: Reusable Component — Account Navigation -->
+        <!-- Cột trái: Component dùng chung — Điều hướng Tài khoản -->
         <aside id="account-sidebar" data-component-id="account-navigation" data-component-type="navigation" data-component-variant="account-sidebar" aria-label="Điều hướng tài khoản" class="lg:col-span-3 flex flex-col gap-unit-lg pb-unit-lg border-b lg:border-b-0 lg:border-r border-light-outline-variant lg:pr-unit-xl">
           <div class="flex items-center gap-unit-md">
             <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container-low border border-light-outline-variant font-headline text-title-md font-semibold text-light-on-surface shrink-0">MA</span>
@@ -179,10 +170,6 @@
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
               <span data-design-text-token="title-sm">Đơn hàng của tôi</span>
             </a>
-            <a href="../../pages/06-my-account/account-addresses.html" class="flex items-center gap-unit-sm px-unit-md py-unit-sm rounded-lg font-body text-title-sm font-medium text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
-              <span data-design-text-token="title-sm">Sổ địa chỉ</span>
-            </a>
             <a href="../../pages/04-shopping-checkout/wishlist.html" class="flex items-center gap-unit-sm px-unit-md py-unit-sm rounded-lg font-body text-title-sm font-medium text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
               <span data-design-text-token="title-sm">Danh sách yêu thích</span>
@@ -191,7 +178,7 @@
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
               <span data-design-text-token="title-sm">Đổi mật khẩu</span>
             </a>
-            <button type="button" class="logout-trigger flex items-center gap-unit-sm px-unit-md py-unit-sm rounded-full font-body text-title-sm font-medium text-light-error hover:bg-light-surface-container-low transition-colors duration-state-change text-left">
+            <button type="button" class="logout-trigger flex items-center gap-unit-sm px-unit-md py-unit-sm rounded-md font-body text-title-sm font-medium text-light-error hover:bg-light-surface-container-low transition-colors duration-state-change text-left">
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
               <span data-design-text-token="title-sm">Đăng xuất</span>
             </button>
@@ -203,19 +190,19 @@
             <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Theo dõi trạng thái xử lý và thanh toán của các đơn hàng đã đặt.</p>
           </div>
 
-          <!-- Order Status Filter Tabs -->
+          <!-- Tab lọc trạng thái đơn hàng -->
           <div id="order-status-tabs" class="flex flex-wrap items-center gap-unit-xs">
-            <button type="button" data-filter="all" class="order-tab px-unit-md py-unit-xs rounded-full bg-light-on-surface text-light-on-primary-container font-body text-label-md font-semibold">Tất cả</button>
-            <button type="button" data-filter="pending" class="order-tab px-unit-md py-unit-xs rounded-full border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Chờ xác nhận</button>
-            <button type="button" data-filter="processing" class="order-tab px-unit-md py-unit-xs rounded-full border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Đang xử lý</button>
-            <button type="button" data-filter="shipping" class="order-tab px-unit-md py-unit-xs rounded-full border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Đang giao hàng</button>
-            <button type="button" data-filter="completed" class="order-tab px-unit-md py-unit-xs rounded-full border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Hoàn thành</button>
-            <button type="button" data-filter="cancelled" class="order-tab px-unit-md py-unit-xs rounded-full border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Đã hủy</button>
+            <button type="button" data-filter="all" class="order-tab px-unit-md py-unit-xs rounded-md bg-light-on-surface text-light-on-primary-container font-body text-label-md font-semibold">Tất cả</button>
+            <button type="button" data-filter="pending" class="order-tab px-unit-md py-unit-xs rounded-md border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Chờ xác nhận</button>
+            <button type="button" data-filter="processing" class="order-tab px-unit-md py-unit-xs rounded-md border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Đang xử lý</button>
+            <button type="button" data-filter="shipping" class="order-tab px-unit-md py-unit-xs rounded-md border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Đang giao hàng</button>
+            <button type="button" data-filter="completed" class="order-tab px-unit-md py-unit-xs rounded-md border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Hoàn thành</button>
+            <button type="button" data-filter="cancelled" class="order-tab px-unit-md py-unit-xs rounded-md border border-light-outline-variant bg-light-background text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md font-semibold">Đã hủy</button>
           </div>
 
-          <!-- Orders List -->
+          <!-- Danh sách đơn hàng -->
           <div id="orders-list" class="flex flex-col gap-unit-md">
-            <!-- Order 1 -->
+            <!-- Đơn hàng 1 -->
             <article data-component-id="order-item" data-component-type="card" data-component-variant="order" data-status="pending" class="order-card border border-light-outline-variant rounded-lg p-unit-lg bg-light-background flex flex-wrap items-center justify-between gap-unit-md">
               <div class="flex flex-col gap-unit-xs">
                 <div class="flex items-center gap-unit-sm">
@@ -229,13 +216,13 @@
                   <span class="font-body text-label-sm text-light-on-surface-variant">Tổng giá trị</span>
                   <span class="font-body text-title-md font-bold text-light-on-surface tabular-nums">9.010.000đ</span>
                 </div>
-                <a href="../../pages/06-my-account/account-order-detail.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-md py-unit-sm rounded-full font-body text-label-md uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container">
+                <a href="../../pages/06-my-account/account-order-detail.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-md py-unit-sm rounded-md font-body text-label-md uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container">
                   <span data-design-text-token="label-md">Xem chi tiết</span>
                 </a>
               </div>
             </article>
 
-            <!-- Order 2 -->
+            <!-- Đơn hàng 2 -->
             <article data-component-id="order-item" data-component-type="card" data-component-variant="order" data-status="completed" class="order-card border border-light-outline-variant rounded-lg p-unit-lg bg-light-background flex flex-wrap items-center justify-between gap-unit-md">
               <div class="flex flex-col gap-unit-xs">
                 <div class="flex items-center gap-unit-sm">
@@ -249,18 +236,18 @@
                   <span class="font-body text-label-sm text-light-on-surface-variant">Tổng giá trị</span>
                   <span class="font-body text-title-md font-bold text-light-on-surface tabular-nums">3.350.000đ</span>
                 </div>
-                <a href="../../pages/06-my-account/account-order-detail.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-md py-unit-sm rounded-full font-body text-label-md uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container">
+                <a href="../../pages/06-my-account/account-order-detail.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-md py-unit-sm rounded-md font-body text-label-md uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container">
                   <span data-design-text-token="label-md">Xem chi tiết</span>
                 </a>
               </div>
             </article>
           </div>
 
-          <!-- Empty Orders State (Shown when filter matches 0 orders) -->
+          <!-- Trạng thái không có đơn hàng (hiện khi bộ lọc trả về 0 đơn) -->
           <div id="orders-empty-state" class="hidden flex-col items-center justify-center text-center gap-unit-md py-unit-2xl rounded-lg bg-light-surface-container-low shadow-sm">
             <span class="material-symbols-outlined text-display-lg text-light-outline" aria-hidden="true">inventory_2</span>
             <p class="font-headline text-title-lg font-semibold text-light-on-surface" data-design-text-token="title-lg">Chưa có đơn hàng nào ở trạng thái này</p>
-            <a href="../../pages/02-product-catalog/clothing-list.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-lg py-unit-sm rounded-full font-body text-label-md uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container">
+            <a href="../../pages/02-product-catalog/clothing-list.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-lg py-unit-sm rounded-md font-body text-label-md uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container">
               <span data-design-text-token="label-md">Khám phá sản phẩm</span>
             </a>
           </div>
@@ -268,11 +255,11 @@
       </div>
     </main>
 
-  <!-- Global Reusable Component: Logout Confirmation Popup -->
+  <!-- Component dùng chung toàn trang: Hộp thoại xác nhận đăng xuất -->
   <div id="logout-overlay" aria-hidden="true" class="hidden fixed inset-0 z-40 bg-black/40"></div>
   <div id="logout-modal" data-component-id="confirmation-popup" data-component-type="modal" data-component-variant="logout" role="dialog" aria-modal="true" aria-labelledby="logout-modal-title" class="hidden fixed inset-0 z-50 items-center justify-center p-unit-md">
     <div class="relative w-full max-w-md bg-light-background border border-light-outline-variant rounded-xl p-unit-xl flex flex-col gap-unit-lg shadow-xl">
-      <button id="logout-close-btn" type="button" aria-label="Đóng hộp thoại" class="absolute top-unit-md right-unit-md inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+      <button id="logout-close-btn" type="button" aria-label="Đóng hộp thoại" class="absolute top-unit-md right-unit-md inline-flex items-center justify-center w-8 h-8 rounded-md text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
         <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
       </button>
       <div class="flex flex-col gap-unit-xs pr-unit-lg">
@@ -280,18 +267,18 @@
         <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bạn có chắc chắn muốn đăng xuất khỏi tài khoản Huna không?</p>
       </div>
       <div class="flex items-center justify-end gap-unit-sm">
-        <button id="logout-cancel-btn" type="button" class="inline-flex items-center justify-center bg-light-background border border-light-outline-variant text-light-on-surface px-unit-lg py-unit-sm rounded-full font-body text-label-lg uppercase tracking-wider hover:bg-light-surface-container-low">
+        <button id="logout-cancel-btn" type="button" class="inline-flex items-center justify-center bg-light-background border border-light-outline-variant text-light-on-surface px-unit-lg py-unit-sm rounded-md font-body text-label-lg uppercase tracking-wider hover:bg-light-surface-container-low">
           <span data-design-text-token="label-lg">Hủy</span>
         </button>
-        <button id="logout-confirm-btn" type="button" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-lg py-unit-sm rounded-full font-body text-label-lg uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container">
+        <button id="logout-confirm-btn" type="button" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-lg py-unit-sm rounded-md font-body text-label-lg uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container">
           <span data-design-text-token="label-lg">Đăng xuất</span>
         </button>
       </div>
     </div>
   </div>
 
-  <script src="../../assets/js/pages/06-my-account/account-orders.inline-2.js"></script>
-  <script src="../../assets/js/pages/06-my-account/account-orders.inline-1.js"></script>
+  <script src="../../assets/js/components/account-menu-modal.js"></script>
+  <script src="../../assets/js/pages/06-my-account/account-orders.js"></script>
 
 
 

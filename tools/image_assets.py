@@ -51,7 +51,7 @@ class Scanner(HTMLParser):
    for key in ('data-src','data-lazy-src'):
     if a.get(key):self.record(a[key],key,desc)
   if a.get('srcset'):
-   # srcset image URLs in this source have no literal commas; data URLs are tracked as dynamic.
+   # URL ảnh trong srcset nguồn không chứa dấu phẩy; data URL được theo dõi như dữ liệu động.
    for candidate in a['srcset'].split(','):self.record(candidate.strip().split(' ')[0],'srcset',desc)
   if tag=='link' and any(x in a.get('rel','').lower() for x in ('icon','apple-touch')):self.record(a.get('href',''),'favicon',a.get('sizes','favicon'))
   if tag=='meta' and a.get('property') in ('og:image','twitter:image'):self.record(a.get('content',''),'social image',desc)
@@ -203,7 +203,7 @@ def apply(root,replacements,write):
   if not destination.resolve().is_relative_to((root/'assets/images').resolve()):raise ValueError('Unsafe local mapping path')
   if destination.exists() and destination.read_bytes()!=data:raise ValueError('Local image already exists with different bytes: '+relative)
   plan.append({'image_id':key,'source':str(source.resolve()),'local_path':relative,'mime':mime,'sha256':hashlib.sha256(data).hexdigest()})
- # Browser decode is mandatory even for dry run. Browser inspects supplied bytes, not a renamed extension.
+ # Bắt buộc giải mã ảnh bằng trình duyệt ngay cả khi chạy thử để kiểm tra byte thực tế thay vì chỉ xem đuôi tệp.
  with tempfile.NamedTemporaryFile(mode='w',suffix='.json',delete=False) as handle:json.dump(plan,handle);planfile=handle.name
  try:
   result=subprocess.run(['node',str(ROOT/'tools/image_decode.cjs'),planfile],capture_output=True,text=True,check=True)
@@ -220,7 +220,7 @@ def apply(root,replacements,write):
   for item in plan:
    a=byid[item['image_id']];target=root/item['local_path']
    if file.suffix=='.js':
-    # Exported JS image strings resolve against the HTML document, not script directory.
+    # Chuỗi đường dẫn ảnh trong JS được phân giải tương đối theo tài liệu HTML, không theo thư mục script.
     consumers=[root/f for f in a['html_files']]
     depths={len(f.parent.relative_to(root).parts) for f in consumers}
     if len(depths)>1:raise ValueError('Mixed HTML depths require explicit mapping for shared JS')

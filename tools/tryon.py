@@ -1,14 +1,14 @@
 from pathlib import Path
 for p in Path('.').glob('03.01_*/code.html'):
  s=p.read_text()
- # A small bridge exposes the existing local controller, not a competing implementation.
+ # Cầu nối gọn nhẹ giúp chia sẻ controller cục bộ hiện có, không tạo bản xử lý trùng lặp.
  s=s.replace("function renderSelectedItems() {", """function renderSelectedItems() {
         const shared = HunaProto.getState();
         shared.tryonSelection = { tryonType: state.tryonType, selectedClothing: state.selectedClothing, selectedJewelry: state.selectedJewelry };
         HunaProto.saveState(shared);""")
  s=s.replace("const qType = params.get('type');", "const qType = params.get('type') || (params.get('tab') === 'apparel' ? 'clothing' : params.get('tab'));")
  s=s.replace("if (qType === 'jewelry' || qType === 'clothing')", "if (qType === 'jewelry' || qType === 'clothing' || qType === 'combo')")
- # Restore before native initialization renders; image bytes are never persisted.
+ # Khôi phục trạng thái trước khi giao diện khởi tạo; không bao giờ lưu byte ảnh người dùng.
  s=s.replace("const params = new URLSearchParams(window.location.search);", """const previousSelection = HunaProto.getState().tryonSelection;
       if (previousSelection) { state.selectedClothing = previousSelection.selectedClothing || []; state.selectedJewelry = previousSelection.selectedJewelry || []; }
       window.HunaStudio = { getActiveItems, state, renderSelectedItems, renderWorkspace };
@@ -28,7 +28,7 @@ for p in Path('.').glob('03.01_*/code.html'):
         reader.onerror = () => { state.workspaceState='error'; renderWorkspace(); };
         reader.readAsDataURL(file);
       });""")
- # Inline native add-to-cart toast replaced with real mock-state updates.
+ # Thay thế toast thêm giỏ hàng tĩnh bằng cập nhật trạng thái giỏ hàng mẫu thực tế.
  s=s.replace("btn.addEventListener('click', () => showToast(`Đã thêm \"${btn.getAttribute('data-cart-name')}\" vào giỏ hàng!`));", "btn.addEventListener('click', () => addStudioItems(getActiveItems().filter(p => p.name === btn.getAttribute('data-cart-name'))));")
  s=s.replace("el('btn-add-all-cart').addEventListener('click', () => showToast(`Đã thêm ${getActiveItems().length} sản phẩm vào giỏ hàng!`));", "el('btn-add-all-cart').addEventListener('click', () => addStudioItems(getActiveItems()));")
  s=s.replace("// Result Controls", """function addStudioItems(items) {

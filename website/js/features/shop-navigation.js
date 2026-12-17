@@ -1,4 +1,4 @@
-/* Shared pagination component and catalog navigation using unified circular pagination styles. */
+/* Component phân trang dùng chung và điều hướng danh mục theo kiểu nút tròn thống nhất. */
 (() => {
  const $=id=>document.getElementById(id);
 
@@ -89,7 +89,7 @@
   render();
  }
 
- // 1. Product catalog & collection detail pagination
+ // 1. Phân trang danh sách sản phẩm và chi tiết bộ sưu tập
  initPagination({
   grid:$('product-grid'),
   pagination:$('shop-pagination'),
@@ -100,7 +100,7 @@
   watchFilters:true
  });
 
- // 2. HUNA Journal / News listing pagination
+ // 2. Phân trang danh sách Tạp chí HUNA / Tin tức
  const newsSection=$('news-listing-grid');
  const newsGrid=newsSection?.querySelector(':scope > div');
  initPagination({
@@ -113,7 +113,7 @@
   watchFilters:false
  });
 
- // The exported down-arrow navigation opens a matching menu using the existing try-on menu styles.
+ // Menu mũi tên thả xuống mở danh sách tương ứng theo kiểu dáng Phòng thử đồ ảo hiện có.
  const nav=$('primary-nav');
  if(nav){
   nav.querySelectorAll(':scope > a').forEach(a=>{

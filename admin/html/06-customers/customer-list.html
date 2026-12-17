@@ -1,0 +1,19 @@
+<div id="crud-header"></div>
+<div class="admin-kpis-3" id="customers-kpis"></div>
+<div id="crud-tabs" class="admin-tabs" role="tablist" aria-label="Trạng thái" hidden></div>
+<section class="admin-panel">
+  <div class="admin-toolbar">
+    <input class="admin-input" id="list-search" type="search" placeholder="Tìm tên khách hàng, email, SĐT…">
+    <button type="button" class="admin-button small" data-action="clear-filters">Xóa bộ lọc</button>
+    <button type="button" class="admin-button small danger" data-action="bulk-delete" disabled>Xóa đã chọn (0)</button>
+    <details class="admin-demo-tools"><summary>Kiểm tra trạng thái</summary><label>Trạng thái
+      <select id="demo-state" class="admin-input">
+        <option value="normal">Bình thường</option>
+        <option value="loading">Loading</option>
+        <option value="empty">Empty</option>
+        <option value="error">Error</option>
+      </select></label></details>
+  </div>
+  <div id="table-content"></div>
+  <div id="crud-pagination" class="admin-pagination row-between" hidden></div>
+</section>

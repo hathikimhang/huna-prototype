@@ -1,0 +1,30 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Người dùng &amp; Phân quyền Admin</h1>
+    <p class="admin-subtitle">Quản lý danh sách tài khoản quản trị viên, vai trò hệ thống và trạng thái hoạt động.</p>
+  </div>
+  <div class="flex gap-2">
+    <a class="admin-button soft" href="#/forbidden">Xem màn hình 403</a>
+    <button type="button" id="add-admin-user-btn" class="admin-button primary">
+      <span class="material-symbols-outlined" aria-hidden="true">person_add</span>
+      <span>Thêm quản trị viên</span>
+    </button>
+  </div>
+</div>
+
+<section class="admin-panel">
+  <div class="admin-toolbar">
+    <input type="search" id="user-search" class="admin-input" placeholder="Tìm tên, email quản trị viên…">
+    <select id="user-role-filter" class="admin-input" aria-label="Lọc theo vai trò">
+      <option value="">Tất cả vai trò</option>
+      <option value="Quản trị viên">Quản trị viên</option>
+      <option value="Quản lý cửa hàng">Quản lý cửa hàng</option>
+      <option value="Biên tập viên">Biên tập viên</option>
+      <option value="CSKH">CSKH</option>
+    </select>
+  </div>
+  <div class="admin-table-wrap">
+    <table class="admin-table" id="admin-users-table"></table>
+  </div>
+  <div id="users-pagination" class="admin-pagination row-between" hidden></div>
+</section>

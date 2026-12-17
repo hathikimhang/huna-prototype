@@ -1,0 +1,7 @@
+PASS Field Groups render and persist fields on arbitrary content CPTs
+PASS Two-attribute variation saves and unordered duplicate combinations are rejected
+PASS Cross-tab synchronization updates existing list
+PASS Storage write failure surfaces an error and preserves unsaved form
+PASS Real empty collection, retry and sample reset
+PASS Built Admin works under dist subdirectory and logs no runtime errors
+PASS Latest Try-On and login screenshots at desktop/tablet/mobile

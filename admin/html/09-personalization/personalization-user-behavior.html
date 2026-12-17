@@ -1,0 +1,47 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Hành vi người dùng</h1>
+    <p class="admin-subtitle">Theo dõi nhật ký tương tác của khách hàng và phiên truy cập vãng lai phục vụ đề xuất sản phẩm.</p>
+  </div>
+  <div class="flex gap-2 flex-wrap">
+    <a class="admin-button" href="#/personalization-settings"><span class="material-symbols-outlined" aria-hidden="true">tune</span>Cấu hình đề xuất</a>
+    <a class="admin-button primary" href="#/personalization-test"><span class="material-symbols-outlined" aria-hidden="true">science</span>Kiểm tra đề xuất</a>
+  </div>
+</div>
+
+<section class="admin-panel">
+  <div class="admin-toolbar">
+    <input id="behavior-search" class="admin-input" type="search" placeholder="Tìm theo tên khách hàng hoặc mã phiên truy cập…">
+    <select id="behavior-type-filter" class="admin-input" aria-label="Lọc theo loại hành vi">
+      <option value="">Loại hành vi: Tất cả</option>
+      <option value="Mua hàng">Mua hàng</option>
+      <option value="Thử đồ ảo">Thử đồ ảo</option>
+      <option value="Thêm vào giỏ hàng">Thêm vào giỏ hàng</option>
+      <option value="Tìm kiếm">Tìm kiếm</option>
+      <option value="Yêu thích">Yêu thích</option>
+      <option value="Xem sản phẩm">Xem sản phẩm</option>
+    </select>
+    <button type="button" id="behavior-reset-btn" class="admin-button small"><span class="material-symbols-outlined" aria-hidden="true">restart_alt</span>Đặt lại</button>
+  </div>
+  <div class="admin-table-wrap">
+    <table class="admin-table table-light-head" id="pers-behavior-table"></table>
+  </div>
+  <div id="pers-behavior-footer" class="admin-pagination row-between" hidden></div>
+</section>
+
+<div class="admin-grid">
+  <section class="admin-panel panel-padding">
+    <h2 class="panel-title mb-4">Phân bổ tín hiệu hành vi</h2>
+    <div id="pers-signals-list"></div>
+  </section>
+
+  <section class="admin-panel">
+    <div class="panel-header">
+      <h2 class="panel-title">Từ khóa tìm kiếm phổ biến</h2>
+      <span class="text-xs text-secondary">Nguồn gợi ý theo nhu cầu</span>
+    </div>
+    <div class="admin-table-wrap">
+      <table class="admin-table table-light-head" id="pers-keywords-table"></table>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,45 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Kiểm tra đề xuất</h1>
+    <p class="admin-subtitle">Mô phỏng kết quả hiển thị section Homepage theo hai trạng thái dữ liệu khách hàng (Mock Simulator).</p>
+  </div>
+  <div class="flex gap-2 flex-wrap">
+    <a class="admin-button" href="#/personalization-behavior">Dữ liệu hành vi</a>
+    <a class="admin-button soft" href="#/personalization-settings">Cấu hình gợi ý</a>
+  </div>
+</div>
+
+<section class="admin-panel panel-padding">
+  <h2 class="panel-title mb-4">Chọn kịch bản mô phỏng</h2>
+  <div class="admin-form-3">
+    <div class="admin-field">
+      <label for="sim-profile">Trạng thái khách hàng</label>
+      <select id="sim-profile" class="admin-input">
+        <option value="cold">Khách mới (Chưa đủ dữ liệu → Sản phẩm nổi bật)</option>
+        <option value="apparel">Khách quan tâm Trang phục (Đã có dữ liệu → Dành riêng cho bạn)</option>
+        <option value="jewelry">Khách quan tâm Trang sức (Đã có dữ liệu → Dành riêng cho bạn)</option>
+        <option value="mixed">Khách xem cả Trang phục &amp; Trang sức (Hỗn hợp)</option>
+      </select>
+    </div>
+    <div class="admin-field">
+      <label for="sim-tryon-only">Lọc ưu tiên Try-On</label>
+      <select id="sim-tryon-only" class="admin-input">
+        <option value="all">Tất cả sản phẩm đang bán</option>
+        <option value="tryon">Ưu tiên sản phẩm hỗ trợ Virtual Try-On</option>
+      </select>
+    </div>
+    <div class="admin-field justify-end">
+      <label for="sim-run-btn">Thực thi mô phỏng</label>
+      <button type="button" id="sim-run-btn" class="admin-button primary">Chạy mô phỏng gợi ý</button>
+    </div>
+  </div>
+</section>
+
+<section class="admin-panel panel-padding" id="sim-output-panel">
+  <div class="mb-4">
+    <span id="sim-mode-badge" class="admin-badge"></span>
+    <h2 id="sim-section-title" class="admin-title mt-2"></h2>
+    <p id="sim-section-desc" class="admin-subtitle"></p>
+  </div>
+  <div id="sim-product-grid" class="sim-product-results"></div>
+</section>

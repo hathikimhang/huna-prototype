@@ -24,7 +24,7 @@ for p in paths:
  for url,local,error in results:
   if local:s=s.replace(url,local)
  p.write_text(s)
-# Recover the exact favicon images from the supplied Brand Identity frame.
+# Trích xuất đúng ảnh favicon từ màn hình Nhận diện thương hiệu được cung cấp.
 s=(root/'design-system/brand-identity.html').read_text()
 for size in (16,32,192):
  m=re.search(r'<img src="([^"]+)" alt="Huna HU Monogram '+str(size)+'px"',s)

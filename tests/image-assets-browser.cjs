@@ -1,4 +1,4 @@
-/* Public image loading in fresh Chrome context; no login/cookies from the user's browser. */
+/* Kiểm tra tải ảnh công khai trong phiên Chrome sạch, không dùng đăng nhập hay cookie của người dùng. */
 const fs=require('fs');const {chromium}=require('./runtime.cjs').playwright;
 const BASE=(process.env.HUNA_BASE_URL||'http://127.0.0.1:4175/').replace(/\/?$/,'/');
 (async()=>{

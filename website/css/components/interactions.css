@@ -1,8 +1,8 @@
-/* Huna — Soft Minimal Luxury Micro-Interactions & Prototype Styles */
+/* Huna — Hiệu ứng vi tương tác Soft Minimal Luxury và kiểu dáng Prototype */
 html {
   scroll-behavior: smooth;
 }
-/* Cursor & Interactive Affordances */
+/* Con trỏ chuột và tín hiệu tương tác */
 a[href],
 button:not(:disabled):not([aria-disabled="true"]),
 [role="button"]:not([aria-disabled="true"]),
@@ -21,7 +21,7 @@ select:disabled {
   cursor: not-allowed !important;
   opacity: 0.5;
 }
-/* Consistent 150-200ms Transitions */
+/* Hiệu ứng chuyển tiếp đồng nhất 150-200ms */
 .huna-transition,
 button,
 a,
@@ -36,7 +36,7 @@ button:active:not(:disabled),
 [role="button"]:active:not([aria-disabled="true"]) {
   transform: scale(0.985);
 }
-/* Fade & Scale Modal / Dropdown Animations (200-300ms) */
+/* Hiệu ứng mờ dần và phóng nhẹ cho Modal / Dropdown (200-300ms) */
 @keyframes hunaFadeIn {
   from {
     opacity: 0;
@@ -98,7 +98,7 @@ button:active:not(:disabled),
   background-size: 200% 100%;
   animation: hunaSkeletonShimmer 1.4s infinite linear;
 }
-/* Reduced Motion Support */
+/* Hỗ trợ chế độ giảm chuyển động (Reduced Motion) */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

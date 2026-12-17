@@ -3,12 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/brand/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/brand/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/brand/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/brand/favicon-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/brand/favicon-512x512.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/brand/favicon-180x180.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon-website.svg">
+  <link rel="icon" type="image/png" href="../../assets/icons/favicon-website.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/favicon-website.png">
   <title>Huna — Liên Hệ | Huna Fashion &amp; Fine Jewelry</title>
   <script src="../../assets/js/vendor/5bff49eb5fe8201e.js"></script>
   <script id="tailwind-config" src="../../assets/js/tailwind-config.js"></script>
@@ -28,16 +25,10 @@
 
   <div id="mira-page-shell" class="min-h-[1024px] w-full flex flex-col bg-light-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-    <!-- 1. Top Announcement Bar (Shared Shell) -->
-    <aside id="announcement-bar" aria-label="Khuyến mãi" class="w-full bg-light-primary text-light-on-primary py-unit-sm px-unit-md">
-      <div class="max-w-[1440px] mx-auto flex items-center justify-center text-center">
-        <p class="font-body text-body-sm font-medium tracking-wide text-balance" data-design-text-token="body-sm">
-          Đặt hàng qua hotline: (028) 3839 9009 | Ưu đãi Bộ Sưu Tập Xuân – Hè
-        </p>
-      </div>
-    </aside>
+    <!-- 1. Thanh thông báo đầu trang (Khung dùng chung) -->
+    <!-- @include website/components/mini-cart-drawer.html -->
 
-    <!-- 2. Shared Header -->
+    <!-- 2. Header dùng chung -->
     <header id="site-header" class="sticky top-0 z-40 w-full bg-light-background border-b border-light-outline-variant">
       <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-md flex items-center justify-between gap-unit-lg">
         <a href="../../pages/01-home-brand/home.html" id="brand-logo" class="flex items-center gap-unit-sm shrink-0">
@@ -70,19 +61,19 @@
         </nav>
 
         <div id="header-actions" class="flex items-center gap-unit-sm shrink-0">
-          <a href="../../pages/02-product-catalog/header-search-suggested-keywords.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary-container">
+          <a href="../../pages/02-product-catalog/header-search-suggested-keywords.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary-container">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">search</span>
           </a>
-          <a href="../../pages/06-my-account/account-overview.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary-container">
+          <a href="../../pages/06-my-account/account-overview.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary-container">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">account_circle</span>
           </a>
-          <a href="../../pages/04-shopping-checkout/wishlist.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Danh sách yêu thích (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary-container">
+          <a href="../../pages/04-shopping-checkout/wishlist.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Danh sách yêu thích (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary-container">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">favorite</span>
             <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
               <span data-design-text-token="label-sm">3</span>
             </span>
           </a>
-          <a href="../../pages/04-shopping-checkout/shopping-cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary-container">
+          <a href="../../pages/04-shopping-checkout/shopping-cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary-container">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">shopping_cart</span>
             <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
               <span data-design-text-token="label-sm">3</span>
@@ -92,7 +83,7 @@
       </div>
     </header>
 
-    <!-- 3. Page Title Banner & Breadcrumb -->
+    <!-- 3. Banner tiêu đề trang và Breadcrumb -->
     <section data-component-id="page-title-banner" data-component-type="banner" data-component-variant="page-title" aria-label="Tiêu đề trang Liên hệ" class="relative w-full h-[180px] md:h-[220px] overflow-hidden bg-light-on-surface">
       <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Không gian trưng bày Huna" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy"><div class="absolute inset-0 w-full h-full bg-light-on-surface/70" aria-hidden="true"></div>
       <div class="relative z-10 h-full max-w-[1440px] w-full mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col items-center justify-center text-center gap-unit-xs">
@@ -105,10 +96,10 @@
       </div>
     </section>
 
-    <!-- Main Content -->
+    <!-- Nội dung chính -->
     <main id="main-content" class="flex-1 w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-2xl lg:py-unit-3xl flex flex-col gap-unit-3xl">
 
-      <!-- 4. Intro Section -->
+      <!-- 4. Khu vực giới thiệu -->
       <section id="contact-intro" aria-label="Giới thiệu liên hệ" class="max-w-2xl mx-auto flex flex-col items-center text-center gap-unit-sm">
         <span class="font-body text-label-md uppercase tracking-widest text-light-primary-container font-semibold" data-design-text-token="label-md">CONTACT US</span>
         <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
@@ -119,10 +110,10 @@
         </p>
       </section>
 
-      <!-- 5. Two-Column Contact Info & Contact Form -->
+      <!-- 5. Bố cục 2 cột Thông tin liên hệ và Biểu mẫu liên hệ -->
       <section id="contact-main-grid" aria-label="Thông tin liên hệ và biểu mẫu" class="grid grid-cols-1 lg:grid-cols-12 gap-unit-2xl lg:gap-unit-3xl items-start">
 
-        <!-- Left Column: Contact Information (5 Columns) -->
+        <!-- Cột trái: Thông tin liên hệ (5 cột) -->
         <aside class="lg:col-span-5 flex flex-col gap-unit-xl bg-light-surface-container-low rounded-lg p-unit-xl shadow-sm">
           <div class="flex flex-col gap-unit-xs border-b border-light-outline-variant pb-unit-md">
             <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Thông tin liên hệ</h2>
@@ -132,7 +123,7 @@
           </div>
 
           <div class="flex flex-col gap-unit-lg">
-            <!-- Hotline -->
+            <!-- Đường dây nóng (Hotline) -->
             <div class="flex items-start gap-unit-md">
               <div class="w-10 h-10 rounded-full bg-light-surface-container flex items-center justify-center text-light-primary-container shrink-0">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
@@ -143,7 +134,7 @@
               </div>
             </div>
 
-            <!-- Email -->
+            <!-- Địa chỉ email -->
             <div class="flex items-start gap-unit-md">
               <div class="w-10 h-10 rounded-full bg-light-surface-container flex items-center justify-center text-light-primary-container shrink-0">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
@@ -154,7 +145,7 @@
               </div>
             </div>
 
-            <!-- Support Hours -->
+            <!-- Giờ hỗ trợ khách hàng -->
             <div class="flex items-start gap-unit-md">
               <div class="w-10 h-10 rounded-full bg-light-surface-container flex items-center justify-center text-light-primary-container shrink-0">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">schedule</span>
@@ -166,12 +157,12 @@
               </div>
             </div>
 
-            <!-- Social Channels -->
+            <!-- Các kênh mạng xã hội -->
 
           </div>
         </aside>
 
-        <!-- Right Column: Contact Form (7 Columns) -->
+        <!-- Cột phải: Biểu mẫu liên hệ (7 cột) -->
         <div class="lg:col-span-7 flex flex-col gap-unit-lg">
           <div class="flex flex-col gap-unit-xs">
             <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Gửi lời nhắn cho Huna</h2>
@@ -180,7 +171,7 @@
             </p>
           </div>
 
-          <!-- Form Success State -->
+          <!-- Trạng thái gửi biểu mẫu thành công -->
           <div id="contact-success-box" class="hidden flex-col items-start gap-unit-md p-unit-xl bg-light-surface-container-low border border-light-primary rounded-sm" role="status" aria-live="polite">
             <div class="w-12 h-12 rounded-full bg-light-secondary-container flex items-center justify-center text-light-primary-container">
               <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">check_circle</span>
@@ -191,12 +182,12 @@
                 Yêu cầu của bạn đã được ghi nhận. Huna sẽ phản hồi qua thông tin liên hệ mà bạn đã cung cấp.
               </p>
             </div>
-            <button id="contact-reset-btn" type="button" class="inline-flex items-center justify-center gap-unit-xs border border-light-primary text-light-primary-container px-unit-lg py-unit-sm rounded-full font-body text-label-lg uppercase tracking-wider hover:bg-light-primary hover:text-light-on-primary transition-colors">
+            <button id="contact-reset-btn" type="button" class="inline-flex items-center justify-center gap-unit-xs border border-light-primary text-light-primary-container px-unit-lg py-unit-sm rounded-md font-body text-label-lg uppercase tracking-wider hover:bg-light-primary hover:text-light-on-primary transition-colors">
               <span data-design-text-token="label-lg">Gửi yêu cầu khác</span>
             </button>
           </div>
 
-          <!-- Form Error Banner (Server / Network simulation) -->
+          <!-- Thông báo lỗi gửi biểu mẫu (mô phỏng lỗi máy chủ/mạng) -->
           <div id="contact-error-banner" class="hidden items-start gap-unit-sm p-unit-md bg-light-error-container text-light-on-error-container rounded-lg border border-light-error" role="alert">
             <span class="material-symbols-outlined text-title-lg shrink-0 mt-0.5" aria-hidden="true">error</span>
             <div class="flex flex-col gap-unit-xs">
@@ -207,10 +198,10 @@
             </div>
           </div>
 
-          <!-- Interactive Contact Form -->
+          <!-- Biểu mẫu liên hệ tương tác -->
           <form id="contact-form" novalidate class="flex flex-col gap-unit-md">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-unit-md">
-              <!-- Full Name -->
+              <!-- Họ và tên -->
               <div class="flex flex-col gap-unit-xs">
                 <label for="contact-name" class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">
                   Họ và tên <span class="text-light-error">*</span>
@@ -219,7 +210,7 @@
                 <p id="error-name" class="hidden font-body text-body-sm text-light-error" data-design-text-token="body-sm"></p>
               </div>
 
-              <!-- Email -->
+              <!-- Địa chỉ email -->
               <div class="flex flex-col gap-unit-xs">
                 <label for="contact-email" class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">
                   Email <span class="text-light-error">*</span>
@@ -230,7 +221,7 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-unit-md">
-              <!-- Phone (Optional) -->
+              <!-- Số điện thoại (không bắt buộc) -->
               <div class="flex flex-col gap-unit-xs">
                 <label for="contact-phone" class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">
                   Số điện thoại <span class="font-normal text-light-on-surface-variant">(không bắt buộc)</span>
@@ -239,7 +230,7 @@
                 <p id="error-phone" class="hidden font-body text-body-sm text-light-error" data-design-text-token="body-sm"></p>
               </div>
 
-              <!-- Subject Dropdown -->
+              <!-- Hộp chọn chủ đề liên hệ -->
               <div class="flex flex-col gap-unit-xs">
                 <label for="contact-subject" class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">
                   Chủ đề <span class="text-light-error">*</span>
@@ -257,7 +248,7 @@
               </div>
             </div>
 
-            <!-- Message -->
+            <!-- Nội dung tin nhắn -->
             <div class="flex flex-col gap-unit-xs">
               <label for="contact-message" class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">
                 Nội dung liên hệ <span class="text-light-error">*</span>
@@ -266,7 +257,7 @@
               <p id="error-message" class="hidden font-body text-body-sm text-light-error" data-design-text-token="body-sm"></p>
             </div>
 
-            <!-- Privacy Consent Checkbox -->
+            <!-- Ô xác nhận đồng ý chính sách quyền riêng tư -->
             <div class="flex flex-col gap-unit-xs pt-unit-xs">
               <label class="inline-flex items-start gap-unit-sm cursor-pointer">
                 <input id="contact-privacy" name="privacy" type="checkbox" required class="mt-1 w-4 h-4 rounded-md border-light-outline text-light-primary focus:ring-light-primary">
@@ -279,9 +270,9 @@
               <p id="error-privacy" class="hidden font-body text-body-sm text-light-error" data-design-text-token="body-sm"></p>
             </div>
 
-            <!-- Submit Button & Prototype Result Mode -->
+            <!-- Nút gửi biểu mẫu và chế độ kết quả Prototype -->
             <div class="flex flex-wrap items-center justify-between gap-unit-md pt-unit-sm">
-              <button id="contact-submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-light-primary-container hover:text-light-on-primary-container disabled:opacity-60 disabled:cursor-not-allowed">
+              <button id="contact-submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-md font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-light-primary-container hover:text-light-on-primary-container disabled:opacity-60 disabled:cursor-not-allowed">
                 <span id="submit-spinner" class="hidden material-symbols-outlined text-title-md animate-spin" aria-hidden="true">progress_activity</span>
                 <span id="submit-label" data-design-text-token="label-lg">Gửi liên hệ</span>
               </button>
@@ -296,7 +287,7 @@
 
       </section>
 
-      <!-- 6. Quick Support Links Section -->
+      <!-- 6. Khu vực liên kết hỗ trợ nhanh -->
       <section id="quick-support" aria-label="Khu vực hỗ trợ nhanh" class="border-t border-light-outline-variant pt-unit-2xl flex flex-col gap-unit-lg">
         <div class="flex flex-col gap-unit-xs">
           <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Hỗ trợ nhanh</h2>
@@ -327,7 +318,7 @@
 
     </main>
 
-    <!-- 7. Shared Footer -->
+    <!-- 7. Chân trang dùng chung -->
     <footer id="site-footer" class="w-full bg-light-surface-container-low border-t border-light-outline-variant py-unit-2xl">
       <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-unit-xl">
         <div class="flex flex-col gap-unit-md">
@@ -366,7 +357,7 @@
 
   </div>
 
-  <script src="../../assets/js/pages/07-blog-support/contact.inline-1.js"></script>
+  <script src="../../assets/js/pages/07-blog-support/contact.js"></script>
 
 
 

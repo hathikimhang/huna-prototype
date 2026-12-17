@@ -1,4 +1,4 @@
-/* Shared overlays used by the prototype's feedback and state dialogs. */
+/* Lớp phủ dùng chung cho các hộp thoại phản hồi và trạng thái của Prototype. */
 #huna-confirm-modal,#huna-global-search-panel,#huna-global-mini-cart,#huna-global-account-dropdown {
   box-sizing:border-box
 }

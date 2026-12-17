@@ -1,4 +1,4 @@
-/* Storefront UI translations. Product, collection and article content stays in its original locale. */
+/* Bản dịch giao diện Storefront VI/EN. Nội dung sản phẩm, bộ sưu tập và bài viết giữ nguyên ngôn ngữ gốc. */
 (() => {
   if (location.pathname.includes('/09-admin/')) return;
   const key='huna_storefront_locale';

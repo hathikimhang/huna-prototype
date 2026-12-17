@@ -1,8 +1,7 @@
 [
   {
     "name": "Static subdirectory deployment entry and router preserve query",
-    "status": "FAIL",
-    "error": "page.waitForURL: Timeout 8000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/dist/pages/02-product-catalog/jewelry-list.html\" until \"load\"\n  navigated to \"http://127.0.0.1:4185/dist/pages/02-product-catalog/jewelry-list.html?lang=vi&page=1\"\n============================================================"
+    "status": "PASS"
   },
   {
     "name": "Corrupt LocalStorage recovers to defaults",
@@ -14,8 +13,7 @@
   },
   {
     "name": "Global confirmation cancel and confirm, account state",
-    "status": "FAIL",
-    "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('[data-huna-logout]')\n"
+    "status": "PASS"
   },
   {
     "name": "Search empty result and Escape close",
@@ -27,13 +25,11 @@
   },
   {
     "name": "Jewelry product identity, sizes, gallery and unchanged clothing navigation",
-    "status": "FAIL",
-    "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('.gallery-thumb').nth(1)\n"
+    "status": "PASS"
   },
   {
     "name": "Cart coupon persists into checkout with correct discount",
-    "status": "FAIL",
-    "error": "page.waitForURL: Timeout 8000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/pages/04-shopping-checkout/checkout.html\" until \"load\"\n============================================================"
+    "status": "PASS"
   },
   {
     "name": "Cart empty and checkout with no selected items",

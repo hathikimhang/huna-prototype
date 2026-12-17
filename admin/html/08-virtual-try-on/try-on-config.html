@@ -1,0 +1,26 @@
+<div class="row-between">
+  <div>
+    <div class="flex items-center gap-3 flex-wrap">
+      <h1 class="admin-title" tabindex="-1">Cấu hình thử đồ ảo</h1>
+      <span class="admin-badge good">● AI Service: Đang hoạt động</span>
+    </div>
+    <p class="admin-subtitle">Thiết lập cấu hình toàn hệ thống cho tính năng thử trang phục và trang sức ảo trên website HUNA.</p>
+  </div>
+  <a class="admin-button" href="#/analytics">
+    <span class="material-symbols-outlined" aria-hidden="true">bar_chart</span>
+    <span>Xem Báo cáo thử đồ ảo</span>
+  </a>
+</div>
+
+<div class="admin-hint flex items-start gap-2.5">
+  <span class="material-symbols-outlined text-primary" aria-hidden="true">info</span>
+  <span><strong>Quy tắc phân cấp cấu hình:</strong> Cấu hình toàn hệ thống (Global Configuration) tại đây có mức ưu tiên cao hơn cấu hình trên từng sản phẩm (Product-level Configuration). Mỗi nhóm đang bật cần duy trì ít nhất một phương thức thử ảo.</span>
+</div>
+
+<form id="config-form" class="flex flex-col gap-5" novalidate>
+  <div id="tryon-config-cards" class="flex flex-col gap-5"></div>
+  <p id="config-feedback" role="alert" class="text-error text-sm"></p>
+  <div class="flex justify-end gap-2">
+    <button type="submit" class="admin-button primary">Lưu cấu hình</button>
+  </div>
+</form>

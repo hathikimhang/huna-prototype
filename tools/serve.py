@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--port", type=int, default=4173)
+parser.add_argument("--port", type=int, default=4174)
 args = parser.parse_args()
 
 root = Path(__file__).resolve().parent.parent
@@ -38,13 +38,13 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 class AssetServer(ThreadingHTTPServer):
-    # Browsers open many connections together for image grids and responsive assets.
-    # The default backlog (5) can reset image requests during a page load.
+    # Trình duyệt mở đồng thời nhiều kết nối khi tải lưới hình ảnh và tài nguyên responsive.
+    # Hàng đợi mặc định (5) dễ làm ngắt kết nối yêu cầu ảnh khi tải nhiều tài nguyên cùng lúc.
     request_queue_size = 128
 
 
 server = AssetServer(("127.0.0.1", args.port), Handler)
-print(f"Huna Prototype (dist): http://127.0.0.1:{args.port}/", flush=True)
+print(f"Huna Prototype (static dist) — Website: http://localhost:{args.port}/ | Admin: http://localhost:{args.port}/admin/", flush=True)
 try:
     server.serve_forever()
 except KeyboardInterrupt:

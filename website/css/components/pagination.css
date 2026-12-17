@@ -1,4 +1,4 @@
-/* Shared circular Pagination component (Storefront reference: clothing-list & jewelry-list). */
+/* Component phân trang dạng nút tròn dùng chung (chuẩn theo trang Trang phục và Trang sức). */
 .huna-pagination {
   display: flex;
   flex-wrap: wrap;

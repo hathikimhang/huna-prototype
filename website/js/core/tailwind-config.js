@@ -69,15 +69,16 @@ globalThis.tailwind.config = {
         'dark-inverse-surface': '#FAF6F2',
         'dark-inverse-on-surface': '#382C32',
       },
+      /* Độ bo góc tiêu chuẩn 10px thông qua Design Token --radius-default */
       borderRadius: {
         'none': '0px',
-        'xs': '4px',
-        'sm': '8px',
-        'DEFAULT': '8px',
-        'md': '12px',
-        'lg': '16px',
-        'xl': '20px',
-        '2xl': '24px',
+        'xs': 'var(--radius-default, 10px)',
+        'sm': 'var(--radius-default, 10px)',
+        'DEFAULT': 'var(--radius-default, 10px)',
+        'md': 'var(--radius-default, 10px)',
+        'lg': 'var(--radius-default, 10px)',
+        'xl': 'var(--radius-default, 10px)',
+        '2xl': 'var(--radius-default, 10px)',
         'full': '9999px',
       },
       spacing: {

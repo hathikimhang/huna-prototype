@@ -12,8 +12,8 @@ const fs=require('fs'); const assert=require('assert/strict');
  await test('Homepage entry point, query preserved, header/footer routing',async()=>{
   await page.goto(BASE+'?demo=1'); await page.waitForURL('**/pages/01-home-brand/home.html?demo=1');
   assert(await page.locator('header').first().isVisible());
-  const a=page.locator('header a[href*="clothing-list"]').first();await a.click(); await page.waitForURL('**/pages/02-product-catalog/clothing-list.html');
-  await page.locator('footer a[href*="about.html"]').first().click(); await page.waitForURL('**/pages/01-home-brand/about.html');
+  const a=page.locator('header a[href*="clothing-list"]').first();await a.click(); await page.waitForURL(u=>u.pathname.endsWith('/pages/02-product-catalog/clothing-list.html'));
+  await page.locator('footer a[href*="about.html"]').first().click(); await page.waitForURL(u=>u.pathname.endsWith('/pages/01-home-brand/about.html'));
  });
  await test('Header search loading, results, Enter and result product identity',async()=>{
   await go('mira-home');await page.locator('header button[aria-label*="Tìm kiếm"]').click();
@@ -60,10 +60,10 @@ const fs=require('fs'); const assert=require('assert/strict');
  });
  await test('Guest checkout only selected items, success, order detail and leftover cart',async()=>{
   const selected=(await state()).cart.filter(p=>p.selected!==false),left=(await state()).cart.filter(p=>p.selected===false);
-  await page.locator('#checkout-btn').click();await page.waitForURL('**/pages/04-shopping-checkout/checkout.html');
+  await page.locator('#checkout-btn').click();await page.waitForURL(u=>u.pathname.endsWith('/pages/04-shopping-checkout/checkout.html'));
   assert.equal(await page.locator('#checkout-items-list > *').count(),selected.length);
-  await page.locator('#demo-autofill-btn').click();await page.locator('#terms-checkbox:visible').first().check();
-  await page.locator('#place-order-btn:visible').first().click();await page.waitForURL('**/pages/04-shopping-checkout/order-success.html');
+  await page.locator('#shipping-fullname').fill('Nguyễn Minh Anh');await page.locator('#shipping-phone').fill('0901234567');await page.locator('#shipping-email').fill('demo@huna.example');await page.evaluate(()=>{const p=document.getElementById('shipping-province');p.value='79';p.dispatchEvent(new Event('change',{bubbles:true}));const w=document.getElementById('shipping-ward');w.value='27316';w.dispatchEvent(new Event('change',{bubbles:true}));});await page.locator('#shipping-address').fill('502 Nguyễn Huệ');await page.locator('#terms-checkbox:visible').first().check();
+  await page.locator('#place-order-btn:visible').first().click();await page.waitForURL(u=>u.pathname.endsWith('/pages/04-shopping-checkout/order-success.html'));
   const s=await state();assert.deepEqual(s.cart,left);assert.deepEqual(s.lastOrder.items,selected);assert.equal(s.user.loggedIn,false);
   assert((await page.locator('#confirm-order-code').textContent()).includes(s.lastOrder.orderCode));
   await page.locator('#view-order-btn').click();await page.waitForURL('**/pages/04-shopping-checkout/guest-order-detail.html?order=*');

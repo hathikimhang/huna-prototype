@@ -1,0 +1,92 @@
+/* HUNA Admin — Kiểu dáng Thử đồ ảo (Virtual Try-On) và Cá nhân hóa */
+.tryon-split-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.tryon-stat-box {
+  padding: 16px;
+  border-radius: var(--admin-radius-sm);
+  border: 1px solid var(--admin-border);
+  background: var(--admin-surface-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.weight-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) 120px 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--admin-border);
+}
+
+.weight-row:last-child {
+  border-bottom: 0;
+}
+
+.sim-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.sim-product-card {
+  border: 1px solid var(--admin-border);
+  border-radius: var(--admin-radius-md);
+  background: var(--admin-surface);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.sim-product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.sim-product-card-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+@media (max-width: 1023px) {
+  .sim-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 639px) {
+  .tryon-split-grid,
+  .sim-product-grid,
+  .weight-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.personalization-settings-layout { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); align-items: start; gap: 20px; }
+.personalization-settings-panels { display: contents; }
+.personalization-settings-panels > section:first-child { grid-column: 1; grid-row: 1; }
+.personalization-settings-panels > section:nth-child(2) { grid-column: 2; grid-row: 1 / span 2; }
+.personalization-settings-layout > section { grid-column: 1; grid-row: 2; }
+.personalization-settings-layout > .flex { grid-column: 1 / -1; }
+.homepage-copy-fields { margin-top: 16px; font-size: 13px; color: var(--admin-text-secondary); }
+.homepage-copy-fields summary { cursor: pointer; }
+.weight-row { grid-template-columns: minmax(0,1fr) 80px; }
+.weight-row > span { grid-column: 1 / -1; font-size: 11px; }
+.sim-product-results .sim-product-card { display: table-row; border: 0; border-radius: 0; }
+.sim-product-results .sim-product-card img { width: 44px; height: 44px; }
+#sim-output-panel { padding: 0; }
+#sim-output-panel > .mb-4 { padding: 16px 20px; margin: 0; }
+#sim-section-title { font-size: 16px; line-height: 24px; }
+@media(max-width:1023px) {
+ .personalization-settings-layout { display: flex; }
+ .personalization-settings-panels { display: grid; grid-template-columns: 1fr; }
+ .personalization-settings-panels > section:first-child, .personalization-settings-panels > section:nth-child(2) { grid-column: auto; grid-row: auto; }
+}

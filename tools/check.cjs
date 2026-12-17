@@ -13,9 +13,10 @@ function walk(dir, ext, out = []) {
   return out;
 }
 
-// 1. Validate built HTML assets and links inside dist/
+// 1. Kiểm tra tài nguyên và liên kết HTML đã build trong dist/
 const distHtml = [
   path.join(dist, 'index.html'),
+  path.join(dist, 'admin/index.html'),
   ...walk(path.join(dist, 'pages'), '.html'),
   ...walk(path.join(dist, 'design-system'), '.html'),
 ].filter(f => fs.existsSync(f));
@@ -37,7 +38,7 @@ for (const file of distHtml) {
   }
 }
 
-// 2. Syntax-check all source JavaScript files across website/, admin/, shared/vendor/
+// 2. Kiểm tra cú pháp toàn bộ tệp JavaScript nguồn trong website/, admin/, shared/vendor/
 const jsDirs = [
   'website/js',
   'website/components',

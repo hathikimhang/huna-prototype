@@ -1,0 +1,29 @@
+<div id="crud-header"></div>
+<div class="taxonomy-layout">
+  <section class="admin-panel panel-padding">
+    <h2 class="panel-title mb-4">Thêm danh mục mới</h2>
+    <form id="inline-create-form" class="flex flex-col gap-4" novalidate>
+      <div id="inline-create-fields" class="flex flex-col gap-4"></div>
+      <p id="inline-create-feedback" class="text-error text-sm" role="alert"></p>
+      <button type="submit" class="admin-button primary">Thêm danh mục mới</button>
+    </form>
+  </section>
+  <div class="flex flex-col gap-4 min-w-0">
+    <div id="crud-tabs" class="admin-tabs" role="tablist" aria-label="Trạng thái" hidden></div>
+    <section class="admin-panel admin-panel-compact">
+      <div class="admin-toolbar">
+        <input class="admin-input" id="list-search" type="search" placeholder="Tìm danh mục, slug…">
+        <button type="button" class="admin-button small" data-action="clear-filters">Xóa bộ lọc</button>
+        <button type="button" class="admin-button small danger" data-action="bulk-delete" disabled>Xóa đã chọn (0)</button>
+        <details class="admin-demo-tools"><summary>Kiểm tra trạng thái</summary><label>Trạng thái
+          <select id="demo-state" class="admin-input">
+            <option value="normal">Bình thường</option>
+            <option value="loading">Loading</option>
+            <option value="empty">Empty</option>
+            <option value="error">Error</option>
+          </select></label></details>
+      </div>
+      <div id="table-content"></div>
+    </section>
+  </div>
+</div>

@@ -1,0 +1,45 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Báo cáo thử đồ ảo</h1>
+    <p class="admin-subtitle">Thống kê lượt thử trang phục, trang sức ảo theo phương thức và tỷ lệ xử lý thành công (phiên ẩn danh).</p>
+  </div>
+  <div class="flex items-center gap-2 flex-wrap">
+    <a class="admin-button" href="#/tryon-config">
+      <span class="material-symbols-outlined" aria-hidden="true">tune</span>
+      <span>Cấu hình thử đồ ảo</span>
+    </a>
+    <button type="button" class="admin-button" data-action="analytics-export">
+      <span class="material-symbols-outlined" aria-hidden="true">download</span>
+      <span>Xuất CSV</span>
+    </button>
+  </div>
+</div>
+
+<section class="admin-panel admin-toolbar">
+  <label class="admin-field">
+    <span>Nhóm</span>
+    <select id="analytics-kind" class="admin-input">
+      <option value="">Tất cả</option>
+      <option value="Trang phục">Trang phục</option>
+      <option value="Trang sức">Trang sức</option>
+    </select>
+  </label>
+  <label class="admin-field">
+    <span>Phương thức</span>
+    <select id="analytics-method" class="admin-input">
+      <option value="">Tất cả</option>
+      <option value="Upload Image">Upload Image</option>
+      <option value="Live Camera">Live Camera</option>
+    </select>
+  </label>
+  <label class="admin-field">
+    <span>Từ ngày</span>
+    <input id="analytics-from" type="date" class="admin-input">
+  </label>
+  <label class="admin-field">
+    <span>Đến ngày</span>
+    <input id="analytics-to" type="date" class="admin-input">
+  </label>
+</section>
+
+<div id="analytics-result" class="flex flex-col gap-5"></div>

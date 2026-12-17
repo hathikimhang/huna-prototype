@@ -1,4 +1,4 @@
-/* CMS Integration UI suite running against real local CMS-01 Admin Auth Server. */
+/* Bộ kiểm thử tích hợp giao diện CMS chạy trên máy chủ xác thực cục bộ CMS-01. */
 const {chromium}=require('../runtime.cjs').playwright;
 const {startAdminAuthContext,loginAdmin}=require('./auth-helper.cjs');
 const fs=require('fs'),assert=require('assert/strict');
@@ -33,7 +33,7 @@ const fs=require('fs'),assert=require('assert/strict');
    await p.evaluate(async()=>{const A=HunaAdmin,s=await A.service.snapshot();await A.service.remove('promotions',s.promotions.map(r=>r.id));});await go('promotions');await p.getByText('Chưa có mã giảm giá',{exact:true}).waitFor();await p.evaluate(()=>HunaAdmin.service.reset());
   });
   await test('Built Admin works under dist subdirectory and logs no runtime errors',async()=>{
-   await p.goto(base+'dist/pages/09-admin/index.html#/products');await p.locator('#list-search').waitFor();assert.equal(await p.locator('tbody tr').count(),6);assert.deepEqual(errors,[]);
+   await p.goto(base+'dist/pages/09-admin/index.html#/products');await p.locator('#list-search').waitFor();assert.equal(await p.locator('tbody tr').count(),14);assert.deepEqual(errors,[]);
   });
   await test('Latest Try-On and login screenshots at desktop/tablet/mobile',async()=>{
    for(const width of [1440,768,390]){await p.setViewportSize({width,height:1000});await go('tryon');await p.screenshot({path:'workspace/artifacts/cms-phase-01/tryon-'+width+'.png',fullPage:true});await go('login');await p.screenshot({path:'workspace/artifacts/cms-phase-01/login-'+width+'.png',fullPage:true});}

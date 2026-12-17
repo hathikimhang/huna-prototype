@@ -85,7 +85,7 @@
   justify-content:center;
   width:40px;
   height:40px;
-  border-radius:50%;
+  border-radius:var(--radius-default, 10px);
   color:inherit;
 }
 @media (max-width: 1199px) {
@@ -95,7 +95,7 @@
   position:relative;
   z-index:50;
 }
-/* Shared header sizes include the border; the logo keeps its native ratio. */
+/* Kích thước Header tính cả viền; logo giữ nguyên tỷ lệ ảnh gốc. */
 #site-header { --header-height:96px; --logo-height:68px; }
 #site-header > div {
   height:calc(var(--header-height) - 1px);
@@ -116,7 +116,274 @@
   object-fit:contain;
   transition:height .18s ease;
 }
-#site-header.huna-header-fixed { --header-height:80px; --logo-height:58px; }
+#site-header/* Dropdown địa chỉ hành chính Việt Nam có tìm kiếm tiếng Việt (chuẩn Design System HUNA 10px & Quicksand) */
+.huna-addr-combo {
+  position: relative;
+  width: 100%;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+}
+
+.huna-addr-native-select {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  pointer-events: none;
+}
+
+.huna-addr-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  background: var(--huna-background, #FAF6F2);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  color: var(--huna-on-background, #382C32);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.huna-addr-trigger:hover:not(:disabled) {
+  border-color: var(--huna-accent, #C68E9B);
+}
+
+.huna-addr-trigger:focus-visible,
+.huna-addr-combo.is-open .huna-addr-trigger {
+  outline: none;
+  border-color: var(--huna-primary, #965E6E);
+}
+
+.huna-addr-trigger.is-placeholder {
+  color: var(--huna-text-secondary, #6E6268);
+}
+
+.huna-addr-trigger.is-error {
+  border-color: #B3261E;
+}
+
+.huna-addr-trigger:disabled {
+  background: var(--huna-surface-subtle, #F6F0EC);
+  color: #9A8D93;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.huna-addr-trigger-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.huna-addr-chevron {
+  font-size: 20px;
+  color: var(--huna-text-secondary, #6E6268);
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.huna-addr-combo.is-open .huna-addr-chevron {
+  transform: rotate(180deg);
+}
+
+.huna-addr-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  background: var(--huna-surface, #FFFFFF);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  box-shadow: 0 12px 32px rgba(56, 44, 50, 0.14);
+  overflow: hidden;
+}
+
+.huna-addr-popover.is-flip-up {
+  top: auto;
+  bottom: calc(100% + 6px);
+}
+
+.huna-addr-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--huna-outline-variant, #E5DCE0);
+  background: var(--huna-background, #FAF6F2);
+}
+
+.huna-addr-search-wrap .material-symbols-outlined {
+  font-size: 18px;
+  color: var(--huna-text-secondary, #6E6268);
+  flex-shrink: 0;
+}
+
+.huna-addr-search {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--huna-on-background, #382C32);
+  outline: none;
+}
+
+.huna-addr-list {
+  max-height: min(260px, 42vh);
+  overflow-y: auto;
+  padding: 6px;
+}
+
+.huna-addr-option {
+  display: block;
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: var(--radius-default, 10px);
+  background: transparent;
+  color: var(--huna-on-background, #382C32);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+
+.huna-addr-option:hover,
+.huna-addr-option.is-active {
+  background: var(--huna-primary-soft, #F8EFF1);
+  color: var(--huna-primary-container, #7D4858);
+}
+
+.huna-addr-option.is-selected {
+  background: var(--huna-secondary-container, #F3E6E8);
+  color: var(--huna-primary-container, #7D4858);
+  font-weight: 600;
+}
+
+.huna-addr-empty {
+  padding: 16px 12px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--huna-text-secondary, #6E6268);
+}
+
+
+
+/* Chuẩn hóa kích thước và căn chỉnh Button hành động tại Danh sách yêu thích (180px × 40px, bo góc 10px) */
+.huna-wishlist-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-default, 10px);
+  border: 1px solid var(--huna-primary, #965E6E);
+  background: var(--huna-primary, #965E6E);
+  color: #FFFFFF;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.huna-wishlist-cta:hover:not(:disabled) {
+  background: var(--huna-primary-container, #7D4858);
+  border-color: var(--huna-primary-container, #7D4858);
+}
+
+.huna-wishlist-cta:focus-visible {
+  outline: 2px solid var(--huna-primary, #965E6E);
+  outline-offset: 2px;
+}
+
+.huna-wishlist-cta:disabled,
+.huna-wishlist-cta.is-out-of-stock {
+  background: var(--huna-surface-subtle, #F6F0EC);
+  border-color: var(--huna-outline-variant, #E5DCE0);
+  color: var(--huna-text-secondary, #6E6268);
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+/* Popup lựa chọn biến thể sản phẩm từ Danh sách yêu thích */
+.huna-variant-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(56, 44, 50, 0.45);
+}
+
+.huna-variant-modal {
+  position: relative;
+  width: min(100%, 460px);
+  background: var(--huna-surface, #FFFFFF);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  box-shadow: 0 20px 44px rgba(56, 44, 50, 0.22);
+  padding: 24px;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+  color: var(--huna-on-background, #382C32);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.huna-variant-option-btn {
+  min-width: 56px;
+  height: 38px;
+  padding: 6px 14px;
+  border-radius: var(--radius-default, 10px);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  background: var(--huna-background, #FAF6F2);
+  color: var(--huna-on-background, #382C32);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.huna-variant-option-btn:hover:not(:disabled) {
+  border-color: var(--huna-primary, #965E6E);
+}
+
+.huna-variant-option-btn.is-selected {
+  background: var(--huna-primary, #965E6E);
+  border-color: var(--huna-primary, #965E6E);
+  color: #FFFFFF;
+}
+
+.huna-variant-option-btn:disabled {
+  opacity: 0.45;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.huna-header-fixed { --header-height:80px; --logo-height:58px; }
 @media (min-width:1200px) {
   #site-header > div { padding-left:24px; padding-right:24px; }
   #primary-nav { gap:16px; flex-wrap:nowrap; }
@@ -128,11 +395,545 @@
   #header-actions { gap:0; }
 }
 @media (max-width:1199px) {
-  #site-header, #site-header.huna-header-fixed { --header-height:76px; --logo-height:52px; }
+  #site-header, #site-header/* Dropdown địa chỉ hành chính Việt Nam có tìm kiếm tiếng Việt (chuẩn Design System HUNA 10px & Quicksand) */
+.huna-addr-combo {
+  position: relative;
+  width: 100%;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+}
+
+.huna-addr-native-select {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  pointer-events: none;
+}
+
+.huna-addr-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  background: var(--huna-background, #FAF6F2);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  color: var(--huna-on-background, #382C32);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.huna-addr-trigger:hover:not(:disabled) {
+  border-color: var(--huna-accent, #C68E9B);
+}
+
+.huna-addr-trigger:focus-visible,
+.huna-addr-combo.is-open .huna-addr-trigger {
+  outline: none;
+  border-color: var(--huna-primary, #965E6E);
+}
+
+.huna-addr-trigger.is-placeholder {
+  color: var(--huna-text-secondary, #6E6268);
+}
+
+.huna-addr-trigger.is-error {
+  border-color: #B3261E;
+}
+
+.huna-addr-trigger:disabled {
+  background: var(--huna-surface-subtle, #F6F0EC);
+  color: #9A8D93;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.huna-addr-trigger-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.huna-addr-chevron {
+  font-size: 20px;
+  color: var(--huna-text-secondary, #6E6268);
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.huna-addr-combo.is-open .huna-addr-chevron {
+  transform: rotate(180deg);
+}
+
+.huna-addr-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  background: var(--huna-surface, #FFFFFF);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  box-shadow: 0 12px 32px rgba(56, 44, 50, 0.14);
+  overflow: hidden;
+}
+
+.huna-addr-popover.is-flip-up {
+  top: auto;
+  bottom: calc(100% + 6px);
+}
+
+.huna-addr-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--huna-outline-variant, #E5DCE0);
+  background: var(--huna-background, #FAF6F2);
+}
+
+.huna-addr-search-wrap .material-symbols-outlined {
+  font-size: 18px;
+  color: var(--huna-text-secondary, #6E6268);
+  flex-shrink: 0;
+}
+
+.huna-addr-search {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--huna-on-background, #382C32);
+  outline: none;
+}
+
+.huna-addr-list {
+  max-height: min(260px, 42vh);
+  overflow-y: auto;
+  padding: 6px;
+}
+
+.huna-addr-option {
+  display: block;
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: var(--radius-default, 10px);
+  background: transparent;
+  color: var(--huna-on-background, #382C32);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+
+.huna-addr-option:hover,
+.huna-addr-option.is-active {
+  background: var(--huna-primary-soft, #F8EFF1);
+  color: var(--huna-primary-container, #7D4858);
+}
+
+.huna-addr-option.is-selected {
+  background: var(--huna-secondary-container, #F3E6E8);
+  color: var(--huna-primary-container, #7D4858);
+  font-weight: 600;
+}
+
+.huna-addr-empty {
+  padding: 16px 12px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--huna-text-secondary, #6E6268);
+}
+
+
+
+/* Chuẩn hóa kích thước và căn chỉnh Button hành động tại Danh sách yêu thích (180px × 40px, bo góc 10px) */
+.huna-wishlist-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-default, 10px);
+  border: 1px solid var(--huna-primary, #965E6E);
+  background: var(--huna-primary, #965E6E);
+  color: #FFFFFF;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.huna-wishlist-cta:hover:not(:disabled) {
+  background: var(--huna-primary-container, #7D4858);
+  border-color: var(--huna-primary-container, #7D4858);
+}
+
+.huna-wishlist-cta:focus-visible {
+  outline: 2px solid var(--huna-primary, #965E6E);
+  outline-offset: 2px;
+}
+
+.huna-wishlist-cta:disabled,
+.huna-wishlist-cta.is-out-of-stock {
+  background: var(--huna-surface-subtle, #F6F0EC);
+  border-color: var(--huna-outline-variant, #E5DCE0);
+  color: var(--huna-text-secondary, #6E6268);
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+/* Popup lựa chọn biến thể sản phẩm từ Danh sách yêu thích */
+.huna-variant-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(56, 44, 50, 0.45);
+}
+
+.huna-variant-modal {
+  position: relative;
+  width: min(100%, 460px);
+  background: var(--huna-surface, #FFFFFF);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  box-shadow: 0 20px 44px rgba(56, 44, 50, 0.22);
+  padding: 24px;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+  color: var(--huna-on-background, #382C32);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.huna-variant-option-btn {
+  min-width: 56px;
+  height: 38px;
+  padding: 6px 14px;
+  border-radius: var(--radius-default, 10px);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  background: var(--huna-background, #FAF6F2);
+  color: var(--huna-on-background, #382C32);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.huna-variant-option-btn:hover:not(:disabled) {
+  border-color: var(--huna-primary, #965E6E);
+}
+
+.huna-variant-option-btn.is-selected {
+  background: var(--huna-primary, #965E6E);
+  border-color: var(--huna-primary, #965E6E);
+  color: #FFFFFF;
+}
+
+.huna-variant-option-btn:disabled {
+  opacity: 0.45;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.huna-header-fixed { --header-height:76px; --logo-height:52px; }
   #site-header > div { gap:8px; }
 }
 @media (max-width:639px) {
-  #site-header, #site-header.huna-header-fixed { --logo-height:48px; }
+  #site-header, #site-header/* Dropdown địa chỉ hành chính Việt Nam có tìm kiếm tiếng Việt (chuẩn Design System HUNA 10px & Quicksand) */
+.huna-addr-combo {
+  position: relative;
+  width: 100%;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+}
+
+.huna-addr-native-select {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  pointer-events: none;
+}
+
+.huna-addr-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  background: var(--huna-background, #FAF6F2);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  color: var(--huna-on-background, #382C32);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.huna-addr-trigger:hover:not(:disabled) {
+  border-color: var(--huna-accent, #C68E9B);
+}
+
+.huna-addr-trigger:focus-visible,
+.huna-addr-combo.is-open .huna-addr-trigger {
+  outline: none;
+  border-color: var(--huna-primary, #965E6E);
+}
+
+.huna-addr-trigger.is-placeholder {
+  color: var(--huna-text-secondary, #6E6268);
+}
+
+.huna-addr-trigger.is-error {
+  border-color: #B3261E;
+}
+
+.huna-addr-trigger:disabled {
+  background: var(--huna-surface-subtle, #F6F0EC);
+  color: #9A8D93;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.huna-addr-trigger-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.huna-addr-chevron {
+  font-size: 20px;
+  color: var(--huna-text-secondary, #6E6268);
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.huna-addr-combo.is-open .huna-addr-chevron {
+  transform: rotate(180deg);
+}
+
+.huna-addr-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  background: var(--huna-surface, #FFFFFF);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  box-shadow: 0 12px 32px rgba(56, 44, 50, 0.14);
+  overflow: hidden;
+}
+
+.huna-addr-popover.is-flip-up {
+  top: auto;
+  bottom: calc(100% + 6px);
+}
+
+.huna-addr-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--huna-outline-variant, #E5DCE0);
+  background: var(--huna-background, #FAF6F2);
+}
+
+.huna-addr-search-wrap .material-symbols-outlined {
+  font-size: 18px;
+  color: var(--huna-text-secondary, #6E6268);
+  flex-shrink: 0;
+}
+
+.huna-addr-search {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--huna-on-background, #382C32);
+  outline: none;
+}
+
+.huna-addr-list {
+  max-height: min(260px, 42vh);
+  overflow-y: auto;
+  padding: 6px;
+}
+
+.huna-addr-option {
+  display: block;
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: var(--radius-default, 10px);
+  background: transparent;
+  color: var(--huna-on-background, #382C32);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+
+.huna-addr-option:hover,
+.huna-addr-option.is-active {
+  background: var(--huna-primary-soft, #F8EFF1);
+  color: var(--huna-primary-container, #7D4858);
+}
+
+.huna-addr-option.is-selected {
+  background: var(--huna-secondary-container, #F3E6E8);
+  color: var(--huna-primary-container, #7D4858);
+  font-weight: 600;
+}
+
+.huna-addr-empty {
+  padding: 16px 12px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--huna-text-secondary, #6E6268);
+}
+
+
+
+/* Chuẩn hóa kích thước và căn chỉnh Button hành động tại Danh sách yêu thích (180px × 40px, bo góc 10px) */
+.huna-wishlist-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-default, 10px);
+  border: 1px solid var(--huna-primary, #965E6E);
+  background: var(--huna-primary, #965E6E);
+  color: #FFFFFF;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.huna-wishlist-cta:hover:not(:disabled) {
+  background: var(--huna-primary-container, #7D4858);
+  border-color: var(--huna-primary-container, #7D4858);
+}
+
+.huna-wishlist-cta:focus-visible {
+  outline: 2px solid var(--huna-primary, #965E6E);
+  outline-offset: 2px;
+}
+
+.huna-wishlist-cta:disabled,
+.huna-wishlist-cta.is-out-of-stock {
+  background: var(--huna-surface-subtle, #F6F0EC);
+  border-color: var(--huna-outline-variant, #E5DCE0);
+  color: var(--huna-text-secondary, #6E6268);
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+/* Popup lựa chọn biến thể sản phẩm từ Danh sách yêu thích */
+.huna-variant-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(56, 44, 50, 0.45);
+}
+
+.huna-variant-modal {
+  position: relative;
+  width: min(100%, 460px);
+  background: var(--huna-surface, #FFFFFF);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  box-shadow: 0 20px 44px rgba(56, 44, 50, 0.22);
+  padding: 24px;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+  color: var(--huna-on-background, #382C32);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.huna-variant-option-btn {
+  min-width: 56px;
+  height: 38px;
+  padding: 6px 14px;
+  border-radius: var(--radius-default, 10px);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  background: var(--huna-background, #FAF6F2);
+  color: var(--huna-on-background, #382C32);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.huna-variant-option-btn:hover:not(:disabled) {
+  border-color: var(--huna-primary, #965E6E);
+}
+
+.huna-variant-option-btn.is-selected {
+  background: var(--huna-primary, #965E6E);
+  border-color: var(--huna-primary, #965E6E);
+  color: #FFFFFF;
+}
+
+.huna-variant-option-btn:disabled {
+  opacity: 0.45;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.huna-header-fixed { --logo-height:48px; }
   #site-header > div { padding-left:12px; padding-right:12px; gap:4px; }
   #header-actions { gap:0; }
   #header-actions > a, #header-actions > button { width:32px; }
@@ -268,7 +1069,7 @@
   display:inline;
   margin:0;
 }
-/* Payment result page follows the Huna order confirmation card system. */
+/* Trang kết quả thanh toán tuân theo hệ thống thẻ xác nhận đơn hàng Huna. */
 .payment-result-main {
   width:min(100% - 32px,860px);
   margin:0 auto;
@@ -286,7 +1087,7 @@
   padding:36px 28px;
   background:#fff;
   border:1px solid #e7dfe0;
-  border-radius:16px;
+  border-radius:var(--radius-default, 10px);
   box-shadow:0 8px 28px #332b2c0a;
   text-align:center
 }
@@ -320,7 +1121,7 @@
   padding:8px 20px;
   background:#faf7f6;
   border:1px solid #eee7e5;
-  border-radius:12px;
+  border-radius:var(--radius-default, 10px);
   text-align:left
 }
 .payment-order-summary>div {
@@ -346,7 +1147,7 @@
 .payment-provider-logo {
   min-width:72px;
   padding:7px 12px;
-  border-radius:8px;
+  border-radius:var(--radius-default, 10px);
   background:#a50064;
   color:#fff!important;
   text-align:center!important;
@@ -369,7 +1170,7 @@
   justify-content:center;
   min-height:44px;
   padding:10px 20px;
-  border-radius:999px;
+  border-radius:var(--radius-default, 10px);
   font-size:14px;
   font-weight:600;
   text-decoration:none!important;
@@ -405,7 +1206,7 @@
   gap:12px;
   padding:16px 20px;
   background:#f7f3f1;
-  border-radius:12px
+  border-radius:var(--radius-default, 10px)
 }
 .huna-hero-track {
   position:absolute;
@@ -633,7 +1434,7 @@
   min-height:0;
 }
 
-/* Homepage product actions stay visible while the pointer is inside the card. */
+/* Giữ vùng thao tác trên Product Card trang chủ hiển thị khi con trỏ nằm trong thẻ. */
 #product-slider-track article > div:first-child > div[class*="self-end"] {
   opacity: 0;
   visibility: hidden;
@@ -656,7 +1457,7 @@
 }
 
 
-/* Guest account control matches the neighboring header symbols without a button disc. */
+/* Nút tài khoản khách đồng bộ với các icon Header kế cận, không dùng nền tròn bao ngoài. */
 #header-account-btn.huna-account-guest {
   background: transparent !important;
   border: 0 !important;
@@ -666,7 +1467,7 @@
 #header-account-btn.huna-account-guest:hover {
   background: transparent !important;
 }
-/* Shared glyph metrics and alignment for every global header action icon. */
+/* Kích thước và căn chỉnh đồng nhất cho mọi icon chức năng trên Header toàn trang. */
 #header-actions {
   align-items: center;
   gap: 8px;
@@ -713,7 +1514,7 @@
   box-shadow: none !important;
 }
 
-/* This final declaration wins over legacy header glyph sizing above. */
+/* Khai báo cuối này ghi đè kích thước icon Header cũ ở phía trên. */
 #header-actions .material-symbols-outlined,
 #header-actions .material-symbols-rounded,
 #header-actions .material-symbols-sharp,
@@ -727,7 +1528,7 @@
   font-variation-settings: "FILL" 0, "wght" 300;
 }
 
-/* Two identical groups keep the announcement continuous at the loop boundary. */
+/* Hai nhóm nội dung giống nhau giúp dải thông báo chạy vòng lặp liên tục không gián đoạn. */
 #announcement-bar.huna-announcement { overflow:hidden; }
 #announcement-bar .huna-announcement-window { max-width:none; justify-content:flex-start; overflow:hidden; }
 #announcement-bar .huna-announcement-track { display:flex; flex:none; width:max-content; margin:0; white-space:nowrap; animation:huna-announcement-scroll 100s linear infinite; }
@@ -738,4 +1539,269 @@
   #announcement-bar .huna-announcement-track { animation:none; }
   #announcement-bar .huna-announcement-window { overflow-x:auto; scrollbar-width:none; }
   .huna-announcement-group[aria-hidden="true"] { display:none; }
+}
+
+/* Dropdown địa chỉ hành chính Việt Nam có tìm kiếm tiếng Việt (chuẩn Design System HUNA 10px & Quicksand) */
+.huna-addr-combo {
+  position: relative;
+  width: 100%;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+}
+
+.huna-addr-native-select {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  pointer-events: none;
+}
+
+.huna-addr-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  background: var(--huna-background, #FAF6F2);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  color: var(--huna-on-background, #382C32);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.huna-addr-trigger:hover:not(:disabled) {
+  border-color: var(--huna-accent, #C68E9B);
+}
+
+.huna-addr-trigger:focus-visible,
+.huna-addr-combo.is-open .huna-addr-trigger {
+  outline: none;
+  border-color: var(--huna-primary, #965E6E);
+}
+
+.huna-addr-trigger.is-placeholder {
+  color: var(--huna-text-secondary, #6E6268);
+}
+
+.huna-addr-trigger.is-error {
+  border-color: #B3261E;
+}
+
+.huna-addr-trigger:disabled {
+  background: var(--huna-surface-subtle, #F6F0EC);
+  color: #9A8D93;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.huna-addr-trigger-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.huna-addr-chevron {
+  font-size: 20px;
+  color: var(--huna-text-secondary, #6E6268);
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.huna-addr-combo.is-open .huna-addr-chevron {
+  transform: rotate(180deg);
+}
+
+.huna-addr-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  background: var(--huna-surface, #FFFFFF);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  box-shadow: 0 12px 32px rgba(56, 44, 50, 0.14);
+  overflow: hidden;
+}
+
+.huna-addr-popover.is-flip-up {
+  top: auto;
+  bottom: calc(100% + 6px);
+}
+
+.huna-addr-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--huna-outline-variant, #E5DCE0);
+  background: var(--huna-background, #FAF6F2);
+}
+
+.huna-addr-search-wrap .material-symbols-outlined {
+  font-size: 18px;
+  color: var(--huna-text-secondary, #6E6268);
+  flex-shrink: 0;
+}
+
+.huna-addr-search {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--huna-on-background, #382C32);
+  outline: none;
+}
+
+.huna-addr-list {
+  max-height: min(260px, 42vh);
+  overflow-y: auto;
+  padding: 6px;
+}
+
+.huna-addr-option {
+  display: block;
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: var(--radius-default, 10px);
+  background: transparent;
+  color: var(--huna-on-background, #382C32);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+
+.huna-addr-option:hover,
+.huna-addr-option.is-active {
+  background: var(--huna-primary-soft, #F8EFF1);
+  color: var(--huna-primary-container, #7D4858);
+}
+
+.huna-addr-option.is-selected {
+  background: var(--huna-secondary-container, #F3E6E8);
+  color: var(--huna-primary-container, #7D4858);
+  font-weight: 600;
+}
+
+.huna-addr-empty {
+  padding: 16px 12px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--huna-text-secondary, #6E6268);
+}
+
+/* Chuẩn hóa kích thước và căn chỉnh Button hành động tại Danh sách yêu thích (180px × 40px, bo góc 10px) */
+.huna-wishlist-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-default, 10px);
+  border: 1px solid var(--huna-primary, #965E6E);
+  background: var(--huna-primary, #965E6E);
+  color: #FFFFFF;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.huna-wishlist-cta:hover:not(:disabled) {
+  background: var(--huna-primary-container, #7D4858);
+  border-color: var(--huna-primary-container, #7D4858);
+}
+
+.huna-wishlist-cta:focus-visible {
+  outline: 2px solid var(--huna-primary, #965E6E);
+  outline-offset: 2px;
+}
+
+.huna-wishlist-cta:disabled,
+.huna-wishlist-cta.is-out-of-stock {
+  background: var(--huna-surface-subtle, #F6F0EC);
+  border-color: var(--huna-outline-variant, #E5DCE0);
+  color: var(--huna-text-secondary, #6E6268);
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+/* Popup lựa chọn biến thể sản phẩm từ Danh sách yêu thích */
+.huna-variant-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(56, 44, 50, 0.45);
+}
+
+.huna-variant-modal {
+  position: relative;
+  width: min(100%, 460px);
+  background: var(--huna-surface, #FFFFFF);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  border-radius: var(--radius-default, 10px);
+  box-shadow: 0 20px 44px rgba(56, 44, 50, 0.22);
+  padding: 24px;
+  font-family: var(--huna-font-sans, 'Quicksand', sans-serif);
+  color: var(--huna-on-background, #382C32);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.huna-variant-option-btn {
+  min-width: 56px;
+  height: 38px;
+  padding: 6px 14px;
+  border-radius: var(--radius-default, 10px);
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  background: var(--huna-background, #FAF6F2);
+  color: var(--huna-on-background, #382C32);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.huna-variant-option-btn:hover:not(:disabled) {
+  border-color: var(--huna-primary, #965E6E);
+}
+
+.huna-variant-option-btn.is-selected {
+  background: var(--huna-primary, #965E6E);
+  border-color: var(--huna-primary, #965E6E);
+  color: #FFFFFF;
+}
+
+.huna-variant-option-btn:disabled {
+  opacity: 0.45;
+  text-decoration: line-through;
+  cursor: not-allowed;
 }

@@ -30,7 +30,7 @@ class MappingTest(unittest.TestCase):
     self.assertIn('object-fit:cover;width:240px',new) if p.suffix=='.html' else None
    self.assertIn('../assets/images/',(root/'assets/js/core.js').read_text());self.assertIn('../images/',(root/'assets/css/image.css').read_text())
    stable={p:p.read_bytes() for p in before};call('audit');self.assertEqual(json.loads((root/'IMAGE_MAPPING.json').read_text())['assets'][0]['image_id'],a['image_id']);call('apply','--replacements',str(manifest),'--write');self.assertTrue(all(p.read_bytes()==s for p,s in stable.items()))
-   # Non-image HTML and invalid image data must not reach runtime source.
+   # Dữ liệu HTML giả mạo ảnh và tệp ảnh không hợp lệ không được phép đi vào mã nguồn runtime.
    bad=root/'not-an-image.png';bad.write_text('<html>Google sign-in</html>');manifest.write_text(json.dumps({a['image_id']:str(bad)}));self.assertNotEqual(call('apply','--replacements',str(manifest),'--write',check=False).returncode,0)
    bad.write_bytes(b'\x89PNG\r\n\x1a\ncorrupt');self.assertNotEqual(call('apply','--replacements',str(manifest),'--write',check=False).returncode,0)
    self.assertTrue(all(p.read_bytes()==s for p,s in stable.items()))

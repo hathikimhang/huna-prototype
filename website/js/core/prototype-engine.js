@@ -6,14 +6,49 @@
   const STORAGE_KEY = 'huna_proto_state_v1';
 
   const CATALOG = [
-    { id: 'p1', group: 'apparel', category: 'Váy lụa • Trang phục', name: 'Đầm Lụa Midi Cổ Đổ', price: '2.950.000₫', priceNum: 2950000, image: '/assets/images/products/clothing/linen-clothing-pexels-7789137.webp', variant: 'Kem Ngà / S', tryon: true, inStock: true },
-    { id: 'p2', group: 'jewelry', category: 'Vòng tay • Trang sức', name: 'Vòng Tay Kim Cương Mảnh', price: '4.250.000₫', priceNum: 4250000, image: '/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp', variant: 'Vàng 18K / 16cm', tryon: true, inStock: true },
-    { id: 'p3', group: 'apparel', category: 'Áo khoác • Trang phục', name: 'Áo Blazer Linen Cát', price: '3.250.000₫', priceNum: 3250000, image: '/assets/images/products/clothing/woman-blazer-pexels-4816596.webp', variant: 'Be Cát / M', tryon: true, inStock: true },
-    { id: 'p4', group: 'jewelry', category: 'Khuyên tai • Trang sức', name: 'Khuyên Tai Ngọc Trai Lumina', price: '1.850.000₫', priceNum: 1850000, image: '/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp', variant: 'Vàng Hồng 18K', tryon: true, inStock: true },
-    { id: 'p5', group: 'apparel', category: 'Áo len • Trang phục', name: 'Áo Len Cashmere Cổ Tròn', price: '2.450.000₫', priceNum: 2450000, image: '/assets/images/products/clothing/linen-clothing-pexels-22441297.webp', variant: 'Yến Mạch / M', tryon: true, inStock: true },
-    { id: 'p6', group: 'jewelry', category: 'Nhẫn • Trang sức', name: 'Nhẫn Vàng 18K Dáng Mảnh', price: '2.150.000₫', priceNum: 2150000, image: '/assets/images/products/jewelry/diamond-ring-pexels-10976653.webp', variant: 'Vàng 18K / Size 6', tryon: true, inStock: true },
-    { id: 'p7', group: 'jewelry', category: 'Dây chuyền • Trang sức', name: 'Dây Chuyền Mặt Tối Giản', price: '2.650.000₫', priceNum: 2650000, image: '/assets/images/products/jewelry/gold-necklace-pexels-4889719.webp', variant: 'Vàng 18K / 45cm', tryon: true, inStock: true },
-    { id: 'p8', group: 'apparel', category: 'Áo sơ mi • Trang phục', name: 'Áo Sơ Mi Linen Trắng', price: '1.750.000₫', priceNum: 1750000, image: '/assets/images/products/clothing/linen-clothing-pexels-22441297.webp', variant: 'Trắng Ngà / M', tryon: true, inStock: true }
+    {
+      id: 'p1', group: 'apparel', category: 'Váy lụa • Trang phục', name: 'Đầm Lụa Midi Cổ Đổ', price: '2.950.000₫', priceNum: 2950000, image: '/assets/images/products/clothing/linen-clothing-pexels-7789137.webp', variant: 'Kem Ngà / S', tryon: true, inStock: true, stock: 18,
+      attributes: [{ key: 'color', label: 'Màu sắc', values: ['Kem Ngà', 'Hồng Phấn'] }, { key: 'size', label: 'Kích cỡ', values: ['S', 'M', 'L'] }],
+      variants: [
+        { color: 'Kem Ngà', size: 'S', stock: 5 }, { color: 'Kem Ngà', size: 'M', stock: 6 }, { color: 'Kem Ngà', size: 'L', stock: 2 },
+        { color: 'Hồng Phấn', size: 'S', stock: 3 }, { color: 'Hồng Phấn', size: 'M', stock: 2 }, { color: 'Hồng Phấn', size: 'L', stock: 0 }
+      ]
+    },
+    {
+      id: 'p2', group: 'jewelry', category: 'Vòng tay • Trang sức', name: 'Vòng Tay Kim Cương Mảnh', price: '4.250.000₫', priceNum: 4250000, image: '/assets/images/products/jewelry/gold-bracelet-pexels-34399115.webp', variant: 'Vàng 18K / 16cm', tryon: true, inStock: true, stock: 10,
+      attributes: [{ key: 'size', label: 'Chu vi cổ tay', values: ['15cm', '16cm', '17cm'] }],
+      variants: [{ size: '15cm', stock: 3 }, { size: '16cm', stock: 5 }, { size: '17cm', stock: 2 }]
+    },
+    {
+      id: 'p3', group: 'apparel', category: 'Áo khoác • Trang phục', name: 'Áo Blazer Linen Cát', price: '3.250.000₫', priceNum: 3250000, image: '/assets/images/products/clothing/woman-blazer-pexels-4816596.webp', variant: 'Be Cát / M', tryon: true, inStock: true, stock: 14,
+      attributes: [{ key: 'color', label: 'Màu sắc', values: ['Be Cát', 'Trắng Ngà', 'Đen Than'] }, { key: 'size', label: 'Kích cỡ', values: ['XS', 'S', 'M', 'L'] }],
+      variants: [
+        { color: 'Be Cát', size: 'XS', stock: 2 }, { color: 'Be Cát', size: 'S', stock: 4 }, { color: 'Be Cát', size: 'M', stock: 5 }, { color: 'Be Cát', size: 'L', stock: 3 },
+        { color: 'Trắng Ngà', size: 'S', stock: 3 }, { color: 'Trắng Ngà', size: 'M', stock: 4 },
+        { color: 'Đen Than', size: 'M', stock: 2 }, { color: 'Đen Than', size: 'L', stock: 1 }
+      ]
+    },
+    { id: 'p4', group: 'jewelry', category: 'Khuyên tai • Trang sức', name: 'Khuyên Tai Ngọc Trai Lumina', price: '1.850.000₫', priceNum: 1850000, image: '/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp', variant: 'Vàng Hồng 18K', tryon: true, inStock: true, stock: 12, variants: [] },
+    {
+      id: 'p5', group: 'apparel', category: 'Áo len • Trang phục', name: 'Áo Len Cashmere Cổ Tròn', price: '2.450.000₫', priceNum: 2450000, image: '/assets/images/products/clothing/linen-clothing-pexels-22441297.webp', variant: 'Yến Mạch / M', tryon: true, inStock: true, stock: 9,
+      attributes: [{ key: 'color', label: 'Màu sắc', values: ['Yến Mạch', 'Kem Sữa'] }, { key: 'size', label: 'Kích cỡ', values: ['S', 'M', 'L'] }],
+      variants: [{ color: 'Yến Mạch', size: 'S', stock: 2 }, { color: 'Yến Mạch', size: 'M', stock: 4 }, { color: 'Kem Sữa', size: 'M', stock: 3 }]
+    },
+    {
+      id: 'p6', group: 'jewelry', category: 'Nhẫn • Trang sức', name: 'Nhẫn Vàng 18K Dáng Mảnh', price: '2.150.000₫', priceNum: 2150000, image: '/assets/images/products/jewelry/diamond-ring-pexels-10976653.webp', variant: 'Vàng 18K / Size 6', tryon: true, inStock: true, stock: 8,
+      attributes: [{ key: 'size', label: 'Cỡ nhẫn', values: ['Size 5', 'Size 6', 'Size 7'] }],
+      variants: [{ size: 'Size 5', stock: 2 }, { size: 'Size 6', stock: 4 }, { size: 'Size 7', stock: 2 }]
+    },
+    {
+      id: 'p7', group: 'jewelry', category: 'Dây chuyền • Trang sức', name: 'Dây Chuyền Mặt Tối Giản', price: '2.650.000₫', priceNum: 2650000, image: '/assets/images/products/jewelry/gold-necklace-pexels-4889719.webp', variant: 'Vàng 18K / 45cm', tryon: true, inStock: true, stock: 7,
+      attributes: [{ key: 'size', label: 'Độ dài dây', values: ['40cm', '45cm'] }],
+      variants: [{ size: '40cm', stock: 3 }, { size: '45cm', stock: 4 }]
+    },
+    {
+      id: 'p8', group: 'apparel', category: 'Áo sơ mi • Trang phục', name: 'Áo Sơ Mi Linen Trắng', price: '1.750.000₫', priceNum: 1750000, image: '/assets/images/products/clothing/linen-clothing-pexels-22441297.webp', variant: 'Trắng Ngà / M', tryon: true, inStock: true, stock: 11,
+      attributes: [{ key: 'size', label: 'Kích cỡ', values: ['S', 'M', 'L'] }],
+      variants: [{ size: 'S', stock: 3 }, { size: 'M', stock: 5 }, { size: 'L', stock: 3 }]
+    }
   ];
 
   const DEFAULT_STATE = {
@@ -52,7 +87,7 @@
 
   function saveState(st) {
     try {
-      // Persist mock identity only; entered personal details stay in this tab's memory.
+      // Chỉ lưu thông tin định danh mẫu; dữ liệu cá nhân nhập vào chỉ tồn tại trong bộ nhớ của tab hiện tại.
       const safe = structuredClone(st);
       const auth = window.HunaAuth?.current?.();
       safe.user = auth ? { loggedIn: true, userId: auth.userId, name: auth.name, email: auth.email, phone: auth.phone } : { loggedIn: false, userId: null, name: '', email: '', phone: '' };
@@ -78,7 +113,7 @@
     return Number(num || 0).toLocaleString('vi-VN') + '₫';
   }
 
-  // Toast System
+  // Hệ thống thông báo nổi (Toast)
   function ensureToastContainer() {
     let c = document.getElementById('huna-toast-container');
     if (!c) {
@@ -105,7 +140,7 @@
     }, 2800);
   }
 
-  // Confirmation Modal
+  // Hộp thoại xác nhận hành động
   function showConfirm(title, message, onConfirm, confirmLabel) {
     const existing = document.getElementById('huna-confirm-modal');
     if (existing) existing.remove();
@@ -116,14 +151,14 @@
       <div class="w-full max-w-md bg-light-background border border-light-outline-variant/50 rounded-2xl shadow-xl p-6 flex flex-col gap-4 huna-animate-modal" role="dialog" aria-modal="true">
         <div class="flex items-start justify-between gap-3">
           <h3 class="font-headline text-title-lg font-semibold text-light-on-surface">${title}</h3>
-          <button type="button" data-huna-cancel class="w-8 h-8 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <button type="button" data-huna-cancel class="w-8 h-8 rounded-md inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
             <span class="material-symbols-outlined text-title-md">close</span>
           </button>
         </div>
         <p class="font-body text-body-md text-light-on-surface-variant">${message}</p>
         <div class="flex items-center justify-end gap-3 pt-2">
-          <button type="button" data-huna-cancel class="px-5 py-2.5 rounded-full border border-light-outline-variant text-light-on-surface font-body text-label-lg font-medium hover:bg-light-surface-container-low">Hủy</button>
-          <button type="button" data-huna-ok class="px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg font-semibold hover:bg-light-primary-container">${confirmLabel || 'Xác nhận'}</button>
+          <button type="button" data-huna-cancel class="px-5 py-2.5 rounded-md border border-light-outline-variant text-light-on-surface font-body text-label-lg font-medium hover:bg-light-surface-container-low">Hủy</button>
+          <button type="button" data-huna-ok class="px-5 py-2.5 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg font-semibold hover:bg-light-primary-container">${confirmLabel || 'Xác nhận'}</button>
         </div>
       </div>
     `;
@@ -138,7 +173,7 @@
     document.body.appendChild(modal);
   }
 
-  // Sync Badges
+  // Đồng bộ số lượng trên các badge
   function syncBadges() {
     const totalQty = (state.cart || []).reduce((sum, item) => sum + (item.qty || 1), 0);
     const wishCount = (state.wishlist || []).length;
@@ -162,7 +197,7 @@
     }
   }
 
-  // Close all overlays cleanly
+  // Đóng gọn toàn bộ lớp phủ đang mở
   function closeAllOverlays(except) {
     if (except !== 'search') {
       const sp = document.getElementById('huna-global-search-panel');
@@ -177,9 +212,9 @@
     }
   }
 
-  // Global Expandable Header Search
+  // Khung tìm kiếm mở rộng trên Header toàn trang
   function toggleHeaderSearch() {
-    // If page already has its own dedicated search panel (like header-search-* screens), let it work
+    // Nếu trang đã có khung tìm kiếm riêng (như các màn hình header-search-*), ưu tiên giữ cơ chế sẵn có
     const nativePanel = document.getElementById('search-panel') || document.getElementById('header-search-panel');
     if (nativePanel && !nativePanel.id.startsWith('huna-global')) {
       nativePanel.classList.toggle('hidden');
@@ -202,14 +237,14 @@
             <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant">search</span>
             <input id="huna-search-input" type="text" placeholder="Tìm kiếm trang phục, trang sức, bộ sưu tập..." class="flex-1 bg-transparent font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:outline-none">
             <button type="button" id="huna-search-clear" class="hidden text-body-sm font-body text-light-on-surface-variant hover:text-light-primary px-2">Xóa</button>
-            <button type="button" id="huna-search-close" aria-label="Đóng tìm kiếm" class="w-9 h-9 rounded-full inline-flex items-center justify-center hover:bg-light-surface-container-low text-light-on-surface">
+            <button type="button" id="huna-search-close" aria-label="Đóng tìm kiếm" class="w-9 h-9 rounded-md inline-flex items-center justify-center hover:bg-light-surface-container-low text-light-on-surface">
               <span class="material-symbols-outlined">close</span>
             </button>
           </div>
           <div id="huna-search-suggestions" class="flex flex-wrap items-center gap-2">
             <span class="font-body text-body-sm text-light-on-surface-variant mr-1">Gợi ý:</span>
             ${['Đầm lụa', 'Blazer Linen', 'Vàng 18K', 'Ngọc trai', 'Nhẫn'].map(k =>
-              `<button type="button" data-huna-kw="${k}" class="px-3.5 py-1.5 rounded-full bg-light-surface-container-low hover:bg-light-secondary-container text-light-on-surface font-body text-body-sm">${k}</button>`
+              `<button type="button" data-huna-kw="${k}" class="px-3.5 py-1.5 rounded-md bg-light-surface-container-low hover:bg-light-secondary-container text-light-on-surface font-body text-body-sm">${k}</button>`
             ).join('')}
           </div>
           <div id="huna-search-results" class="hidden"></div>
@@ -249,7 +284,7 @@
               <div class="py-8 text-center flex flex-col items-center gap-2">
                 <span class="material-symbols-outlined text-display-sm text-light-on-surface-variant">search_off</span>
                 <p class="font-body text-body-md text-light-on-surface">Không tìm thấy sản phẩm phù hợp với "${trimmed}"</p>
-                <a href="../../pages/02-product-catalog/search-results-empty.html?q=${encodeURIComponent(trimmed)}" class="mt-2 px-5 py-2 rounded-full border border-light-outline-variant font-body text-label-md hover:bg-light-surface-container-low">Xem trang tìm kiếm</a>
+                <a href="../../pages/02-product-catalog/search-results-empty.html?q=${encodeURIComponent(trimmed)}" class="mt-2 px-5 py-2 rounded-md border border-light-outline-variant font-body text-label-md hover:bg-light-surface-container-low">Xem trang tìm kiếm</a>
               </div>`;
             return;
           }
@@ -302,7 +337,7 @@
     }
   }
 
-  // Global Account Dropdown
+  // Menu thả xuống Tài khoản dùng chung toàn trang
   function toggleAccountDropdown(anchorBtn) {
     let dd = document.getElementById('huna-global-account-dropdown');
     if (dd) {
@@ -378,7 +413,7 @@
     });
   }
 
-  // Global Mini Cart Drawer
+  // Ngăn kéo giỏ hàng nhanh (Mini Cart Drawer) toàn trang
   function openMiniCart() {
     let drawer = document.getElementById('huna-global-mini-cart');
     if (!drawer) {
@@ -421,7 +456,7 @@
         <aside class="w-full max-w-md h-full bg-light-background shadow-2xl flex flex-col huna-animate-drawer" role="dialog" aria-label="Giỏ hàng nhanh">
           <div class="flex items-center justify-between px-6 py-5 border-b border-light-outline-variant/40">
             <h2 class="font-headline text-title-lg font-semibold text-light-on-surface">Giỏ hàng (${totalQty})</h2>
-            <button type="button" data-huna-close-cart aria-label="Đóng giỏ hàng" class="w-9 h-9 rounded-full inline-flex items-center justify-center hover:bg-light-surface-container-low text-light-on-surface">
+            <button type="button" data-huna-close-cart aria-label="Đóng giỏ hàng" class="w-9 h-9 rounded-md inline-flex items-center justify-center hover:bg-light-surface-container-low text-light-on-surface">
               <span class="material-symbols-outlined">close</span>
             </button>
           </div>
@@ -431,7 +466,7 @@
                 <span class="material-symbols-outlined text-display-md text-light-on-surface-variant/60">shopping_bag</span>
                 <p class="font-headline text-title-md text-light-on-surface">Giỏ hàng đang trống</p>
                 <p class="font-body text-body-sm text-light-on-surface-variant max-w-xs">Hãy khám phá các thiết kế trang phục và trang sức tinh xảo từ Huna.</p>
-                <a href="../../pages/02-product-catalog/clothing-list.html" class="mt-2 px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg font-semibold hover:bg-light-primary-container">Khám phá ngay</a>
+                <a href="../../pages/02-product-catalog/clothing-list.html" class="mt-2 px-6 py-2.5 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg font-semibold hover:bg-light-primary-container">Khám phá ngay</a>
               </div>
             ` : state.cart.map((item, idx) => `
               <div class="flex gap-3.5 pb-4 border-b border-light-outline-variant/30">
@@ -449,7 +484,7 @@
                     </button>
                   </div>
                   <div class="flex items-center justify-between pt-2">
-                    <div class="inline-flex items-center border border-light-outline-variant rounded-full">
+                    <div class="inline-flex items-center border border-light-outline-variant rounded-md">
                       <button type="button" data-huna-qty-dec="${idx}" class="w-7 h-7 inline-flex items-center justify-center text-light-on-surface hover:text-light-primary">−</button>
                       <span class="px-2.5 font-body text-body-sm tabular-nums">${item.qty}</span>
                       <button type="button" data-huna-qty-inc="${idx}" class="w-7 h-7 inline-flex items-center justify-center text-light-on-surface hover:text-light-primary">+</button>
@@ -467,8 +502,8 @@
                 <span class="font-headline text-title-lg font-semibold text-light-on-surface tabular-nums">${formatVnd(subtotal)}</span>
               </div>
               <div class="grid grid-cols-2 gap-3 pt-1">
-                <a href="../../pages/04-shopping-checkout/shopping-cart.html" class="inline-flex items-center justify-center py-3 px-4 rounded-full border border-light-primary text-light-primary font-body text-label-lg font-semibold hover:bg-light-primary/5">Xem giỏ hàng</a>
-                <a href="../../pages/04-shopping-checkout/checkout.html" class="inline-flex items-center justify-center py-3 px-4 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg font-semibold hover:bg-light-primary-container">Thanh toán</a>
+                <a href="../../pages/04-shopping-checkout/shopping-cart.html" class="inline-flex items-center justify-center py-3 px-4 rounded-md border border-light-primary text-light-primary font-body text-label-lg font-semibold hover:bg-light-primary/5">Xem giỏ hàng</a>
+                <a href="../../pages/04-shopping-checkout/checkout.html" class="inline-flex items-center justify-center py-3 px-4 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg font-semibold hover:bg-light-primary-container">Thanh toán</a>
               </div>
             </div>
           ` : ''}
@@ -489,11 +524,11 @@
     requestAnimationFrame(() => window.scrollTo({ top: scrollY, left: 0, behavior: 'auto' }));
   }
 
-  // Wire Global Header & Footer Links
+  // Gắn điều hướng cho các liên kết Header và Footer toàn trang
   function wireGlobalNavigation() {
     const path = window.location.pathname;
 
-    // Header links
+    // Liên kết điều hướng trên Header
     document.querySelectorAll('header a, header [role="menuitem"]').forEach(el => {
       const txt = (el.textContent || '').trim().toLowerCase();
       const href = el.getAttribute('href') || '';
@@ -509,7 +544,7 @@
         else if (txt.includes('thử kết hợp')) el.setAttribute('href', '../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=combo');
         else if (txt.includes('hướng dẫn')) el.setAttribute('href', '../../pages/03-virtual-tryon/try-on-guide.html');
       }
-      // Highlight active state
+      // Làm nổi bật trạng thái đang chọn
       if (
         (path.includes('fe02-about-us') && txt === 'về chúng tôi') ||
         (path.includes('fe04-shop-clothing') && txt === 'trang phục') ||
@@ -522,7 +557,7 @@
       }
     });
 
-    // Header Utility Buttons
+    // Các nút tiện ích trên Header
     const searchBtn = document.querySelector('header button[aria-label*="Tìm kiếm"]');
     if (searchBtn && !document.getElementById('header-search-trigger')) searchBtn.addEventListener('click', (e) => { e.stopPropagation(); toggleHeaderSearch(); });
 
@@ -543,7 +578,7 @@
       cartBtn.addEventListener('click', (e) => { e.stopPropagation(); openMiniCart(); });
     }
 
-    // Footer Links
+    // Liên kết điều hướng ở Footer
     document.querySelectorAll('footer a').forEach(a => {
       const txt = (a.textContent || '').trim().toLowerCase();
       const href = a.getAttribute('href') || '';
@@ -561,7 +596,7 @@
     });
 
 
-    // Category, Collection, Policy & Breadcrumb # links across <main>
+    // Gắn điều hướng cho các liên kết # thuộc Danh mục, Bộ sưu tập, Chính sách và Breadcrumb trong <main>
     document.querySelectorAll('main a[href^="#"]').forEach(a => {
       const href = a.getAttribute('href') || '';
       const txt = (a.textContent || '').trim().toLowerCase();
@@ -584,7 +619,7 @@
       }
     });
 
-    // Product Card global interactive delegation
+    // Ủy quyền sự kiện tương tác toàn cục cho Product Card
     document.querySelectorAll('main article').forEach((card, idx) => {
       if (!card.querySelector('button[aria-label*="yêu thích"], button[title*="yêu thích"]')) return;
       if (card.closest('#wishlist-items-list, #products-track')) return;
@@ -597,7 +632,7 @@
       const priceText = priceEl ? priceEl.textContent.trim() : '2.450.000₫';
       const priceNum = parseInt(priceText.replace(/[^\d]/g, ''), 10) || 2450000;
 
-      // Wire dead # links inside product card to Product Detail
+      // Gắn các liên kết # bên trong Product Card sang trang Chi tiết sản phẩm
       card.querySelectorAll('a[href="#"]').forEach(a => {
         const atxt = (a.textContent || '').toLowerCase();
         if (atxt.includes('thử ảo')) {
@@ -607,7 +642,7 @@
         }
       });
 
-      // Wishlist toggle button
+      // Nút bật/tắt sản phẩm yêu thích
       const wishBtn = card.querySelector('button[aria-label*="yêu thích"], button[title*="yêu thích"]');
       if (wishBtn && !wishBtn.dataset.hunaBound) {
         wishBtn.dataset.hunaBound = '1';
@@ -623,7 +658,7 @@
         });
       }
 
-      // Add to cart button inside product card
+      // Nút thêm vào giỏ hàng bên trong Product Card
       const addBtns = Array.from(card.querySelectorAll('button')).filter(b => (b.textContent || '').toLowerCase().includes('thêm vào giỏ'));
       addBtns.forEach(btn => {
         if (btn.dataset.hunaBound) return;
@@ -644,7 +679,7 @@
       });
     });
 
-    // Breadcrumb Home link
+    // Liên kết Trang chủ trên thanh Breadcrumb
     document.querySelectorAll('nav[aria-label*="Breadcrumb"] a, nav[aria-label*="breadcrumb"] a').forEach(a => {
       const txt = (a.textContent || '').trim().toLowerCase();
       if (a.getAttribute('href') === '#' && txt === 'trang chủ') {
@@ -653,14 +688,14 @@
     });
   }
 
-  // Back to Top Button
+  // Nút cuộn về đầu trang
   function initBackToTop() {
     if (document.getElementById('huna-back-to-top') || document.getElementById('back-to-top')) return;
     const btn = document.createElement('button');
     btn.id = 'huna-back-to-top';
     btn.type = 'button';
     btn.setAttribute('aria-label', 'Cuộn về đầu trang');
-    btn.className = 'fixed bottom-6 left-6 z-[60] w-11 h-11 rounded-full bg-light-background border border-light-outline-variant/60 text-light-on-surface shadow-md inline-flex items-center justify-center opacity-0 pointer-events-none hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-all duration-200';
+    btn.className = 'fixed bottom-6 left-6 z-[60] w-11 h-11 rounded-md bg-light-background border border-light-outline-variant/60 text-light-on-surface shadow-md inline-flex items-center justify-center opacity-0 pointer-events-none hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-all duration-200';
     btn.innerHTML = '<span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_upward</span>';
     document.body.appendChild(btn);
 
@@ -677,7 +712,7 @@
     });
   }
 
-  // ESC & outside-click handling
+  // Xử lý phím Escape và nhấn chuột ra bên ngoài
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeAllOverlays();
@@ -697,12 +732,18 @@
     }
   });
 
-  // Expose Public API for Screen Scripts
+  // Cung cấp API công khai cho các script màn hình
   window.HunaProto = {
     getState: () => state,
     catalog: CATALOG,
     registerProduct: (p) => { const item = CATALOG.find(x => x.id === p.id); if (item) Object.assign(item,p); else CATALOG.push(p); },
     syncBadges,
+    // Đồng bộ trạng thái từ tab khác trong bộ nhớ, không ghi ngược localStorage và không tải lại trang
+    syncFromStorage: () => {
+      state = loadState();
+      syncBadges();
+      window.dispatchEvent(new Event('huna:state'));
+    },
     selectedItems: () => state.cart.filter(p => p.selected !== false),
     saveState: (next) => { state = next; saveState(state); syncBadges(); },
     toast: showToast,
@@ -742,7 +783,7 @@
     }
   };
 
-  // Init on DOM ready
+  // Khởi tạo khi DOM đã sẵn sàng
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
       syncBadges();
@@ -756,7 +797,7 @@
   }
 })();
 
-/* Source product snapshots: existing exports only; stable IDs survive direct links. */
+/* Ảnh chụp dữ liệu sản phẩm nguồn với ID ổn định đảm bảo liên kết trực tiếp hoạt động chính xác. */
 window.HunaSourceProducts = [
   {
     "name": "Áo Sơ Mi Linen Trắng Ngà",

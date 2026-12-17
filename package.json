@@ -4,7 +4,8 @@
   "private": true,
   "description": "Static Google Stitch prototype; no backend or real transactions",
   "scripts": {
-    "start": "python3 tools/build.py && python3 tools/serve.py",
+    "start": "python3 tools/build.py && node tools/admin-auth-server.cjs",
+    "start:static": "python3 tools/build.py && python3 tools/serve.py --port 4174",
     "build": "python3 tools/build.py",
     "test": "python3 tools/build.py && node tools/check.cjs && node tests/crawl.cjs && node tests/flows.cjs && node tests/components.cjs && node tests/edge-cases.cjs",
     "test:visual": "node tests/visual.cjs",

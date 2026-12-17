@@ -1,4 +1,4 @@
-/* Homepage hero slider: fixed-size horizontal track with a seamless loop clone. */
+/* Slider banner trang chủ: rãnh trượt ngang kích thước cố định kèm slide nhân bản để lặp mượt. */
 (() => {
   const hero=document.getElementById('hero-banner');
   if(!hero||hero.dataset.sliderReady==='true')return;

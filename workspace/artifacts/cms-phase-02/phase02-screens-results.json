@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-17",
+  "total": 60,
+  "passed": 60,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Screen forbidden",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen profile",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen dashboard",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen products",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen products/new-apparel",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen products/new-jewelry",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen products/product-1/edit-apparel",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen products/product-2/edit-jewelry",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen categories",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen attributes",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen collections",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen orders",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen orders/order-1",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen customers",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen customers/customer-1",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen customers/customer-1/orders",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen customers/customer-1/addresses",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen customers/customer-1/activity",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen customers/customer-1/tier-history",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen customer-tiers",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen promotions",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen promotions/new",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen promotions/promo-1",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen promotions/promo-1/edit",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen promotions/promo-1/usage",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen tryon",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen tryon-config",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen analytics",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen personalization-behavior",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen personalization-settings",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen personalization-test",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen posts",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen posts/new",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen posts/post-1/edit",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen pages/home/edit",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen pages/about/edit",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen pages/try-on-guide/edit",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen pages/listing/edit?page=clothing",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen pages/contact/edit",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen pages/policy/edit?page=shopping-policy",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen media-library",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen appearance-menus",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen site-identity",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen admin-branding",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen contacts",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen reports",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen users",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen users/admin-1",
+      "status": "PASS"
+    },
+    {
+      "name": "Screen settings",
+      "status": "PASS"
+    },
+    {
+      "name": "Apparel form create, Try-On config & persistence",
+      "status": "PASS"
+    },
+    {
+      "name": "Order detail internal note & status transition modal",
+      "status": "PASS"
+    },
+    {
+      "name": "Customer lock/unlock & tier settings persistence",
+      "status": "PASS"
+    },
+    {
+      "name": "Personalization settings save & simulator modes",
+      "status": "PASS"
+    },
+    {
+      "name": "Post editor, Fixed Page edit & Media drawer Alt Text",
+      "status": "PASS"
+    },
+    {
+      "name": "Contacts drawer, Users modal, Settings 5 tabs & Logout modal",
+      "status": "PASS"
+    },
+    {
+      "name": "Streamlined Appearance navigation, active state, breadcrumb & legacy redirects",
+      "status": "PASS"
+    },
+    {
+      "name": "Responsive Phase 02 routes at 768px",
+      "status": "PASS"
+    },
+    {
+      "name": "Responsive Phase 02 routes at 390px",
+      "status": "PASS"
+    },
+    {
+      "name": "Zero console errors, page errors & 404 assets",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "failedResponses": []
+}

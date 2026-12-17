@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HUNA Admin — Phase 02.9 UI Audit</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="audit-data.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <header>
+    <div><h1>HUNA Admin · Phase 02.9</h1><p>Ảnh full-page tại viewport 1440 × 1024 · Stitch áp dụng Quicksand theo yêu cầu đã duyệt.</p></div>
+    <a href="../phase-02.9-admin-ui-audit.md">Báo cáo chi tiết</a>
+  </header>
+  <nav aria-label="Chọn màn hình">
+    <label>Module<select id="module"></select></label>
+    <label class="screen-control">Màn hình<select id="screen"></select></label>
+    <button id="previous" type="button">← Trước</button>
+    <button id="next" type="button">Tiếp →</button>
+    <label>Kích thước<select id="scale"><option value="fit">Vừa cột</option><option value="native">100% (1440px)</option></select></label>
+  </nav>
+  <section class="screen-info"><h2 id="title"></h2><p id="route"></p><p id="notes"></p></section>
+  <main id="comparison">
+    <article><h3>Stitch + Quicksand</h3><div class="image-frame" id="reference"></div></article>
+    <article><h3>Trước chỉnh sửa</h3><div class="image-frame" id="before"></div></article>
+    <article><h3>Sau chỉnh sửa</h3><div class="image-frame" id="after"></div></article>
+  </main>
+  <footer>Chọn ảnh để mở bản gốc. Các ảnh Google không có asset cục bộ trong export tham chiếu được để trong suốt khi chụp. Bản ghi và số liệu mock được giữ theo ứng dụng; gallery không xác nhận mọi màn hình đã visual PASS.</footer>
+</body>
+</html>

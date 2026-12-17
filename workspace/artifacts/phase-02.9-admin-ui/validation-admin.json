@@ -1,0 +1,61 @@
+{
+  "group": "admin",
+  "results": [
+    {
+      "name": "build",
+      "command": "npm run build",
+      "exitCode": 0,
+      "seconds": 0,
+      "log": "build.log"
+    },
+    {
+      "name": "static-check",
+      "command": "node tests/cms/static-check.cjs",
+      "exitCode": 0,
+      "seconds": 0,
+      "log": "static-check.log"
+    },
+    {
+      "name": "admin-ui",
+      "command": "node tests/cms/admin-ui.cjs",
+      "exitCode": 0,
+      "seconds": 31,
+      "log": "admin-ui.log"
+    },
+    {
+      "name": "phase02-screens",
+      "command": "node tests/cms/phase02-screens.cjs",
+      "exitCode": 0,
+      "seconds": 20,
+      "log": "phase02-screens.log"
+    },
+    {
+      "name": "integration-ui",
+      "command": "node tests/cms/integration-ui.cjs",
+      "exitCode": 0,
+      "seconds": 3,
+      "log": "integration-ui.log"
+    },
+    {
+      "name": "logout-confirmation",
+      "command": "node tests/cms/logout-confirmation.cjs",
+      "exitCode": 0,
+      "seconds": 2,
+      "log": "logout-confirmation.log"
+    },
+    {
+      "name": "ui-contracts",
+      "command": "node tests/cms/phase29-ui-contracts.cjs",
+      "exitCode": 0,
+      "seconds": 2,
+      "log": "ui-contracts.log"
+    },
+    {
+      "name": "url-standardization",
+      "command": "node tests/cms/url-standardization.cjs",
+      "exitCode": 0,
+      "seconds": 2,
+      "log": "url-standardization.log"
+    }
+  ]
+}

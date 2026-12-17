@@ -1,0 +1,80 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Thông tin tài khoản quản trị</h1>
+    <p class="admin-subtitle">Quản lý thông tin cá nhân, bảo mật mật khẩu và phiên đăng nhập quản trị.</p>
+  </div>
+  <div class="flex gap-2">
+  <button type="button" class="admin-button" id="open-password-dialog"><span class="material-symbols-outlined" aria-hidden="true">key</span>Đổi mật khẩu</button>
+  <button type="button" class="admin-button danger" data-action="logout-confirm">
+    <span class="material-symbols-outlined" aria-hidden="true">logout</span>
+    <span>Đăng xuất</span>
+  </button>
+  </div>
+</div>
+
+<div class="admin-grid-1-2">
+  <section class="admin-panel panel-padding">
+    <div class="flex items-center gap-4 mb-4">
+      <span id="profile-avatar" class="admin-avatar admin-avatar-lg">HA</span>
+      <div>
+        <h2 id="profile-display-name" class="panel-title">HUNA Administrator</h2>
+        <p id="profile-display-role" class="admin-subtitle">Quản trị viên</p>
+      </div>
+    </div>
+    <dl id="profile-summary-dl" class="admin-detail"></dl>
+  </section>
+
+  <div class="flex flex-col gap-5">
+    <section class="admin-panel panel-padding">
+      <h2 class="panel-title mb-4">Thông tin tài khoản</h2>
+      <form id="admin-profile-form" class="admin-form" novalidate>
+        <div class="admin-field">
+          <label for="prof-name">Họ và tên <span class="field-req" aria-hidden="true">*</span></label>
+          <input id="prof-name" name="name" type="text" class="admin-input" required>
+        </div>
+        <div class="admin-field">
+          <label for="prof-email">Email đăng nhập</label>
+          <input id="prof-email" name="email" type="email" class="admin-input" disabled>
+        </div>
+        <div class="admin-field">
+          <label for="prof-phone">Số điện thoại</label>
+          <input id="prof-phone" name="phone" type="tel" class="admin-input">
+        </div>
+        <div class="admin-field">
+          <label for="prof-role">Vai trò hệ thống</label>
+          <input id="prof-role" name="role" type="text" class="admin-input" disabled>
+        </div>
+        <div class="admin-field full">
+          <label for="prof-bio">Giới thiệu ngắn</label>
+          <textarea id="prof-bio" name="bio" class="admin-input"></textarea>
+        </div>
+        <div class="admin-field full profile-submit-row">
+          <button type="submit" class="admin-button primary">Lưu hồ sơ</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="admin-panel panel-padding" id="password-section" hidden>
+      <h2 class="panel-title mb-2">Đổi mật khẩu</h2>
+      <p class="admin-subtitle mb-4">Mật khẩu mới cần ít nhất 8 ký tự, bao gồm chữ cái và chữ số.</p>
+      <div id="change-password-feedback" class="admin-hint mb-4" role="status" hidden></div>
+      <form id="admin-password-form" class="admin-form" novalidate>
+        <div class="admin-field full">
+          <label for="pw-current">Mật khẩu hiện tại <span class="field-req" aria-hidden="true">*</span></label>
+          <input id="pw-current" name="currentPassword" type="password" class="admin-input" required>
+        </div>
+        <div class="admin-field">
+          <label for="pw-new">Mật khẩu mới <span class="field-req" aria-hidden="true">*</span></label>
+          <input id="pw-new" name="newPassword" type="password" class="admin-input" required>
+        </div>
+        <div class="admin-field">
+          <label for="pw-confirm">Xác nhận mật khẩu mới <span class="field-req" aria-hidden="true">*</span></label>
+          <input id="pw-confirm" name="confirmPassword" type="password" class="admin-input" required>
+        </div>
+        <div class="admin-field full profile-submit-row">
+          <button type="submit" class="admin-button primary">Cập nhật mật khẩu</button>
+        </div>
+      </form>
+    </section>
+  </div>
+</div>

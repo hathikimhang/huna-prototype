@@ -1,0 +1,47 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Báo cáo &amp; Thống kê</h1>
+    <p class="admin-subtitle">Phân tích doanh thu, đơn hàng theo trạng thái, nhóm sản phẩm và Top 5 sản phẩm bán chạy.</p>
+  </div>
+  <div class="flex gap-2 flex-wrap items-center">
+    <select id="report-range" class="admin-input" aria-label="Khoảng thời gian báo cáo">
+      <option value="30">30 ngày gần nhất</option>
+      <option value="7">7 ngày gần nhất</option>
+      <option value="90">Quý 4 / 2026</option>
+    </select>
+    <button type="button" id="report-export-csv" class="admin-button primary">
+      <span class="material-symbols-outlined" aria-hidden="true">download</span>
+      <span>Xuất báo cáo CSV</span>
+    </button>
+  </div>
+</div>
+
+<section class="admin-kpis" id="report-kpis"></section>
+
+<div class="report-primary-layout">
+  <article class="admin-panel panel-padding">
+    <h2 class="panel-title mb-3">Biểu đồ doanh thu theo thời gian</h2>
+    <div id="report-revenue-chart"></div>
+  </article>
+
+  <article class="admin-panel panel-padding">
+    <h2 class="panel-title mb-3">Phân bố đơn hàng theo trạng thái</h2>
+    <div id="report-order-status"></div>
+  </article>
+</div>
+
+<div class="report-secondary-layout">
+  <article class="admin-panel panel-padding">
+    <h2 class="panel-title mb-3">Doanh thu theo nhóm sản phẩm</h2>
+    <div id="report-group-revenue"></div>
+  </article>
+
+  <article class="admin-panel">
+    <div class="panel-header">
+      <h2 class="panel-title">Top 5 sản phẩm bán chạy</h2>
+    </div>
+    <div class="admin-table-wrap">
+      <table class="admin-table" id="report-top-products"></table>
+    </div>
+  </article>
+</div>

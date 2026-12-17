@@ -1,8 +1,8 @@
-/* Static routes resolve from the deployed root and preserve subdirectory hosting. */
+/* Phân giải đường dẫn tĩnh từ thư mục gốc triển khai và giữ tương thích khi chạy trong thư mục con. */
 (() => {
   const root = new URL('../../', document.currentScript.src);
   const routes = {};
-  // Load the small static registry before page controllers bind links, avoiding a route-map race.
+  // Nạp sổ đăng ký route tĩnh trước khi controller gắn liên kết để tránh lỗi thứ tự khởi tạo.
   const request = new XMLHttpRequest();
   request.open('GET', new URL('routes.json', root), false);
   request.send(null);

@@ -1,0 +1,19 @@
+{
+  "group": "website",
+  "results": [
+    {
+      "name": "website-regression",
+      "command": "npm test",
+      "exitCode": 0,
+      "seconds": 46,
+      "log": "website-regression.log"
+    },
+    {
+      "name": "website-visual",
+      "command": "npm run test:visual",
+      "exitCode": 0,
+      "seconds": 7,
+      "log": "website-visual.log"
+    }
+  ]
+}

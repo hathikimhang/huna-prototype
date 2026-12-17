@@ -1,4 +1,4 @@
-/* Shared responsive navigation, footer and catalog drawer. */
+/* Điều hướng responsive, Footer và ngăn kéo bộ lọc danh mục dùng chung. */
 (() => {
   'use strict';
   const $ = (s, root=document) => root.querySelector(s);
@@ -93,7 +93,7 @@
       toggle.addEventListener('click',()=>{const open=!nav.classList.contains('is-open');nav.classList.toggle('is-open',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Đóng menu':'Mở menu');toggle.firstElementChild.textContent=open?'close':'menu';});
     }
   }
-  // Use the engine's single account dropdown everywhere and show its trigger as an avatar when signed in.
+  // Dùng chung một menu thả xuống tài khoản trên mọi trang và hiển thị avatar khi đã đăng nhập.
   const account=$('#header-account-btn')||$$('#header-actions button,#header-actions a').find(x=>/tài khoản/i.test(x.getAttribute('aria-label')||''));
   if(account){account.id='header-account-btn';account.setAttribute('aria-label','Tài khoản Huna');account.setAttribute('aria-haspopup','true');account.setAttribute('aria-expanded','false');}
   const accountGuestMarkup='<span class="material-symbols-outlined" aria-hidden="true">account_circle</span>';
@@ -142,7 +142,7 @@
   }
   const sidebar=$('#filter-sidebar'), catalog=$('#shop-catalog');
   if(sidebar&&catalog){
-    const trigger=document.createElement('button');trigger.id='huna-filter-trigger';trigger.type='button';trigger.className='hidden items-center gap-2 border border-light-outline-variant rounded-full px-4 py-2';trigger.innerHTML='<span class="material-symbols-outlined">tune</span>Bộ lọc';catalog.prepend(trigger);
+    const trigger=document.createElement('button');trigger.id='huna-filter-trigger';trigger.type='button';trigger.className='hidden items-center gap-2 border border-light-outline-variant rounded-md px-4 py-2';trigger.innerHTML='<span class="material-symbols-outlined">tune</span>Bộ lọc';catalog.prepend(trigger);
     const overlay=document.createElement('div');overlay.id='huna-filter-overlay';overlay.hidden=true;const drawer=document.createElement('div');drawer.id='huna-filter-drawer';drawer.hidden=true;drawer.setAttribute('role','dialog');drawer.setAttribute('aria-modal','true');drawer.setAttribute('aria-label','Bộ lọc sản phẩm');const catalogList=!!$('#category-strip');if(catalogList)drawer.classList.add('huna-catalog-filter-drawer');document.body.append(overlay,drawer);trigger.setAttribute('aria-controls','huna-filter-drawer');trigger.setAttribute('aria-expanded','false');
     const placeholder=document.createComment('filter-sidebar');sidebar.before(placeholder);
     let closeTimer,previousOverflow='';

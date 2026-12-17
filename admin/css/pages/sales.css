@@ -1,0 +1,154 @@
+/* HUNA Admin — Kiểu dáng nhóm Bán hàng (Đơn hàng, Khách hàng, Khuyến mãi) */
+.order-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+  padding-left: 18px;
+}
+
+.order-timeline::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: var(--admin-border);
+}
+
+.order-timeline-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.order-timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -17px;
+  top: 5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--admin-primary);
+  border: 2px solid var(--admin-surface);
+}
+
+.order-summary-totals {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--admin-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 320px;
+  margin-left: auto;
+}
+
+.order-summary-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.order-summary-total {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--admin-primary);
+  padding-top: 8px;
+  border-top: 1px solid var(--admin-border);
+}
+
+.customer-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.customer-hero-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.address-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.address-card {
+  border: 1px solid var(--admin-border);
+  border-radius: var(--admin-radius-md);
+  padding: 16px;
+  background: var(--admin-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.address-card.is-default {
+  border-color: var(--admin-primary-brand);
+  background: var(--admin-primary-soft);
+}
+
+.voucher-preview-card {
+  border: 2px dashed var(--admin-primary-brand);
+  border-radius: var(--admin-radius-md);
+  background: linear-gradient(135deg, #ffffff 0%, #f9eeef 100%);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.voucher-preview-code {
+  font-family: var(--admin-font-mono);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--admin-primary);
+}
+
+.tier-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 767px) {
+  .address-grid,
+  .tier-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.customer-name { font-size: 20px; line-height: 28px; font-weight: 700; }
+.customer-tier-name { font-size: 24px; font-weight: 700; color: var(--admin-primary); }
+.customer-hero { padding: 24px; }
+.customer-hero .admin-avatar-lg { width: 72px; height: 72px; font-size: 24px; }
+#customer-kpis .admin-kpi-card { min-height: 110px; }
+#customer-kpis .admin-kpi-value { font-size: 22px; }
+#customer-addresses-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+#customer-tabs-slot { border: 1px solid var(--admin-border); border-radius: var(--admin-radius-md); background: var(--admin-surface); padding: 0 16px; }
+.tier-settings-table .admin-input { width: 100%; min-width: 90px; }
+.tier-settings-table textarea { min-width: 180px; min-height: 70px; }
+#promotion-form-host > .admin-grid-2-1 { align-items: start; }
+#promotion-form-host > .admin-grid-2-1 > section { position: sticky; top: 84px; }
+#promotion-form-host h2 { padding-bottom: 12px; border-bottom: 1px solid var(--admin-border); }
+@media(max-width:767px) { #customer-addresses-grid { grid-template-columns: 1fr; } }
+
+#customer-kpis .admin-kpi-card, #promo-detail-kpis .admin-kpi-card { min-height: 92px; padding: 16px; gap: 4px; }
+#customer-kpis .admin-kpi-top, #promo-detail-kpis .admin-kpi-top { padding-right: 44px; }
+#customer-kpis .admin-kpi-icon, #promo-detail-kpis .admin-kpi-icon { position: absolute; right: 16px; top: 20px; }
+#promo-detail-kpis .admin-kpi-value { font-size: 20px; line-height: 28px; }
+
+.voucher-preview-card { border: 1px solid var(--admin-primary-border); background: var(--admin-bg); padding: 16px; }
+.voucher-preview-code { font-size: 18px; }
+
+.order-header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.order-header-actions .w-full { width: auto; }

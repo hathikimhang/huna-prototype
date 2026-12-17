@@ -1,0 +1,26 @@
+<div class="row-between">
+  <div>
+    <div class="flex items-center gap-3 flex-wrap">
+      <h1 class="admin-title" tabindex="-1">Cài đặt hệ thống</h1>
+      <span class="admin-badge">Global Settings</span>
+    </div>
+    <p class="admin-subtitle">Nguồn dữ liệu tập trung duy nhất cho thông tin website, hotline, email, địa chỉ, thanh toán, vận chuyển, đổi trả và ngôn ngữ.</p>
+  </div>
+  <button type="submit" form="settings-form" class="admin-button primary">Lưu thay đổi</button>
+</div>
+
+<div class="settings-tabs" id="settings-tabs" role="tablist" aria-label="Danh mục cài đặt">
+  <button type="button" class="admin-button small" role="tab" data-settings-tab="general" aria-selected="true">Thông tin chung</button>
+  <button type="button" class="admin-button small" role="tab" data-settings-tab="payment" aria-selected="false">Thanh toán</button>
+  <button type="button" class="admin-button small" role="tab" data-settings-tab="shipping" aria-selected="false">Vận chuyển</button>
+  <button type="button" class="admin-button small" role="tab" data-settings-tab="returns" aria-selected="false">Đổi trả</button>
+  <button type="button" class="admin-button small" role="tab" data-settings-tab="language" aria-selected="false">Ngôn ngữ</button>
+</div>
+
+<div class="settings-layout">
+<form id="settings-form" class="admin-panel panel-padding" novalidate>
+  <div id="settings-tab-body"></div>
+
+</form>
+<aside class="admin-panel panel-padding" id="settings-help"><h2 class="panel-title mb-3">Phạm vi đồng bộ tự động</h2><p class="text-sm text-secondary">Thông tin được quản lý tập trung và sử dụng tại:</p><ul class="settings-scope-list"><li>Header và Footer website</li><li>Trang liên hệ</li><li>Thanh toán và giao hàng</li><li>Thông tin giao hàng, đổi trả trên sản phẩm</li></ul></aside>
+</div>

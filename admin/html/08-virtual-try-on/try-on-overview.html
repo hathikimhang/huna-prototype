@@ -1,0 +1,47 @@
+<div class="row-between">
+  <div>
+    <div class="flex items-center gap-3 flex-wrap">
+      <h1 class="admin-title" tabindex="-1">Thống kê thử đồ ảo</h1>
+      <span class="admin-badge good">● AI Service: Đang hoạt động</span>
+    </div>
+    <p class="admin-subtitle">Theo dõi hiệu suất thử trang phục &amp; trang sức qua Upload Image và Live Camera.</p>
+  </div>
+  <div class="flex gap-2 flex-wrap">
+    <a class="admin-button" href="#/tryon-config">Cấu hình Try-On</a>
+    <a class="admin-button soft" href="#/tryon-assets">Tài nguyên AI</a>
+    <a class="admin-button primary" href="#/analytics">Xem Try-On Analytics</a>
+  </div>
+</div>
+
+<div class="admin-hint flex items-start gap-2.5">
+  <span class="material-symbols-outlined text-primary" aria-hidden="true">verified_user</span>
+  <span><strong>Chính sách quyền riêng tư HUNA:</strong> Hình ảnh cá nhân của khách hàng không được lưu trữ mặc định nếu chưa có sự đồng ý. Lịch sử xử lý dưới đây chỉ ghi nhận mã phiên ẩn danh, nhóm sản phẩm và chỉ số kỹ thuật.</span>
+</div>
+
+<section class="admin-kpis" id="tryon-overview-kpis"></section>
+
+<div class="admin-grid">
+  <article class="admin-panel panel-padding">
+    <h2 class="panel-title mb-3">Phân bổ theo Nhóm sản phẩm &amp; Phương thức</h2>
+    <div id="tryon-group-split" class="tryon-split-grid"></div>
+  </article>
+
+  <article class="admin-panel panel-padding">
+    <h2 class="panel-title mb-3">Tài nguyên đầu vào AI Virtual Try-On</h2>
+    <p class="admin-subtitle mb-4">Ảnh trưng bày sản phẩm và tài nguyên chuyên dụng AI (Garment Mask, 3D Anchor) được quản lý tách biệt.</p>
+    <div id="tryon-assets-summary" class="flex flex-col gap-3"></div>
+  </article>
+</div>
+
+<section class="admin-panel">
+  <div class="panel-header">
+    <div>
+      <h2 class="panel-title">Lịch sử phiên thử đồ ảo gần đây</h2>
+      <p class="panel-subtitle">Phiên ẩn danh · Nhấn Chi tiết để xem thông số kỹ thuật phiên.</p>
+    </div>
+    <span class="admin-badge info">AI Service: Mô phỏng (Frontend)</span>
+  </div>
+  <div class="admin-table-wrap">
+    <table class="admin-table" id="tryon-sessions-table"></table>
+  </div>
+</section>

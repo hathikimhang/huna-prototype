@@ -1,4 +1,4 @@
-/* Shared input validation helpers for prototype forms. */
+/* Hàm kiểm tra dữ liệu đầu vào dùng chung cho các biểu mẫu Prototype. */
 (() => {
   const normalizePhone = (value) => {
     const compact = String(value || '').replace(/[\s().-]/g, '');

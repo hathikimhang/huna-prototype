@@ -1,0 +1,30 @@
+<div id="crud-header"></div>
+<div id="crud-tabs" class="admin-tabs" role="tablist" aria-label="Trạng thái" hidden></div>
+<section class="admin-panel">
+  <div class="admin-toolbar">
+    <input class="admin-input" id="list-search" type="search" placeholder="Tìm tên sản phẩm, SKU…">
+    <select class="admin-input" id="product-kind-filter" aria-label="Lọc nhóm sản phẩm">
+      <option value="">Tất cả nhóm</option>
+      <option value="Trang phục">Trang phục</option>
+      <option value="Trang sức">Trang sức</option>
+    </select>
+    <select class="admin-input" id="product-tryon-filter" aria-label="Lọc hỗ trợ thử đồ ảo">
+      <option value="">Thử đồ ảo: Tất cả</option>
+      <option value="both">Upload + Live</option>
+      <option value="upload">Chỉ Upload</option>
+      <option value="camera">Chỉ Live Camera</option>
+      <option value="none">Không hỗ trợ</option>
+    </select>
+    <button type="button" class="admin-button small" data-action="clear-filters">Xóa bộ lọc</button>
+    <button type="button" class="admin-button small danger" data-action="bulk-delete" disabled>Xóa đã chọn (0)</button>
+    <details class="admin-demo-tools"><summary>Kiểm tra trạng thái</summary><label>Trạng thái
+      <select id="demo-state" class="admin-input">
+        <option value="normal">Bình thường</option>
+        <option value="loading">Loading</option>
+        <option value="empty">Empty</option>
+        <option value="error">Error</option>
+      </select></label></details>
+  </div>
+  <div id="table-content"></div>
+  <div id="crud-pagination" class="admin-pagination row-between" hidden></div>
+</section>

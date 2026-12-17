@@ -1,4 +1,4 @@
-/* CMS Admin UI suite running against real local CMS-01 Admin Auth Server. */
+/* Bộ kiểm thử giao diện CMS Admin chạy trực tiếp trên máy chủ xác thực cục bộ CMS-01. */
 const {chromium}=require('../runtime.cjs').playwright;
 const {startAdminAuthContext}=require('./auth-helper.cjs');
 const fs=require('fs'),assert=require('assert/strict');
@@ -40,7 +40,7 @@ const out='workspace/artifacts/cms-phase-01';fs.mkdirSync(out,{recursive:true});
   for(const route of screens)await test('Route '+route,async()=>{await go(route);assert.equal(new URL(p.url()).hash,'#/'+route);assert(await p.locator('#admin-main h1').count());assert(!(await p.locator('main').textContent()).includes('Không tải được'));assert.equal(await p.locator('iframe').count(),0);assert.equal(await p.locator('a[href="#"]').count(),0);});
   const schemas=await p.evaluate(()=>Object.entries(HunaAdmin.schemas).map(([key,v])=>({key,noCreate:v.noCreate})));
   for(const {key,noCreate} of schemas)await test('Detail/edit/new routes '+key,async()=>{
-   const id=await p.evaluate(key=>HunaAdmin.seed[key][0].id,key);await go(key+'/'+id);await p.locator('dl').waitFor();await go(key+'/'+id+'/edit');await p.locator('#record-form').waitFor();if(!noCreate){await go(key+'/new');assert(await p.locator('#record-form').isVisible());}
+   const id=await p.evaluate(key=>HunaAdmin.seed[key][0].id,key);await go(key+'/'+id);await p.locator('dl').first().waitFor();await go(key+'/'+id+'/edit');await p.locator('#record-form').waitFor();if(!noCreate){await go(key+'/new');assert(await p.locator('#record-form').isVisible());}
   });
   await test('Create product, duplicate SKU validation, edit, persistence, detail and delete',async()=>{
    await go('products/new');await p.locator('[name=name]').fill('CMS Test Product');await p.locator('[name=sku]').fill('CMS-TEST-001');await p.locator('[name=price]').fill('120000');await p.locator('[name=stock]').fill('5');await p.locator('#record-form [type=submit]').click();await p.waitForURL(/#\/products\/products-/);const url=p.url();await p.reload();await p.locator('h1').filter({hasText:'CMS Test Product'}).waitFor();
@@ -48,7 +48,9 @@ const out='workspace/artifacts/cms-phase-01';fs.mkdirSync(out,{recursive:true});
    await p.goto(url+'/edit');await p.locator('[name=name]').fill('CMS Test Product Edited');await p.locator('#record-form [type=submit]').click();await p.waitForURL(url);await go('products');await p.locator('#list-search').fill('CMS Test Product Edited');await p.locator('[data-delete]').click();await p.locator('[data-dialog-confirm]').click();await p.locator('.admin-empty').waitFor();
   });
   await test('Search/filter/pagination/sort/select/bulk-delete and CSV export',async()=>{
-   await go('products');await p.locator('[data-action=clear-filters]').click();assert.equal(await p.locator('tbody tr').count(),6);await p.locator('[data-page="2"]').click();assert((await p.locator('.admin-pagination').textContent()).includes('Trang 2/3'));
+   await go('products');await p.locator('[data-action=clear-filters]').click();assert.equal(await p.locator('tbody tr').count(),14);assert(await p.locator('#crud-pagination').isHidden());
+   await go('analytics');assert.equal(await p.locator('#analytics-result tbody tr').count(),20);await p.locator('#analytics-pagination [data-page="2"]').click();assert.equal(await p.locator('#analytics-result tbody tr').count(),4);assert((await p.locator('#analytics-pagination').textContent()).includes('Hiển thị 21–24 trên tổng số 24 bản ghi'));
+   await go('products');
    await p.locator('[data-action=clear-filters]').click();await p.locator('[data-sort=price]').click();const values=await p.locator('tbody tr td:nth-child(5)').allTextContents();assert(values.length>0);
    await p.locator('[data-status="Bản nháp"]').click();assert.equal(await p.locator('tbody tr').count(),1);await p.locator('[data-action=clear-filters]').click();
    await p.locator('#list-search').fill('nothing-matches-123');assert(await p.locator('.admin-empty').isVisible());await p.locator('[data-action=clear-filters]').click();
@@ -56,7 +58,7 @@ const out='workspace/artifacts/cms-phase-01';fs.mkdirSync(out,{recursive:true});
    await go('promotions/new');await p.locator('[name=name]').fill('Bulk delete fixture');await p.locator('[name=code]').fill('BULKTEST');await p.locator('[name=discount]').fill('5');await p.locator('#record-form [type=submit]').click();await p.waitForURL(/#\/promotions\/promotions-/);await go('promotions');await p.locator('#list-search').fill('Bulk delete fixture');await p.locator('#select-all').check();await p.locator('[data-action=bulk-delete]').click();await p.locator('[data-dialog-confirm]').click();await p.locator('.admin-empty').waitFor();
   });
   await test('Loading, empty, error, retry, service failure and success states',async()=>{
-   await go('products');await p.locator('[data-action=clear-filters]').click();await p.locator('#demo-state').selectOption('loading');await p.getByText('Đang tải dữ liệu…',{exact:true}).waitFor();await p.locator('#demo-state').selectOption('empty');await p.getByText('Chưa có dữ liệu (mô phỏng)',{exact:true}).waitFor();await p.locator('#demo-state').selectOption('error');await p.locator('[data-action=retry]').click();await p.locator('tbody').waitFor();
+   await go('products');await p.locator('[data-action=clear-filters]').click();await p.locator('.admin-demo-tools > summary').click();await p.locator('#demo-state').selectOption('loading');await p.getByText('Đang tải dữ liệu…',{exact:true}).waitFor();await p.locator('#demo-state').selectOption('empty');await p.getByText('Chưa có dữ liệu (mô phỏng)',{exact:true}).waitFor();await p.locator('#demo-state').selectOption('error');await p.locator('[data-action=retry]').click();await p.locator('tbody').waitFor();
    await p.evaluate(()=>{HunaAdmin.simulateFailure=true;HunaAdmin.render();});await p.locator('[data-action=retry]').waitFor();await p.locator('[data-action=retry]').click();await p.locator('tbody').waitFor();
   });
   await test('Conditional field groups apply to product forms',async()=>{
@@ -91,7 +93,7 @@ const out='workspace/artifacts/cms-phase-01';fs.mkdirSync(out,{recursive:true});
   for(const width of [1440,768,390])await test('Responsive all routes '+width,async()=>{
    await p.setViewportSize({width,height:1000});for(const r of screens){await go(r);const overflow=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);assert(!overflow,r+' horizontal page overflow');}
    for(const r of ['products/new','fields/new','orders/order-1/edit','tryon-assets/new','inventory/inv-1/edit']){await go(r);assert(!(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)),r+' form overflow');}for(const r of ['dashboard','products','orders','tryon','tryon-config']){await go(r);await p.screenshot({path:out+'/'+r+'-'+width+'.png',fullPage:true});}
-   if(width<1024){await p.locator('[data-action=sidebar]').click();assert(await p.locator('#admin-sidebar').evaluate(el=>el.classList.contains('open')));await p.locator('#admin-sidebar a[href="#/products"]').click();await p.locator('#list-search').waitFor();assert(await p.locator('#admin-backdrop').isHidden());}
+   if(width<1024){await p.locator('[data-action=sidebar]').click();assert(await p.locator('#admin-sidebar').evaluate(el=>el.classList.contains('open')));await p.locator('[data-nav-group=products] > summary').click();await p.locator('#admin-sidebar a[href="#/products"]').click();await p.locator('#list-search').waitFor();assert(await p.locator('#admin-backdrop').isHidden());}
   });
   await test('Admin/storefront storage isolation and no credentials persisted',async()=>{
    await p.evaluate(()=>localStorage.setItem('huna_proto_state_v1','{"cmsIsolationMarker":true}'));await seed();assert.equal(await p.evaluate(()=>JSON.parse(localStorage.getItem('huna_proto_state_v1')).cmsIsolationMarker),true);assert.equal(await p.evaluate(pw=>localStorage.getItem('huna_admin_phase01_v1').includes(pw),auth.password),false);
@@ -108,9 +110,9 @@ const out='workspace/artifacts/cms-phase-01';fs.mkdirSync(out,{recursive:true});
   await test('Unknown route, missing entity, forgot password and logout',async()=>{
    await go('unknown');assert((await p.locator('h1').textContent()).includes('Không tìm thấy'));await go('products/no-such-id');assert((await p.locator('main').textContent()).includes('Không tìm thấy dữ liệu'));await go('dashboard');
    allowExpectedAuth401=true;
-   await p.locator('[data-action=profile]').click();await p.locator('[data-action=logout]').click();await p.waitForURL('**#/login');
+   await p.locator('[data-action=profile]').click();await p.locator('[data-action=logout]').click();await p.locator('[data-dialog-confirm]').click();await p.waitForURL('**#/login');
    await go('products');await p.waitForURL('**#/login');
-   await go('forgot-password');assert((await p.locator('#forgot-main').textContent()).includes('Khôi phục'));
+   await go('forgot-password');assert.equal(await p.locator('#forgot-heading').textContent(), 'Quên mật khẩu quản trị');assert(await p.locator('#forgot-form').isVisible());
    allowExpectedAuth401=false;
   });
   await test('Browser runtime and Admin assets',async()=>{assert.deepEqual(errors,[]);assert.deepEqual(consoleErrors,[]);assert.deepEqual(responses,[]);});

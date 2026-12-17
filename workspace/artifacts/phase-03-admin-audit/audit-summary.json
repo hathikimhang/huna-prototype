@@ -1,0 +1,43 @@
+{
+  "adminUrl": "http://127.0.0.1:64524/pages/09-admin/index.html",
+  "screenshots": [
+    "01-login.png",
+    "02-forgot-password.png",
+    "03-dashboard.png",
+    "04-products-list.png",
+    "05-product-create-apparel.png",
+    "06-product-create-jewelry.png",
+    "07-collections.png",
+    "08-order-detail.png",
+    "09-customer-detail.png",
+    "10-promotion-create.png",
+    "11-tryon-overview.png",
+    "12-personalization-test.png",
+    "13-post-editor.png",
+    "14-page-edit-home.png",
+    "15-media-library.png",
+    "16-website-appearance.png",
+    "17-contacts.png",
+    "18-reports.png",
+    "19-user-detail.png",
+    "20-admin-profile.png",
+    "21-settings.png",
+    "22-forbidden-403.png"
+  ],
+  "styleAudit": {
+    "fontFamily": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+    "backgroundColor": "rgb(250, 246, 242)",
+    "color": "rgb(56, 44, 50)",
+    "sidebarWidth": 268,
+    "logoLoaded": true,
+    "logoNatural": "744x342",
+    "primaryBtnBg": "rgb(150, 94, 110)",
+    "fontsLoaded": [
+      "Material Symbols Outlined:400",
+      "Quicksand:400",
+      "Quicksand:500",
+      "Quicksand:600",
+      "Quicksand:700"
+    ]
+  }
+}

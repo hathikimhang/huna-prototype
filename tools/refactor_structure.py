@@ -97,11 +97,11 @@ destinations = list(moves.values())
 if len(set(destinations)) != len(destinations):
     raise SystemExit('Screen filename collision; refusing to move files')
 
-# Ensure all paths are chosen before changing any files.
+# Đảm bảo xác định xong toàn bộ đường dẫn trước khi thay đổi bất kỳ tệp nào.
 old_to_new = {p.name: str(t.relative_to(ROOT).as_posix()) for p,t in moves.items()}
 screens = {old: new for old,new in old_to_new.items()}
 
-# Move source pages and reorganize existing vendor assets.
+# Di chuyển các trang nguồn và sắp xếp lại tài nguyên thư viện bên thứ ba.
 for old, new in moves.items():
     new.parent.mkdir(parents=True, exist_ok=True)
     shutil.move(str(old/'code.html'), str(new))
@@ -117,23 +117,23 @@ for file in sorted((ROOT/'assets/vendor').glob('*')):
 (ROOT/'assets/icons').mkdir(parents=True,exist_ok=True)
 (ROOT/'assets/icons/README.md').write_text('Reserved for supplied, approved local icon assets. No original icon files were available in the Stitch export.\n')
 
-# Archive the non-interactive design reference frame separately.
+# Lưu trữ riêng khung tham chiếu thiết kế tĩnh không tương tác.
 ref=ROOT/'10.03_archive_huna_logo_upload_reference'
 if ref.exists():
     (ROOT/'archive/reference').mkdir(parents=True,exist_ok=True)
     shutil.move(str(ref/'screen.png'),str(ROOT/'archive/reference/screen.png')); ref.rmdir()
 
-# Normalize shared resource references in page markup (source pages now two levels deep).
+# Chuẩn hóa đường dẫn tài nguyên dùng chung trong HTML (trang nguồn nằm sâu 2 cấp thư mục).
 for file in list((ROOT/'pages').rglob('*.html')) + list((ROOT/'design-system').glob('*.html')) + list((ROOT/'archive').glob('*.html')):
     text=file.read_text()
     text=text.replace('../assets/','../../assets/')
-    # Rewrite literal relative screen targets, preserving search/hash suffixes.
+    # Viết lại đường dẫn tương đối giữa các màn hình, giữ nguyên query string và hash.
     for old,new in old_to_new.items():
         text=text.replace('../'+old+'/code.html','../../'+new)
         text=text.replace('./'+old+'/code.html','../../'+new)
     file.write_text(text)
 
-# Put image audit artifacts in data and documents under docs.
+# Đặt dữ liệu rà soát ảnh trong data và tài liệu trong docs.
 for name in ['IMAGE_ASSET_INVENTORY.csv','IMAGE_MAPPING.json','image-replacements.example.json']:
     p=ROOT/name
     if p.exists():
@@ -143,7 +143,7 @@ for name in ['SOURCE_AUDIT.md','TEST_REPORT.md','CHANGED_FILES.md','ROUTE_MAPPIN
     if p.exists():
         (ROOT/'docs').mkdir(exist_ok=True); shutil.move(str(p),str(ROOT/'docs'/name))
 
-# Central route registry maps old Stitch identifiers and public aliases to canonical files.
+# Sổ đăng ký route trung tâm ánh xạ định danh Stitch cũ và alias công khai sang đường dẫn chuẩn.
 routes_path=ROOT/'routes.json'
 old_routes=json.loads(routes_path.read_text()) if routes_path.exists() else {'aliases':{},'screens':{}}
 aliases={k: old_to_new.get(v.removeprefix('../').split('/')[0],v) for k,v in old_routes.get('aliases',{}).items()}
@@ -152,7 +152,7 @@ old_routes['aliases']=aliases
 old_routes['screens']=screens
 routes_path.write_text(json.dumps(old_routes,ensure_ascii=False,indent=2)+'\n')
 
-# Update shared scripts and root entry, preserving query and hash.
+# Cập nhật script dùng chung và trang gốc, giữ nguyên query string và hash.
 router=ROOT/'assets/js/router.js'
 router.write_text("""/* Static routes resolve from the deployed root and preserve subdirectory hosting. */
 (() => {
@@ -171,7 +171,7 @@ router.write_text("""/* Static routes resolve from the deployed root and preserv
 index=ROOT/'index.html'
 index.write_text(index.read_text().replace('./pages/01-home-brand/home.html','./pages/01-home-brand/home.html'))
 
-# Move vendor references recorded in manifests to their new locations.
+# Cập nhật tham chiếu thư viện trong manifest sang vị trí mới.
 for manifest in [ROOT/'assets/vendor-manifest.json']:
     if manifest.exists():
         data=json.loads(manifest.read_text())
@@ -179,11 +179,11 @@ for manifest in [ROOT/'assets/vendor-manifest.json']:
             old=item['local']; item['local']=old.replace('assets/vendor/','assets/css/vendor/' if old.endswith('.css') else 'assets/js/vendor/' if old.endswith('.js') else 'assets/fonts/')
         manifest.write_text(json.dumps(data,indent=2)+'\n')
 
-# Update bundle builder to use canonical page routes and include static support files.
+# Cập nhật trình build sử dụng route chuẩn và đóng gói đầy đủ tệp tĩnh hỗ trợ.
 build=ROOT/'tools/build.py'
 build.write_text('''"""Produce the static bundle without archives, backups, tests, or tooling."""\nfrom pathlib import Path\nimport json, shutil\nroot=Path(__file__).resolve().parent.parent\nout=root/"dist"\nif out.exists(): shutil.rmtree(out)\nout.mkdir()\nfor name in ("index.html", "routes.json", "netlify.toml", "vercel.json"):\n p=root/name\n if p.exists(): shutil.copy2(p,out/name)\nfor name in ("assets", "pages", "design-system"):\n p=root/name\n if p.exists(): shutil.copytree(p,out/name)\narchive=root/"archive"\nif archive.exists():\n (out/"archive").mkdir()\n for page in archive.glob("*.html"): shutil.copy2(page,out/"archive"/page.name)\n(out/".nojekyll").touch()\nprint(f"Built {len(list(out.rglob(\"*.html\")))-1} screens into {out}")\n''')
 
-# Persist migration mapping for audit/docs and tools.
+# Lưu bảng ánh xạ di chuyển phục vụ kiểm tra, tài liệu và công cụ.
 (ROOT/'data').mkdir(exist_ok=True)
 (ROOT/'data/screen-mapping.json').write_text(json.dumps({'screens':old_to_new},ensure_ascii=False,indent=2)+'\n')
 print(f'Moved {len(moves)} screens; reorganized assets and documentation.')

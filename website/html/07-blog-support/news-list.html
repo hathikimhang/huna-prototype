@@ -3,12 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/brand/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/brand/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/brand/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/brand/favicon-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/brand/favicon-512x512.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/brand/favicon-180x180.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon-website.svg">
+  <link rel="icon" type="image/png" href="../../assets/icons/favicon-website.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/favicon-website.png">
   <title>Huna — Tạp Chí &amp; Tin Tức (FE30.01)</title>
   <script src="../../assets/js/vendor/5bff49eb5fe8201e.js"></script>
   <script id="tailwind-config" src="../../assets/js/tailwind-config.js"></script>
@@ -27,10 +24,10 @@
 </head>
 <body class="bg-light-background text-light-on-background font-body antialiased">
 
-  <!-- Root Auto-Layout Frame (Desktop 1440px) -->
+  <!-- Khung bố cục gốc (Desktop 1440px) -->
   <div id="mira-page-shell" class="min-h-[1024px] w-full flex flex-col bg-light-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-    <!-- 1. Top Announcement Bar (Shared Shell) -->
+    <!-- 1. Thanh thông báo đầu trang (Khung dùng chung) -->
     <aside id="announcement-bar" aria-label="Khuyến mãi" class="w-full bg-light-primary text-light-on-primary py-unit-sm px-unit-md">
       <div class="max-w-[1440px] mx-auto flex items-center justify-center text-center">
         <p class="font-body text-body-sm tracking-wide text-balance" data-design-text-token="body-sm">
@@ -39,16 +36,16 @@
       </div>
     </aside>
 
-    <!-- 2. Primary Header & Navigation (Shared Shell) -->
+    <!-- 2. Header và thanh điều hướng chính (Khung dùng chung) -->
     <header id="site-header" class="w-full bg-light-background border-b border-light-outline-variant">
       <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-md flex items-center justify-between gap-unit-lg">
 
-        <!-- Brand Wordmark -->
+        <!-- Logo chữ thương hiệu -->
         <a href="../../pages/01-home-brand/home.html" id="brand-logo" class="flex items-center gap-unit-sm shrink-0">
           <img src="/assets/images/brand/huna-logo-pink.png" alt="Huna — Fashion &amp; Jewelry" class="h-10 md:h-11 w-auto object-contain select-none">
         </a>
 
-        <!-- Navigation Items (Desktop) -->
+        <!-- Các mục điều hướng chính (Desktop) -->
         <nav id="primary-nav" aria-label="Điều hướng chính" class="hidden lg:flex items-center justify-center gap-unit-lg">
           <a href="../../pages/01-home-brand/about.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
             <span data-design-text-token="body-md">Về chúng tôi</span>
@@ -90,24 +87,24 @@
           </a>
         </nav>
 
-        <!-- Utility Actions -->
+        <!-- Các nút tiện ích -->
         <div id="header-actions" class="flex items-center gap-unit-sm shrink-0">
-          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">search</span>
           </button>
 
-          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">account_circle</span>
           </button>
 
-          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Danh sách yêu thích (0 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Danh sách yêu thích (0 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">favorite</span>
             <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
               <span data-design-text-token="label-sm">0</span>
             </span>
           </button>
 
-          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Giỏ hàng (0 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Giỏ hàng (0 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">shopping_cart</span>
             <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
               <span data-design-text-token="label-sm">0</span>
@@ -118,7 +115,7 @@
       </div>
     </header>
 
-    <!-- Reusable Component: Page Title Banner -->
+    <!-- Component dùng chung: Banner tiêu đề trang -->
     <section data-component-id="page-title-banner" data-component-type="banner" data-component-variant="page-title" aria-label="Tiêu đề trang Tạp Chí Huna" class="relative w-full h-[180px] md:h-[220px] overflow-hidden bg-light-on-surface">
       <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Không gian trưng bày Huna" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy"><div class="absolute inset-0 w-full h-full bg-light-on-surface/70" aria-hidden="true"></div>
       <div class="relative z-10 h-full max-w-[1440px] w-full mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col items-center justify-center text-center gap-unit-xs">
@@ -131,14 +128,14 @@
       </div>
     </section>
 
-    <!-- Main Content Flow -->
+    <!-- Luồng nội dung chính -->
     <main id="main-content" class="flex-1 w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-xl flex flex-col gap-unit-2xl pb-unit-3xl">
 
-      <!-- 4. Article Grid (3-Column Reusable Article Cards) -->
+      <!-- 4. Lưới bài viết 3 cột tái sử dụng Article Card -->
       <section id="news-listing-grid" aria-label="Danh sách bài viết" class="flex flex-col gap-unit-2xl">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-x-unit-lg gap-y-unit-2xl items-stretch">
 
-          <!-- Article Card 1 -->
+          <!-- Thẻ bài viết 1 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-1" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/virtual-tryon/diamond-ring-pexels-10799226.webp" alt="Nhẫn vàng tối giản trên tay" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -155,7 +152,7 @@
             </div>
           </a>
 
-          <!-- Article Card 2 -->
+          <!-- Thẻ bài viết 2 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/products/jewelry/gold-necklace-pexels-13924051.webp" alt="Dây chuyền vàng phối cùng áo lụa trắng" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -172,7 +169,7 @@
             </div>
           </a>
 
-          <!-- Article Card 3 -->
+          <!-- Thẻ bài viết 3 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-3" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/products/jewelry/gold-jewelry-pexels-12753202.webp" alt="Vòng tay và nhẫn kim cương trên khay gốm" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -189,7 +186,7 @@
             </div>
           </a>
 
-          <!-- Article Card 4 -->
+          <!-- Thẻ bài viết 4 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-4" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/products/jewelry/diamond-ring-pexels-12427696.webp" alt="Bộ nhẫn vàng điêu khắc trên khối đá xám" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -206,7 +203,7 @@
             </div>
           </a>
 
-          <!-- Article Card 5 -->
+          <!-- Thẻ bài viết 5 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-5" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/products/jewelry/gold-necklace-pexels-4889719.webp" alt="Mặt dây chuyền tròn vàng hồng với váy trắng" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -223,7 +220,7 @@
             </div>
           </a>
 
-          <!-- Article Card 6 -->
+          <!-- Thẻ bài viết 6 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-6" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/products/jewelry/diamond-ring-pexels-12427696.webp" alt="Vòng tay tennis kim cương và nhẫn cưới" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm flex items-center gap-unit-xs">
@@ -241,7 +238,7 @@
             </div>
           </a>
 
-          <!-- Article Card 7 -->
+          <!-- Thẻ bài viết 7 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-7" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/products/jewelry/gold-bracelet-pexels-14509641.webp" alt="Người mẫu đeo vòng tay vàng 18K với áo lụa xanh" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -258,7 +255,7 @@
             </div>
           </a>
 
-          <!-- Article Card 8 -->
+          <!-- Thẻ bài viết 8 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-8" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/illustrations/silk-fabric-pexels-8465934.webp" alt="Vải lụa tơ tằm màu kem và kẹp tóc vàng" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -275,7 +272,7 @@
             </div>
           </a>
 
-          <!-- Article Card 9 -->
+          <!-- Thẻ bài viết 9 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-9" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp" alt="Khuyên tai ngọc trai baroque trên đá tự nhiên" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -292,7 +289,7 @@
             </div>
           </a>
 
-          <!-- Article Card 10 -->
+          <!-- Thẻ bài viết 10 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-10" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Giá treo tủ đồ tối giản tông kem và be" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -309,7 +306,7 @@
             </div>
           </a>
 
-          <!-- Article Card 11 -->
+          <!-- Thẻ bài viết 11 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-11" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/virtual-tryon/online-shopping-pexels-7007174.webp" alt="Không gian gương thử đồ ảo thông minh Huna" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -326,7 +323,7 @@
             </div>
           </a>
 
-          <!-- Article Card 12 -->
+          <!-- Thẻ bài viết 12 -->
           <a href="../../pages/07-blog-support/blog-post.html?article=article-12" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-unit-md bg-light-background">
             <div class="grid aspect-[3/2] w-full bg-light-surface-container-low overflow-hidden rounded-md">
               <img src="/assets/images/products/jewelry/gold-bracelet-pexels-39144951.webp" alt="Phối vòng tay vàng và nhẫn cho trang phục dạ tiệc" class="col-start-1 row-start-1 w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" decoding="async" loading="lazy"><div class="col-start-1 row-start-1 self-start justify-self-start p-unit-sm">
@@ -345,7 +342,7 @@
 
         </div>
 
-        <!-- 5. Pagination Bar -->
+        <!-- 5. Thanh phân trang -->
         <nav id="news-pagination" aria-label="Phân trang bài viết" class="huna-pagination">
           <a href="?page=1" data-huna-page-target="1" data-huna-nav="prev" aria-label="Trang trước" aria-disabled="true" tabindex="-1" class="huna-pagination-item huna-pagination-arrow is-disabled">
             <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
@@ -360,17 +357,17 @@
 
     </main>
 
-    <!-- 6. Footer (Shared Shell) -->
+    <!-- 6. Chân trang (Khung dùng chung) -->
     <footer id="site-footer" class="w-full bg-light-surface-container-low border-t border-light-outline-variant/50 py-unit-2xl">
       <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-unit-xl">
 
-        <!-- Column 1: Brand -->
+        <!-- Cột 1: Thương hiệu -->
         <div class="flex flex-col gap-unit-md">
           <a href="../../pages/01-home-brand/home.html" class="huna-footer-logo inline-block w-fit"><img src="/assets/images/brand/huna-logo-footer-transparent.png" alt="Huna — Fashion &amp; Jewelry" class="huna-footer-logo-img w-[136px] sm:w-[152px] lg:w-[172px] h-auto object-contain select-none"></a>
           <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Thời Trang &amp; Trang Sức Cao Cấp</p>
         </div>
 
-        <!-- Column 2: About Huna -->
+        <!-- Cột 2: Về Huna -->
         <div class="flex flex-col gap-unit-md">
           <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Về Huna</h3>
           <ul class="flex flex-col gap-unit-sm">
@@ -383,7 +380,7 @@
           </ul>
         </div>
 
-        <!-- Column 3: Our Company -->
+        <!-- Cột 3: Công ty -->
         <div class="flex flex-col gap-unit-md">
           <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Dịch Vụ</h3>
           <ul class="flex flex-col gap-unit-sm">
@@ -395,7 +392,7 @@
           </ul>
         </div>
 
-        <!-- Column 4: Store Details -->
+        <!-- Cột 4: Thông tin cửa hàng -->
         <div class="flex flex-col gap-unit-md">
           <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Thông Tin Cửa Hàng</h3>
           <div class="flex items-center gap-unit-sm">
@@ -415,7 +412,7 @@
           </div>
         </div>
 
-        <!-- Column 5: Follow Us -->
+        <!-- Cột 5: Theo dõi chúng tôi -->
         <div class="flex flex-col gap-unit-md">
           <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Theo Dõi Chúng Tôi</h3>
           <div class="flex items-center gap-unit-md text-light-on-surface">

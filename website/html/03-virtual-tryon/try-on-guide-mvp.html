@@ -3,12 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/brand/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/brand/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/brand/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/brand/favicon-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/brand/favicon-512x512.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/brand/favicon-180x180.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon-website.svg">
+  <link rel="icon" type="image/png" href="../../assets/icons/favicon-website.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/favicon-website.png">
   <title>Huna — Hướng Dẫn Sử Dụng (MVP) | Phòng Thử Đồ Ảo AI</title>
   <script src="../../assets/js/vendor/5bff49eb5fe8201e.js"></script>
   <script id="tailwind-config" src="../../assets/js/tailwind-config.js"></script>
@@ -26,28 +23,22 @@
 </head>
 <body class="bg-light-background text-light-on-background font-body antialiased">
 
-  <!-- Root Auto-Layout Frame (Desktop 1440px) -->
+  <!-- Khung bố cục gốc (Desktop 1440px) -->
   <div id="mira-page-shell" class="min-h-[1024px] w-full flex flex-col bg-light-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-    <!-- 1. Top Announcement Bar (Shared Shell) -->
-    <aside id="announcement-bar" aria-label="Khuyến mãi" class="w-full bg-light-primary text-light-on-primary py-unit-sm px-unit-md">
-      <div class="max-w-[1440px] mx-auto flex items-center justify-center text-center">
-        <p class="font-body text-body-sm font-medium tracking-wide text-balance" data-design-text-token="body-sm">
-          Đặt hàng qua hotline: (028) 3839 9009 | Ưu đãi Bộ Sưu Tập Xuân – Hè
-        </p>
-      </div>
-    </aside>
+    <!-- 1. Thanh thông báo đầu trang (Khung dùng chung) -->
+    <!-- @include website/components/mini-cart-drawer.html -->
 
-    <!-- 2. Primary Header & Navigation (Shared Shell) -->
+    <!-- 2. Header và thanh điều hướng chính (Khung dùng chung) -->
     <header id="site-header" class="w-full bg-light-background border-b border-light-outline-variant">
       <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-md flex items-center justify-between gap-unit-lg">
 
-        <!-- Brand Wordmark -->
+        <!-- Logo chữ thương hiệu -->
         <a href="../../pages/01-home-brand/home.html" id="brand-logo" class="flex items-center gap-unit-sm shrink-0">
           <img src="/assets/images/brand/huna-logo-pink.png" alt="Huna — Fashion &amp; Jewelry" class="h-10 md:h-11 w-auto object-contain select-none">
         </a>
 
-        <!-- Navigation Items (Desktop) -->
+        <!-- Các mục điều hướng chính (Desktop) -->
         <nav id="primary-nav" aria-label="Điều hướng chính" class="hidden lg:flex items-center justify-center gap-unit-lg">
           <a href="../../pages/01-home-brand/about.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
             <span data-design-text-token="body-md">Về chúng tôi</span>
@@ -89,24 +80,24 @@
           </a>
         </nav>
 
-        <!-- Utility Actions -->
+        <!-- Các nút tiện ích -->
         <div id="header-actions" class="flex items-center gap-unit-sm shrink-0">
-          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">search</span>
           </button>
 
-          <a href="../../pages/06-my-account/account-overview.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <a href="../../pages/06-my-account/account-overview.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">account_circle</span>
           </a>
 
-          <a href="../../pages/04-shopping-checkout/wishlist.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Danh sách yêu thích (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <a href="../../pages/04-shopping-checkout/wishlist.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Danh sách yêu thích (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">favorite</span>
             <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
               <span data-design-text-token="label-sm">3</span>
             </span>
           </a>
 
-          <a href="../../pages/04-shopping-checkout/shopping-cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <a href="../../pages/04-shopping-checkout/shopping-cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
             <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">shopping_cart</span>
             <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
               <span data-design-text-token="label-sm">3</span>
@@ -117,7 +108,7 @@
       </div>
     </header>
 
-    <!-- 3. Reusable Component: Page Title Banner -->
+    <!-- 3. Component dùng chung: Banner tiêu đề trang -->
     <section data-component-id="page-title-banner" data-component-type="banner" data-component-variant="page-title" aria-label="Tiêu đề trang Hướng dẫn sử dụng" class="relative w-full h-[180px] md:h-[220px] overflow-hidden bg-light-on-surface">
       <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Không gian trưng bày Huna" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy"><div class="absolute inset-0 w-full h-full bg-light-on-surface/70" aria-hidden="true"></div>
       <div class="relative z-10 h-full max-w-[1440px] w-full mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col items-center justify-center text-center gap-unit-xs">
@@ -130,20 +121,20 @@
       </div>
     </section>
 
-    <!-- 4. Main Content -->
+    <!-- 4. Nội dung chính -->
     <main id="main-content" class="flex-1 w-full bg-light-background">
 
       <!-- 4.1 Section 1: Thử trang phục (Image Left / Text Right) -->
       <section id="try-on-apparel" data-component-id="instruction-section-apparel" data-component-type="guide-section" data-component-variant="alternating-image-text" aria-labelledby="apparel-guide-heading" class="w-full bg-light-background border-b border-light-outline-variant py-unit-2xl lg:py-unit-3xl">
         <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-unit-xl lg:gap-unit-2xl items-center">
 
-          <!-- Media Column (Left) -->
+          <!-- Cột hình ảnh (bên trái) -->
           <div class="lg:col-span-6">
             <div class="relative aspect-[4/5] w-full overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-low">
               <img id="apparel-guide-image" src="/assets/images/products/clothing/woman-blazer-pexels-7578401.webp" alt="Minh họa hướng dẫn thử trang phục bằng hình ảnh tại Huna" class="w-full h-full object-cover object-center transition-opacity duration-state-change" decoding="async" loading="lazy"></div>
           </div>
 
-          <!-- Content Column (Right) -->
+          <!-- Cột nội dung (bên phải) -->
           <div class="lg:col-span-6 flex flex-col gap-unit-lg">
             <div class="flex flex-col gap-unit-xs">
               <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-md">01 — Hướng dẫn thử ảo</span>
@@ -155,17 +146,17 @@
               </p>
             </div>
 
-            <!-- Method Tabs -->
+            <!-- Tab chọn phương thức thử đồ -->
             <div role="tablist" aria-label="Phương thức thử trang phục" class="inline-flex self-start bg-light-surface-container-low border border-light-outline-variant rounded-lg p-1 gap-1">
-              <button type="button" role="tab" aria-selected="true" data-section="apparel" data-method="image" data-component-id="method-tab-active" data-component-type="tab" data-component-variant="method-switch" class="px-unit-md py-unit-sm rounded-full font-body text-label-md font-semibold bg-light-on-surface text-light-on-primary-container transition-colors duration-state-change">
+              <button type="button" role="tab" aria-selected="true" data-section="apparel" data-method="image" data-component-id="method-tab-active" data-component-type="tab" data-component-variant="method-switch" class="px-unit-md py-unit-sm rounded-md font-body text-label-md font-semibold bg-light-on-surface text-light-on-primary-container transition-colors duration-state-change">
                 Thử bằng hình ảnh
               </button>
-              <button type="button" role="tab" aria-selected="false" data-section="apparel" data-method="camera" data-component-id="method-tab-inactive" data-component-type="tab" data-component-variant="method-switch" class="px-unit-md py-unit-sm rounded-full font-body text-label-md font-semibold bg-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <button type="button" role="tab" aria-selected="false" data-section="apparel" data-method="camera" data-component-id="method-tab-inactive" data-component-type="tab" data-component-variant="method-switch" class="px-unit-md py-unit-sm rounded-md font-body text-label-md font-semibold bg-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
                 Thử bằng Camera
               </button>
             </div>
 
-            <!-- Steps Panel: Image (Default) -->
+            <!-- Bảng hướng dẫn từng bước: Chế độ Tải ảnh (mặc định) -->
             <ol id="apparel-panel-image" class="flex flex-col gap-unit-sm">
               <li data-component-id="instruction-step" data-component-type="step-item" data-component-variant="numbered" class="flex items-start gap-unit-md p-unit-md min-h-[104px] rounded-xs border border-light-outline-variant bg-light-surface-container-low">
                 <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-primary text-light-on-primary font-body text-label-md font-bold tabular-nums shrink-0">1</span>
@@ -197,7 +188,7 @@
               </li>
             </ol>
 
-            <!-- Steps Panel: Camera -->
+            <!-- Bảng hướng dẫn từng bước: Chế độ Camera -->
             <ol id="apparel-panel-camera" class="hidden flex-col gap-unit-sm">
               <li data-component-id="instruction-step" data-component-type="step-item" data-component-variant="numbered" class="flex items-start gap-unit-md p-unit-md min-h-[104px] rounded-xs border border-light-outline-variant bg-light-surface-container-low">
                 <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-primary text-light-on-primary font-body text-label-md font-bold tabular-nums shrink-0">1</span>
@@ -230,7 +221,7 @@
             </ol>
 
             <div class="pt-unit-xs">
-              <a href="../../pages/02-product-catalog/clothing-list.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <a href="../../pages/02-product-catalog/clothing-list.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-md font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
                 <span data-design-text-token="label-lg">Thử ngay</span>
               </a>
             </div>
@@ -243,7 +234,7 @@
       <section id="try-on-jewelry" data-component-id="instruction-section-jewelry" data-component-type="guide-section" data-component-variant="alternating-image-text" aria-labelledby="jewelry-guide-heading" class="w-full bg-light-background border-b border-light-outline-variant py-unit-2xl lg:py-unit-3xl">
         <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-unit-xl lg:gap-unit-2xl items-center">
 
-          <!-- Content Column (Left on Desktop) -->
+          <!-- Cột nội dung (bên trái trên Desktop) -->
           <div class="lg:col-span-6 lg:order-1 order-2 flex flex-col gap-unit-lg">
             <div class="flex flex-col gap-unit-xs">
               <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-md">02 — Hướng dẫn thử ảo</span>
@@ -255,17 +246,17 @@
               </p>
             </div>
 
-            <!-- Method Tabs -->
+            <!-- Tab chọn phương thức thử đồ -->
             <div role="tablist" aria-label="Phương thức thử trang sức" class="inline-flex self-start bg-light-surface-container-low border border-light-outline-variant rounded-lg p-1 gap-1">
-              <button type="button" role="tab" aria-selected="true" data-section="jewelry" data-method="image" data-component-id="method-tab-active" data-component-type="tab" data-component-variant="method-switch" class="px-unit-md py-unit-sm rounded-full font-body text-label-md font-semibold bg-light-on-surface text-light-on-primary-container transition-colors duration-state-change">
+              <button type="button" role="tab" aria-selected="true" data-section="jewelry" data-method="image" data-component-id="method-tab-active" data-component-type="tab" data-component-variant="method-switch" class="px-unit-md py-unit-sm rounded-md font-body text-label-md font-semibold bg-light-on-surface text-light-on-primary-container transition-colors duration-state-change">
                 Thử bằng hình ảnh
               </button>
-              <button type="button" role="tab" aria-selected="false" data-section="jewelry" data-method="camera" data-component-id="method-tab-inactive" data-component-type="tab" data-component-variant="method-switch" class="px-unit-md py-unit-sm rounded-full font-body text-label-md font-semibold bg-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <button type="button" role="tab" aria-selected="false" data-section="jewelry" data-method="camera" data-component-id="method-tab-inactive" data-component-type="tab" data-component-variant="method-switch" class="px-unit-md py-unit-sm rounded-md font-body text-label-md font-semibold bg-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
                 Thử bằng Camera
               </button>
             </div>
 
-            <!-- Steps Panel: Image (Default) -->
+            <!-- Bảng hướng dẫn từng bước: Chế độ Tải ảnh (mặc định) -->
             <ol id="jewelry-panel-image" class="flex flex-col gap-unit-sm">
               <li data-component-id="instruction-step" data-component-type="step-item" data-component-variant="numbered" class="flex items-start gap-unit-md p-unit-md min-h-[104px] rounded-xs border border-light-outline-variant bg-light-surface-container-low">
                 <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-primary text-light-on-primary font-body text-label-md font-bold tabular-nums shrink-0">1</span>
@@ -297,7 +288,7 @@
               </li>
             </ol>
 
-            <!-- Steps Panel: Camera -->
+            <!-- Bảng hướng dẫn từng bước: Chế độ Camera -->
             <ol id="jewelry-panel-camera" class="hidden flex-col gap-unit-sm">
               <li data-component-id="instruction-step" data-component-type="step-item" data-component-variant="numbered" class="flex items-start gap-unit-md p-unit-md min-h-[104px] rounded-xs border border-light-outline-variant bg-light-surface-container-low">
                 <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-primary text-light-on-primary font-body text-label-md font-bold tabular-nums shrink-0">1</span>
@@ -330,13 +321,13 @@
             </ol>
 
             <div class="pt-unit-xs">
-              <a href="../../pages/02-product-catalog/jewelry-list.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <a href="../../pages/02-product-catalog/jewelry-list.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-md font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
                 <span data-design-text-token="label-lg">Thử ngay</span>
               </a>
             </div>
           </div>
 
-          <!-- Media Column (Right on Desktop) -->
+          <!-- Cột hình ảnh (bên phải trên Desktop) -->
           <div class="lg:col-span-6 lg:order-2 order-1">
             <div class="relative aspect-[4/5] w-full overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-low">
               <img id="jewelry-guide-image" src="/assets/images/products/jewelry/pearl-earrings-pexels-36823005.webp" alt="Minh họa hướng dẫn thử trang sức bằng hình ảnh tại Huna" class="w-full h-full object-cover object-center transition-opacity duration-state-change" decoding="async" loading="lazy"></div>
@@ -358,9 +349,9 @@
             </p>
           </div>
 
-          <!-- 2x2 Grid -->
+          <!-- Lưới 2x2 -->
           <div class="grid grid-cols-1 md:grid-cols-2 border border-light-outline-variant rounded-lg bg-light-background overflow-hidden">
-            <!-- Tip 1 -->
+            <!-- Mẹo 1 -->
             <div data-component-id="tips-card" data-component-type="card" data-component-variant="tip-hairline" class="flex items-start gap-unit-md p-unit-lg lg:p-unit-xl border-b border-light-outline-variant md:border-r">
               <div class="w-11 h-11 rounded-full bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
                 <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">light_mode</span>
@@ -373,7 +364,7 @@
               </div>
             </div>
 
-            <!-- Tip 2 -->
+            <!-- Mẹo 2 -->
             <div data-component-id="tips-card" data-component-type="card" data-component-variant="tip-hairline" class="flex items-start gap-unit-md p-unit-lg lg:p-unit-xl border-b border-light-outline-variant">
               <div class="w-11 h-11 rounded-full bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
                 <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">high_quality</span>
@@ -386,7 +377,7 @@
               </div>
             </div>
 
-            <!-- Tip 3 -->
+            <!-- Mẹo 3 -->
             <div data-component-id="tips-card" data-component-type="card" data-component-variant="tip-hairline" class="flex items-start gap-unit-md p-unit-lg lg:p-unit-xl border-b md:border-b-0 md:border-r border-light-outline-variant">
               <div class="w-11 h-11 rounded-full bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
                 <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">photo_camera</span>
@@ -399,7 +390,7 @@
               </div>
             </div>
 
-            <!-- Tip 4 -->
+            <!-- Mẹo 4 -->
             <div data-component-id="tips-card" data-component-type="card" data-component-variant="tip-hairline" class="flex items-start gap-unit-md p-unit-lg lg:p-unit-xl">
               <div class="w-11 h-11 rounded-full bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
                 <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">accessibility_new</span>
@@ -415,7 +406,7 @@
         </div>
       </section>
 
-      <!-- 4.5 FAQ Section (Accordion Component - All 6 Closed by Default) -->
+      <!-- 4.5 Khu vực câu hỏi thường gặp (Accordion - đóng mặc định cả 6 mục) -->
       <section aria-labelledby="faq-heading" class="w-full bg-light-background border-b border-light-outline-variant py-unit-2xl lg:py-unit-3xl">
         <div class="max-w-[960px] mx-auto px-unit-md md:px-unit-xl flex flex-col gap-unit-xl">
           <div class="flex flex-col items-center text-center gap-unit-xs">
@@ -426,7 +417,7 @@
           </div>
 
           <div class="flex flex-col border-t border-light-outline-variant">
-            <!-- FAQ 1 -->
+            <!-- Câu hỏi thường gặp 1 -->
             <div data-component-id="faq-accordion" data-component-type="accordion" data-component-variant="faq-item" class="border-b border-light-outline-variant">
               <button type="button" aria-expanded="false" aria-controls="faq-answer-1" class="faq-trigger w-full flex items-center justify-between gap-unit-md py-unit-lg text-left group">
                 <span class="font-body text-title-md font-semibold text-light-on-surface group-hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
@@ -441,7 +432,7 @@
               </div>
             </div>
 
-            <!-- FAQ 2 -->
+            <!-- Câu hỏi thường gặp 2 -->
             <div data-component-id="faq-accordion" data-component-type="accordion" data-component-variant="faq-item" class="border-b border-light-outline-variant">
               <button type="button" aria-expanded="false" aria-controls="faq-answer-2" class="faq-trigger w-full flex items-center justify-between gap-unit-md py-unit-lg text-left group">
                 <span class="font-body text-title-md font-semibold text-light-on-surface group-hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
@@ -456,7 +447,7 @@
               </div>
             </div>
 
-            <!-- FAQ 3 -->
+            <!-- Câu hỏi thường gặp 3 -->
             <div data-component-id="faq-accordion" data-component-type="accordion" data-component-variant="faq-item" class="border-b border-light-outline-variant">
               <button type="button" aria-expanded="false" aria-controls="faq-answer-3" class="faq-trigger w-full flex items-center justify-between gap-unit-md py-unit-lg text-left group">
                 <span class="font-body text-title-md font-semibold text-light-on-surface group-hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
@@ -471,7 +462,7 @@
               </div>
             </div>
 
-            <!-- FAQ 4 -->
+            <!-- Câu hỏi thường gặp 4 -->
             <div data-component-id="faq-accordion" data-component-type="accordion" data-component-variant="faq-item" class="border-b border-light-outline-variant">
               <button type="button" aria-expanded="false" aria-controls="faq-answer-4" class="faq-trigger w-full flex items-center justify-between gap-unit-md py-unit-lg text-left group">
                 <span class="font-body text-title-md font-semibold text-light-on-surface group-hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
@@ -486,7 +477,7 @@
               </div>
             </div>
 
-            <!-- FAQ 5 -->
+            <!-- Câu hỏi thường gặp 5 -->
             <div data-component-id="faq-accordion" data-component-type="accordion" data-component-variant="faq-item" class="border-b border-light-outline-variant">
               <button type="button" aria-expanded="false" aria-controls="faq-answer-5" class="faq-trigger w-full flex items-center justify-between gap-unit-md py-unit-lg text-left group">
                 <span class="font-body text-title-md font-semibold text-light-on-surface group-hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
@@ -501,7 +492,7 @@
               </div>
             </div>
 
-            <!-- FAQ 6 -->
+            <!-- Câu hỏi thường gặp 6 -->
             <div data-component-id="faq-accordion" data-component-type="accordion" data-component-variant="faq-item" class="border-b border-light-outline-variant">
               <button type="button" aria-expanded="false" aria-controls="faq-answer-6" class="faq-trigger w-full flex items-center justify-between gap-unit-md py-unit-lg text-left group">
                 <span class="font-body text-title-md font-semibold text-light-on-surface group-hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="title-md">
@@ -519,7 +510,7 @@
         </div>
       </section>
 
-      <!-- 4.6 Bottom CTA Section (50/50 Split) -->
+      <!-- 4.6 Khu vực kêu gọi hành động cuối trang (chia đôi 50/50) -->
       <section aria-labelledby="bottom-cta-heading" class="w-full bg-light-surface-container-low py-unit-2xl lg:py-unit-3xl">
         <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-unit-xl lg:gap-unit-2xl items-center">
           <div class="lg:col-span-6">
@@ -535,7 +526,7 @@
               Khám phá diện mạo mới cùng Huna.
             </p>
             <div class="pt-unit-xs">
-              <a href="../../pages/02-product-catalog/clothing-list.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <a href="../../pages/02-product-catalog/clothing-list.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-md font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
                 <span data-design-text-token="label-lg">Đến phòng thử ảo</span>
               </a>
             </div>
@@ -545,17 +536,17 @@
 
     </main>
 
-    <!-- 5. Footer (Shared Shell) -->
+    <!-- 5. Chân trang (Khung dùng chung) -->
     <footer id="site-footer" class="w-full bg-light-surface-container-low border-t border-light-outline-variant py-unit-2xl">
       <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-unit-xl">
 
-        <!-- Column 1: Brand -->
+        <!-- Cột 1: Thương hiệu -->
         <div class="flex flex-col gap-unit-md">
           <a href="../../pages/01-home-brand/home.html" class="huna-footer-logo inline-block w-fit"><img src="/assets/images/brand/huna-logo-footer-transparent.png" alt="Huna — Fashion &amp; Jewelry" class="huna-footer-logo-img w-[136px] sm:w-[152px] lg:w-[172px] h-auto object-contain select-none"></a>
           <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Thời Trang &amp; Trang Sức Cao Cấp</p>
         </div>
 
-        <!-- Column 2: About Huna -->
+        <!-- Cột 2: Về Huna -->
         <div class="flex flex-col gap-unit-md">
           <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Về Huna</h3>
           <ul class="flex flex-col gap-unit-sm">
@@ -568,7 +559,7 @@
           </ul>
         </div>
 
-        <!-- Column 3: Our Company -->
+        <!-- Cột 3: Công ty -->
         <div class="flex flex-col gap-unit-md">
           <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Dịch Vụ</h3>
           <ul class="flex flex-col gap-unit-sm">
@@ -580,7 +571,7 @@
           </ul>
         </div>
 
-        <!-- Column 4: Store Details -->
+        <!-- Cột 4: Thông tin cửa hàng -->
         <div class="flex flex-col gap-unit-md">
           <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Thông Tin Cửa Hàng</h3>
           <div class="flex items-center gap-unit-sm">
@@ -600,7 +591,7 @@
           </div>
         </div>
 
-        <!-- Column 5: Follow Us -->
+        <!-- Cột 5: Theo dõi chúng tôi -->
         <div class="flex flex-col gap-unit-md">
           <h3 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Theo Dõi Chúng Tôi</h3>
           <div class="flex items-center gap-unit-md text-light-on-surface">
@@ -636,7 +627,7 @@
 
   </div>
 
-  <script data-stitch-original-script="d61768f284c39b49===../../images/pdp_blazer_model_front.webp|||6a1ce096e5be2638===../../images/blog_ai_mirror_studio.webp|||c466e5011c1eac35===../../images/jewelry_pearl_earrings.webp|||9dca8beed3b93263===../../images/about_editorial_portrait.webp" src="../../assets/js/pages/03-virtual-tryon/try-on-guide-mvp.inline-1.js"></script>
+  <script data-stitch-original-script="d61768f284c39b49===../../images/pdp_blazer_model_front.webp|||6a1ce096e5be2638===../../images/blog_ai_mirror_studio.webp|||c466e5011c1eac35===../../images/jewelry_pearl_earrings.webp|||9dca8beed3b93263===../../images/about_editorial_portrait.webp" src="../../assets/js/pages/03-virtual-tryon/try-on-guide-mvp.js"></script>
 
 
 

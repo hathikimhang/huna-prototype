@@ -1,4 +1,4 @@
-/* Ephemeral local Admin Auth Server bootstrap for CMS tests (no hardcoded credentials). */
+/* Khởi tạo máy chủ xác thực Admin cục bộ tạm thời cho kiểm thử CMS (không hardcode mật khẩu). */
 const crypto = require('node:crypto');
 const http = require('node:http');
 const net = require('node:net');

@@ -1,0 +1,42 @@
+<main class="auth-page" id="login-main">
+  <section class="auth-card" aria-labelledby="login-heading">
+    <div class="auth-brand">
+      <span class="auth-heading-icon material-symbols-outlined" aria-hidden="true">shield_person</span>
+      <h1 id="login-heading" class="admin-title">Đăng nhập quản trị</h1>
+      <p class="auth-subtitle">Chào mừng trở lại. Vui lòng nhập thông tin tài khoản nội bộ.</p>
+    </div>
+
+    <div id="login-feedback" class="admin-hint error mb-4" role="alert" hidden></div>
+
+    <form id="login-form" class="auth-form" novalidate>
+      <div class="admin-field">
+        <label for="login-username">Email đăng nhập <span class="field-req" aria-hidden="true">*</span></label>
+        <input id="login-username" name="username" type="email" autocomplete="username" class="admin-input" placeholder="admin@huna.vn" required>
+      </div>
+
+      <div class="admin-field">
+        <label for="password-input">Mật khẩu <span class="field-req" aria-hidden="true">*</span></label>
+        <div class="auth-password-wrap">
+          <input id="password-input" name="password" type="password" autocomplete="current-password" class="admin-input" placeholder="Nhập mật khẩu quản trị" required>
+          <button type="button" id="toggle-password" class="auth-password-toggle" aria-label="Hiện hoặc ẩn mật khẩu">
+            <span id="toggle-password-icon" class="material-symbols-outlined" aria-hidden="true">visibility</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="auth-row">
+        <label class="admin-check">
+          <input type="checkbox" id="login-remember" disabled>
+          <span>Ghi nhớ đăng nhập</span>
+        </label>
+        <a class="auth-link" href="#/forgot-password">Quên mật khẩu?</a>
+      </div>
+
+      <button type="submit" class="admin-button primary w-full">Đăng nhập</button>
+    </form>
+
+    <div class="auth-footer">
+      <p class="mt-2"><a class="auth-link" href="../01-home-brand/home.html">← Quay lại Website khách hàng</a></p>
+    </div>
+  </section>
+</main>

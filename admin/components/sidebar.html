@@ -1,0 +1,141 @@
+<aside class="admin-sidebar" id="admin-sidebar">
+  <div class="admin-brand">
+    <a class="admin-brand-link" href="#/dashboard" aria-label="HUNA Admin Dashboard">
+      <img class="admin-brand-logo" src="../../assets/images/brand/huna-logo-footer-transparent.png" alt="HUNA">
+      <span class="admin-brand-mark" aria-hidden="true">H</span>
+      <span class="admin-brand-badge">Admin</span>
+    </a>
+    <button type="button" class="admin-button small mobile-close" data-action="sidebar-close" aria-label="Đóng menu">
+      <span class="material-symbols-outlined" aria-hidden="true">close</span>
+    </button>
+  </div>
+  <nav class="admin-nav" aria-label="Menu quản trị HUNA">
+    <div class="admin-nav-divider">Tổng quan</div>
+    <a href="#/dashboard" data-nav="dashboard" title="Tổng quan">
+      <span class="material-symbols-outlined" aria-hidden="true">dashboard</span>
+      <span class="nav-text">Dashboard</span>
+    </a>
+
+    <div class="admin-nav-divider">Kinh doanh</div>
+    <details class="admin-nav-group" open data-nav-group="products">
+      <summary>
+        <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
+        <span class="nav-text">Sản phẩm</span>
+        <span class="material-symbols-outlined nav-chevron" aria-hidden="true">expand_more</span>
+      </summary>
+      <div class="admin-nav-submenu">
+        <a href="#/products" data-nav="products">Danh sách sản phẩm</a>
+        <a href="#/products/new-apparel" data-nav="products-new-apparel">Thêm trang phục</a>
+        <a href="#/products/new-jewelry" data-nav="products-new-jewelry">Thêm trang sức</a>
+        <a href="#/categories" data-nav="categories">Danh mục sản phẩm</a>
+        <a href="#/attributes" data-nav="attributes">Thuộc tính</a>
+        <a href="#/variations" data-nav="variations">Biến thể</a>
+        <a href="#/inventory" data-nav="inventory">Tồn kho</a>
+      </div>
+    </details>
+
+    <a href="#/collections" data-nav="collections" title="Bộ sưu tập">
+      <span class="material-symbols-outlined" aria-hidden="true">style</span>
+      <span class="nav-text">Bộ sưu tập</span>
+    </a>
+
+    <a href="#/orders" data-nav="orders" title="Đơn hàng">
+      <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+      <span class="nav-text">Đơn hàng</span>
+      <span class="admin-nav-badge" id="admin-sidebar-orders-badge" hidden>0</span>
+    </a>
+
+    <details class="admin-nav-group" data-nav-group="customers">
+      <summary>
+        <span class="material-symbols-outlined" aria-hidden="true">group</span>
+        <span class="nav-text">Khách hàng</span>
+        <span class="material-symbols-outlined nav-chevron" aria-hidden="true">expand_more</span>
+      </summary>
+      <div class="admin-nav-submenu">
+        <a href="#/customers" data-nav="customers">Danh sách khách hàng</a>
+        <a href="#/customer-tiers" data-nav="customer-tiers">Hạng thành viên</a>
+      </div>
+    </details>
+
+    <a href="#/promotions" data-nav="promotions" title="Khuyến mãi">
+      <span class="material-symbols-outlined" aria-hidden="true">sell</span>
+      <span class="nav-text">Khuyến mãi</span>
+    </a>
+
+    <div class="admin-nav-divider">Trải nghiệm &amp; AI</div>
+    <a href="#/tryon-config" data-nav="tryon-config" title="Thử đồ ảo">
+      <span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span>
+      <span class="nav-text">Thử đồ ảo</span>
+    </a>
+
+    <details class="admin-nav-group" data-nav-group="personalization">
+      <summary>
+        <span class="material-symbols-outlined" aria-hidden="true">recommend</span>
+        <span class="nav-text">Cá nhân hóa</span>
+        <span class="material-symbols-outlined nav-chevron" aria-hidden="true">expand_more</span>
+      </summary>
+      <div class="admin-nav-submenu">
+        <a href="#/personalization-behavior" data-nav="personalization-behavior">Hành vi người dùng</a>
+        <a href="#/personalization-settings" data-nav="personalization-settings">Cấu hình gợi ý</a>
+        <a href="#/personalization-test" data-nav="personalization-test">Kiểm thử gợi ý</a>
+      </div>
+    </details>
+
+    <div class="admin-nav-divider">Nội dung &amp; Giao diện</div>
+    <a href="#/posts" data-nav="posts" title="Bài viết">
+      <span class="material-symbols-outlined" aria-hidden="true">article</span>
+      <span class="nav-text">Bài viết</span>
+    </a>
+    <a href="#/pages" data-nav="pages" title="Trang nội dung">
+      <span class="material-symbols-outlined" aria-hidden="true">description</span>
+      <span class="nav-text">Trang nội dung</span>
+    </a>
+    <a href="#/media-library" data-nav="media-library" title="Thư viện Media">
+      <span class="material-symbols-outlined" aria-hidden="true">photo_library</span>
+      <span class="nav-text">Thư viện Media</span>
+    </a>
+    <details class="admin-nav-group" data-nav-group="appearance">
+      <summary>
+        <span class="material-symbols-outlined" aria-hidden="true">palette</span>
+        <span class="nav-text">Giao diện</span>
+        <span class="material-symbols-outlined nav-chevron" aria-hidden="true">expand_more</span>
+      </summary>
+      <div class="admin-nav-submenu">
+        <a href="#/appearance-menus" data-nav="appearance-menus">Menu điều hướng</a>
+        <a href="#/site-identity" data-nav="site-identity">Nhận diện Website</a>
+        <a href="#/admin-branding" data-nav="admin-branding">Nhận diện Admin</a>
+      </div>
+    </details>
+
+    <div class="admin-nav-divider">Vận hành &amp; Hệ thống</div>
+    <a href="#/contacts" data-nav="contacts" title="Liên hệ">
+      <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+      <span class="nav-text">Liên hệ</span>
+    </a>
+    <details class="admin-nav-group" data-nav-group="reports">
+      <summary>
+        <span class="material-symbols-outlined" aria-hidden="true">bar_chart</span>
+        <span class="nav-text">Báo cáo &amp; Thống kê</span>
+        <span class="material-symbols-outlined nav-chevron" aria-hidden="true">expand_more</span>
+      </summary>
+      <div class="admin-nav-submenu">
+        <a href="#/reports" data-nav="reports">Báo cáo bán hàng</a>
+        <a href="#/analytics" data-nav="analytics">Báo cáo thử đồ ảo</a>
+      </div>
+    </details>
+    <a href="#/users" data-nav="users" title="Người dùng &amp; Quyền">
+      <span class="material-symbols-outlined" aria-hidden="true">admin_panel_settings</span>
+      <span class="nav-text">Người dùng &amp; Quyền</span>
+    </a>
+    <a href="#/settings" data-nav="settings" title="Cài đặt hệ thống">
+      <span class="material-symbols-outlined" aria-hidden="true">settings</span>
+      <span class="nav-text">Cài đặt</span>
+    </a>
+  </nav>
+  <div class="admin-sidebar-footer">
+    <span class="nav-text">HUNA CMS · v2.0</span>
+    <button type="button" class="admin-button small ghost" data-action="logout-confirm" aria-label="Đăng xuất có xác nhận" title="Đăng xuất">
+      <span class="material-symbols-outlined" aria-hidden="true">logout</span>
+    </button>
+  </div>
+</aside>

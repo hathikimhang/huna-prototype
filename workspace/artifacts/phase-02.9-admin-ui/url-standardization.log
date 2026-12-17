@@ -1,0 +1,9 @@
+PASS Website http://localhost:50514/ -> Homepage
+PASS Unauthenticated /admin -> /admin/#/login with assets loaded
+PASS Route guard blocks unauthorized /admin/* (401)
+PASS Login at /admin/#/login -> /admin/#/dashboard
+PASS Hash routing, page refresh (0 404) & images across /admin/#/products, media-library, settings
+PASS Admin "Xem website" link -> Website Homepage + reload OK
+PASS Legacy URL /pages/09-admin/index.html#/dashboard works cleanly
+PASS Subpath /dist/admin/#/products works cleanly
+PASS Zero page errors, console errors, and 404 assets

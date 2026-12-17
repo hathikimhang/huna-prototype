@@ -1,4 +1,4 @@
-/* Mock order/account views reuse exported DOM templates. Persist only fictional account records. */
+/* Các trang đơn hàng/tài khoản mẫu tái sử dụng DOM template sẵn có, chỉ lưu dữ liệu tài khoản giả lập. */
 (() => {
  const api=HunaProto, state=api.getState();
  const $=id=>document.getElementById(id), money=n=>Number(n||0).toLocaleString('vi-VN')+'₫';
@@ -39,13 +39,7 @@
    }));
   }
  }
- // Mock profile values: no entered identity, password or address is persisted.
- if($('profile-form')){
-  if(state.profileSaved){set('profile-success','Thông tin tài khoản Demo đã được lưu.');}
-  $('profile-form').addEventListener('submit',()=>{
-   if($('prof-name').value.trim().length>=2 && HunaValidation.isValidPhone($('prof-phone').value)){state.profileSaved=true;api.saveState(state);}
-  });
- }
+ // Chức năng hồ sơ cá nhân được xử lý trực tiếp tại account-profile.js với dữ liệu tài khoản thực tế.
  if($('address-cards-list')){
   const list=$('address-cards-list'), form=$('new-address-form');
   const template=list.firstElementChild.cloneNode(true);

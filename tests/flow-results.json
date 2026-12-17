@@ -1,8 +1,7 @@
 [
   {
     "name": "Homepage entry point, query preserved, header/footer routing",
-    "status": "FAIL",
-    "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/pages/02-product-catalog/clothing-list.html\" until \"load\"\n  navigated to \"http://127.0.0.1:4185/pages/02-product-catalog/clothing-list.html?lang=vi&page=1\"\n============================================================"
+    "status": "PASS"
   },
   {
     "name": "Header search loading, results, Enter and result product identity",
@@ -30,8 +29,7 @@
   },
   {
     "name": "Guest checkout only selected items, success, order detail and leftover cart",
-    "status": "FAIL",
-    "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/pages/04-shopping-checkout/checkout.html\" until \"load\"\n============================================================"
+    "status": "PASS"
   },
   {
     "name": "Email OTP invalid, valid, reset password success",

@@ -1,12 +1,9 @@
 <!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/brand/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/brand/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/brand/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/brand/favicon-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/brand/favicon-512x512.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/brand/favicon-180x180.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon-website.svg">
+  <link rel="icon" type="image/png" href="../../assets/icons/favicon-website.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/favicon-website.png">
   <title>Huna — Chính Sách Bảo Mật | Huna Fashion &amp; Fine Jewelry</title>
   <script src="../../assets/js/vendor/5bff49eb5fe8201e.js"></script>
   <script id="tailwind-config" src="../../assets/js/tailwind-config.js"></script>
@@ -26,45 +23,13 @@
 
   <div id="mira-page-shell" data-component-id="policy-page-template" class="min-h-[1024px] w-full flex flex-col bg-light-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-    <!-- 1. Top Announcement Bar -->
-    <aside id="announcement-bar" aria-label="Khuyến mãi" class="w-full bg-light-primary text-light-on-primary py-unit-sm px-unit-md">
-      <div class="max-w-[1440px] mx-auto flex items-center justify-center text-center">
-        <p class="font-body text-body-sm font-medium tracking-wide text-balance" data-design-text-token="body-sm">
-          Đặt hàng qua hotline: (028) 3839 9009 | Ưu đãi Bộ Sưu Tập Xuân – Hè
-        </p>
-      </div>
-    </aside>
+    <!-- 1. Thanh thông báo đầu trang -->
+    <!-- @include website/components/mini-cart-drawer.html -->
 
-    <!-- 2. Shared Header -->
-    <header id="site-header" class="sticky top-0 z-40 w-full bg-light-background border-b border-light-outline-variant">
-      <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-md flex items-center justify-between gap-unit-lg">
-        <a href="../../pages/01-home-brand/home.html" id="brand-logo" class="flex items-center gap-unit-sm shrink-0">
-          <img src="/assets/images/brand/huna-logo-pink.png" alt="Huna — Fashion &amp; Jewelry" class="h-10 md:h-11 w-auto object-contain select-none">
-        </a>
-        <nav id="primary-nav" aria-label="Điều hướng chính" class="hidden lg:flex items-center justify-center gap-unit-lg">
-          <a href="../../pages/01-home-brand/about.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-on-surface transition-colors whitespace-nowrap"><span data-design-text-token="body-md">Về chúng tôi</span></a>
-          <a href="../../pages/02-product-catalog/clothing-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-on-surface transition-colors whitespace-nowrap"><span data-design-text-token="body-md">Trang phục</span><span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span></a>
-          <a href="../../pages/02-product-catalog/jewelry-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-on-surface transition-colors whitespace-nowrap"><span data-design-text-token="body-md">Trang sức</span><span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span></a>
-          <a href="../../pages/02-product-catalog/collection-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-on-surface transition-colors whitespace-nowrap"><span data-design-text-token="body-md">Bộ sưu tập</span><span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span></a>
-          <a href="../../pages/03-virtual-tryon/try-on-clothing-mvp.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-on-surface transition-colors whitespace-nowrap"><span data-design-text-token="body-md">Phòng thử đồ ảo</span></a>
-          <a href="../../pages/03-virtual-tryon/try-on-guide.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-on-surface transition-colors whitespace-nowrap"><span data-design-text-token="body-md">Hướng dẫn sử dụng</span><span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span></a>
-        </nav>
-        <div id="header-actions" class="flex items-center gap-unit-sm shrink-0">
-          <a href="../../pages/02-product-catalog/header-search-suggested-keywords.html" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors"><span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">search</span></a>
-          <a href="../../pages/06-my-account/account-overview.html" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors"><span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">account_circle</span></a>
-          <a href="../../pages/04-shopping-checkout/wishlist.html" aria-label="Danh sách yêu thích" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors">
-            <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">favorite</span>
-            <span aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">3</span>
-          </a>
-          <a href="../../pages/04-shopping-checkout/shopping-cart.html" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors">
-            <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">shopping_cart</span>
-            <span aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">3</span>
-          </a>
-        </div>
-      </div>
-    </header>
+    <!-- 2. Header dùng chung -->
+    <!-- @include website/components/header-support.html -->
 
-    <!-- 3. Page Title Banner & Breadcrumb -->
+    <!-- 3. Banner tiêu đề trang và Breadcrumb -->
     <section data-component-id="page-title-banner" aria-label="Tiêu đề trang Chính sách bảo mật" class="relative w-full h-[180px] md:h-[220px] overflow-hidden bg-light-on-surface">
       <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Không gian trưng bày Huna" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy"><div class="absolute inset-0 w-full h-full bg-light-on-surface/70" aria-hidden="true"></div>
       <div class="relative z-10 h-full max-w-[1440px] w-full mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col items-center justify-center text-center gap-unit-xs">
@@ -77,12 +42,12 @@
       </div>
     </section>
 
-    <!-- 4. Policy Layout (25% Sticky TOC + 75% Policy Content, Gap 40px) -->
+    <!-- 4. Bố cục trang chính sách (Mục lục cố định 25% + Nội dung 75%, khoảng cách 40px) -->
     <main id="main-content" class="flex-1 w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-2xl lg:py-unit-3xl flex flex-col gap-unit-3xl">
 
       <div class="flex flex-col lg:flex-row items-stretch gap-10">
 
-        <!-- Left Sidebar: Table of Contents (25%) -->
+        <!-- Cột trái: Mục lục trang chính sách (25%) -->
         <aside data-component-id="table-of-contents-sidebar" aria-label="Mục lục chính sách" class="w-full lg:w-1/4 shrink-0 flex flex-col">
           <div class="lg:sticky lg:top-24 rounded-lg bg-light-surface-container-low p-unit-lg flex flex-col gap-unit-md shadow-sm">
             <button id="toc-mobile-toggle" type="button" aria-expanded="true" class="w-full flex items-center justify-between text-left lg:cursor-default">
@@ -106,17 +71,17 @@
 
             <div class="border-t border-light-outline-variant pt-unit-md flex flex-col gap-unit-sm">
               <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bạn cần hỗ trợ?</p>
-              <a href="../../pages/07-blog-support/contact.html" class="inline-flex items-center justify-center gap-unit-xs bg-light-primary text-light-on-primary px-unit-md py-unit-sm rounded-full font-body text-label-lg uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors" data-design-text-token="label-lg">
+              <a href="../../pages/07-blog-support/contact.html" class="inline-flex items-center justify-center gap-unit-xs bg-light-primary text-light-on-primary px-unit-md py-unit-sm rounded-md font-body text-label-lg uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors" data-design-text-token="label-lg">
                 Liên hệ Huna
               </a>
             </div>
           </div>
         </aside>
 
-        <!-- Right Column: Policy Content (75%) -->
+        <!-- Cột phải: Nội dung chính sách (75%) -->
         <article data-component-id="policy-content-section" class="w-full lg:w-3/4 flex flex-col gap-unit-2xl">
 
-          <!-- Policy Header & Intro -->
+          <!-- Tiêu đề và giới thiệu trang chính sách -->
           <header class="flex flex-col gap-unit-sm border-b border-light-outline-variant pb-unit-lg">
             <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Chính sách bảo mật</h2>
             <p class="font-body text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">Cập nhật lần cuối: 01/12/2026 (Nội dung mẫu phục vụ nguyên mẫu)</p>
@@ -125,7 +90,7 @@
             </p>
           </header>
 
-          <!-- Section 1 -->
+          <!-- Mục 1 -->
           <section id="sec-1" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">1. Giới thiệu</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -133,7 +98,7 @@
             </p>
           </section>
 
-          <!-- Section 2 -->
+          <!-- Mục 2 -->
           <section id="sec-2" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">2. Thông tin cá nhân được thu thập</h3>
             <ul class="list-disc pl-unit-lg flex flex-col gap-unit-xs font-body text-body-md text-light-on-surface-variant max-w-prose">
@@ -143,7 +108,7 @@
             </ul>
           </section>
 
-          <!-- Section 3 -->
+          <!-- Mục 3 -->
           <section id="sec-3" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">3. Mục đích sử dụng thông tin</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -151,7 +116,7 @@
             </p>
           </section>
 
-          <!-- Section 4: AI Virtual Try-On Data -->
+          <!-- Mục 4: Dữ liệu Thử đồ ảo AI -->
           <section id="sec-4" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">4. Dữ liệu sử dụng trong phòng thử đồ ảo</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -167,7 +132,7 @@
             </p>
           </section>
 
-          <!-- Section 5: Camera Permission -->
+          <!-- Mục 5: Quyền truy cập Camera -->
           <section id="sec-5" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">5. Quyền truy cập Camera</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -175,7 +140,7 @@
             </p>
           </section>
 
-          <!-- Section 6 -->
+          <!-- Mục 6 -->
           <section id="sec-6" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">6. Cookie và công nghệ theo dõi</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -183,7 +148,7 @@
             </p>
           </section>
 
-          <!-- Section 7 -->
+          <!-- Mục 7 -->
           <section id="sec-7" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">7. Lưu trữ và bảo vệ dữ liệu</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -191,7 +156,7 @@
             </p>
           </section>
 
-          <!-- Section 8 -->
+          <!-- Mục 8 -->
           <section id="sec-8" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">8. Chia sẻ dữ liệu với bên thứ ba</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -199,7 +164,7 @@
             </p>
           </section>
 
-          <!-- Section 9 -->
+          <!-- Mục 9 -->
           <section id="sec-9" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">9. Quyền của người dùng</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -207,7 +172,7 @@
             </p>
           </section>
 
-          <!-- Section 10 -->
+          <!-- Mục 10 -->
           <section id="sec-10" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">10. Thay đổi chính sách</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -215,7 +180,7 @@
             </p>
           </section>
 
-          <!-- Section 11 -->
+          <!-- Mục 11 -->
           <section id="sec-11" class="scroll-mt-24 flex flex-col gap-unit-sm">
             <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">11. Thông tin liên hệ</h3>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
@@ -223,7 +188,7 @@
             </p>
           </section>
 
-          <!-- Related Policy Navigation (2 other policies only) -->
+          <!-- Điều hướng sang 2 trang chính sách liên quan còn lại -->
           <section aria-label="Chính sách liên quan" class="border-t border-light-outline-variant pt-unit-xl flex flex-col gap-unit-md">
             <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Chính sách liên quan</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-unit-md">
@@ -244,13 +209,13 @@
             </div>
           </section>
 
-          <!-- Customer Support CTA -->
+          <!-- Nút liên hệ hỗ trợ khách hàng -->
           <section data-component-id="customer-support-cta" aria-label="Hỗ trợ khách hàng" class="bg-light-surface-container-low rounded-2xl p-unit-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-unit-lg shadow-sm">
             <div class="flex flex-col gap-unit-xs">
               <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Bạn cần thêm thông tin?</h3>
               <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Huna luôn sẵn sàng hỗ trợ và giải đáp những thắc mắc của bạn.</p>
             </div>
-            <a href="../../pages/07-blog-support/contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors shrink-0" data-design-text-token="label-lg">
+            <a href="../../pages/07-blog-support/contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-md font-body text-label-lg uppercase tracking-wider hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors shrink-0" data-design-text-token="label-lg">
               Liên hệ ngay
             </a>
           </section>
@@ -259,7 +224,7 @@
       </div>
     </main>
 
-    <!-- 5. Shared Footer -->
+    <!-- 5. Chân trang dùng chung -->
     <footer id="site-footer" class="w-full bg-light-surface-container-low border-t border-light-outline-variant py-unit-2xl">
       <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-unit-xl">
         <div class="flex flex-col gap-unit-md">
@@ -298,7 +263,7 @@
 
   </div>
 
-  <script src="../../assets/js/pages/07-blog-support/privacy-policy.inline-1.js"></script>
+  <script src="../../assets/js/pages/07-blog-support/policy-toc.js"></script>
 
 
 

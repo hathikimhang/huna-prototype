@@ -108,9 +108,9 @@
 
   function getVisibleCount() {
     var w = window.innerWidth || 1440;
-    if (w >= 1024) return 4; // Desktop
-    if (w >= 640) return 3;  // Tablet
-    return 2;                // Mobile
+    if (w >= 1024) return 4; // Màn hình Desktop
+    if (w >= 640) return 3;  // Màn hình Tablet
+    return 2;                // Màn hình Mobile
   }
 
   function normalizeBehaviorProfile(raw) {
@@ -141,7 +141,7 @@
     try {
       localStorage.setItem(BEHAVIOR_STORAGE_KEY, JSON.stringify(next));
     } catch (_) {
-      // Ignore storage quota errors in prototype mode
+      // Bỏ qua lỗi vượt hạn mức lưu trữ trong chế độ Prototype
     }
     return next;
   }
@@ -605,7 +605,7 @@
         '</span>'
       : '';
 
-    // Desktop: 4 items (gap 24px*3=72px), Tablet: 3 items (gap 24px*2=48px), Mobile: 2 items (gap 24px*1=24px)
+    // Desktop: 4 sản phẩm (khoảng cách 24px*3=72px), Tablet: 3 sản phẩm (24px*2=48px), Mobile: 2 sản phẩm (24px*1=24px)
     return (
       '<article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" ' +
       (isClone ? 'data-slider-clone="true" aria-hidden="true" ' : '') +
@@ -616,7 +616,7 @@
             '<img src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.name) + '" ' +
             'class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover/card:scale-105" decoding="async" loading="lazy">' +
           '</a>' +
-          '<button type="button" aria-label="Thêm vào yêu thích"' + (isClone ? ' tabindex="-1"' : '') + ' class="wishlist-toggle-btn col-start-1 row-start-1 self-start justify-self-start m-unit-sm w-8 h-8 rounded-full bg-light-background/90 ' +
+          '<button type="button" aria-label="Thêm vào yêu thích"' + (isClone ? ' tabindex="-1"' : '') + ' class="wishlist-toggle-btn col-start-1 row-start-1 self-start justify-self-start m-unit-sm w-8 h-8 rounded-md bg-light-background/90 ' +
             (wishActive ? 'text-light-primary' : 'text-light-on-surface') +
             ' inline-flex items-center justify-center opacity-0 group-hover/card:opacity-100 group-focus-within/card:opacity-100 transition-opacity duration-300 hover:text-light-primary">' +
             '<span class="material-symbols-outlined text-title-sm" aria-hidden="true"' +

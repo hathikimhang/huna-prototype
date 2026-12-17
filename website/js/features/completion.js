@@ -1,4 +1,4 @@
-/* Desktop MVP completion: fictional payment and order verification only. */
+/* Hoàn thiện luồng Desktop MVP: chỉ mô phỏng thanh toán và tra cứu đơn hàng. */
 (() => {
  const api=window.HunaProto,router=window.HunaRouter;if(!api||!router)return;
  const state=api.getState(),$=id=>document.getElementById(id),q=new URLSearchParams(location.search);
@@ -6,7 +6,7 @@
  const save=()=>api.saveState(state),find=()=> (state.orders||[]).find(o=>o.orderCode===q.get('order'));
  const order=find() || (!q.has('order') ? state.lastOrder : null);
  const orderURL=o=>router.url(state.user.loggedIn?'06.04_chi_ti_t_n_h_ng_default_desktop':'04.07_xem_n_h_ng_d_nh_cho_guest_valid_access_desktop','?order='+encodeURIComponent(o.orderCode));
- // Footer order lookup always begins with verification.
+ // Tra cứu đơn hàng từ Footer luôn bắt đầu bằng bước xác minh.
   document.querySelectorAll('footer a').forEach(a=>{if(/tra cứu/i.test(a.textContent))a.href=router.url('order-lookup')});
  if(location.pathname.includes('/06-my-account/')&&!state.user.loggedIn){
   const main=document.querySelector('main');main.innerHTML='<section class="max-w-xl mx-auto p-unit-xl"><h1 class="font-headline text-headline-md">Vui lòng đăng nhập</h1><p>Tài khoản Demo cho phép quản lý hồ sơ, địa chỉ và đơn hàng.</p><a class="underline" href="'+router.url('login')+'">Đăng nhập</a><p><a class="underline" href="'+router.url('order-lookup')+'">Tra cứu đơn Guest</a></p></section>';return;
@@ -38,9 +38,9 @@
   const status=document.createElement('p');status.id='shared-payment-status';status.className='p-unit-md bg-light-surface-container-low font-body';status.textContent=order.orderCode+' • '+order.paymentStatus;document.querySelector('main').prepend(status);
   if($('view-order-btn'))$('view-order-btn').addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();location.href=orderURL(order)},true);
  }
- // Guest detail uses a verified lookup or the current browser checkout session.
+ // Chi tiết đơn khách vãng lai lấy từ phiên tra cứu đã xác minh hoặc phiên đặt hàng hiện tại.
  if(location.pathname.endsWith('/guest-order-detail.html')&&(!order||(JSON.parse(sessionStorage.getItem('mira_latest_order')||'null')?.orderCode!==order.orderCode&&!sessionStorage.getItem('huna_verified_'+order.orderCode))))location.replace(router.url('order-lookup'));
- // Recover obsolete empty frames using current shared state.
+ // Cập nhật các màn hình trạng thái trống theo trạng thái dữ liệu dùng chung hiện tại.
  if(location.pathname.endsWith('/wishlist-empty.html')&&state.wishlist.length)location.replace(router.url('wishlist-filled'));
  if(location.pathname.endsWith('/shopping-cart-empty.html')&&state.cart.length)location.replace(router.url('shopping-cart-filled'));
 
@@ -59,6 +59,6 @@
 
 
 
- const collectionStyle=document.createElement('style');collectionStyle.textContent='.huna-collection-card{position:relative}.huna-collection-card > .huna-collection-content{position:absolute!important;grid-area:auto;align-self:auto;top:auto;transform:none;left:0;bottom:0;right:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:24px;box-sizing:border-box;text-align:left;z-index:2}.huna-collection-content h2,.huna-collection-content h3{margin:0;max-width:100%;overflow-wrap:anywhere;font-size:clamp(16px,2vw,24px);line-height:1.25}.huna-collection-content .huna-collection-cta{position:static;transform:none;margin:0;flex-shrink:0;max-width:100%;box-sizing:border-box}@media(min-width:768px) and (max-width:900px){.huna-collection-content{padding:16px}.huna-collection-content .huna-collection-cta{padding:10px 12px}}.huna-collection-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 24px;border:1px solid #c68e9b;border-radius:9999px;background:#c68e9b;color:#fff;font-family:inherit;font-size:14px;font-weight:600;line-height:20px;text-decoration:none;position:relative;z-index:10}.huna-collection-cta:hover{background:#965e6e;border-color:#965e6e}.huna-collection-cta:focus-visible{outline:2px solid #965e6e;outline-offset:3px}';document.head.append(collectionStyle);
+ const collectionStyle=document.createElement('style');collectionStyle.textContent='.huna-collection-card{position:relative}.huna-collection-card > .huna-collection-content{position:absolute!important;grid-area:auto;align-self:auto;top:auto;transform:none;left:0;bottom:0;right:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:24px;box-sizing:border-box;text-align:left;z-index:2}.huna-collection-content h2,.huna-collection-content h3{margin:0;max-width:100%;overflow-wrap:anywhere;font-size:clamp(16px,2vw,24px);line-height:1.25}.huna-collection-content .huna-collection-cta{position:static;transform:none;margin:0;flex-shrink:0;max-width:100%;box-sizing:border-box}@media(min-width:768px) and (max-width:900px){.huna-collection-content{padding:16px}.huna-collection-content .huna-collection-cta{padding:10px 12px}}.huna-collection-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 24px;border:1px solid #c68e9b;border-radius:var(--radius-default,10px);background:#c68e9b;color:#fff;font-family:inherit;font-size:14px;font-weight:600;line-height:20px;text-decoration:none;position:relative;z-index:10}.huna-collection-cta:hover{background:#965e6e;border-color:#965e6e}.huna-collection-cta:focus-visible{outline:2px solid #965e6e;outline-offset:3px}';document.head.append(collectionStyle);
  document.querySelectorAll('article').forEach(card=>{const link=card.querySelector('a[href*="collection-detail.html?collection="]');if(!link)return;const title=card.querySelector('h2,h3');if(!title)return;card.classList.add('huna-collection-card');const wrapper=title.parentElement;wrapper.className='huna-collection-content';if(link.parentElement!==wrapper)wrapper.append(link);link.className='huna-collection-cta';link.textContent='Khám phá ngay';});
 })();
