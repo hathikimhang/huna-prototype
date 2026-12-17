@@ -28,7 +28,16 @@ URL truy cập đồng bộ trên mọi môi trường (không hardcode `localho
 
 - Truy cập `/admin` (không có dấu `/` cuối) sẽ tự động chuyển hướng sang `/admin/`.
 - Refresh trang trên bất kỳ route hash nào của Admin (`/admin/#/dashboard`, `/admin/#/products`, ...) đều tải `dist/admin/index.html` (`200 OK`), không gây lỗi `404`.
-- Nếu chưa đăng nhập, `/admin/` tự động điều hướng về `/admin/#/login`. Lưu ý: trên Cloudflare Preview/Production (chỉ phục vụ Static Assets từ `dist/`, chưa kết nối Backend API `/api/admin/*`), Route Guard vẫn chặn truy cập chưa xác thực và hiển thị màn hình Login kèm thông báo rõ khi gọi API xác thực.
+- Nếu chưa đăng nhập, `/admin/` tự động điều hướng về `/admin/#/login`. Trên **Cloudflare Workers** (Production & Preview), Worker tại `worker/index.js` xử lý trực tiếp toàn bộ API xác thực `/api/admin/*` bằng cookie `HttpOnly` ký `HMAC-SHA256` và mã băm `scrypt` lưu trong **Cloudflare Secrets** (`HUNA_ADMIN_EMAIL`, `HUNA_ADMIN_PASSWORD_SCRYPT`, `HUNA_SESSION_SECRET`).
+
+### Cấu hình Cloudflare Secrets cho Admin Authentication (Production / Preview)
+
+Trên Cloudflare Dashboard → **Workers & Pages** → chọn Worker `huna-prototype` → **Settings** → **Variables and Secrets** → thêm các **Secret** (chọn loại *Secret*, không dùng Plaintext):
+
+- `HUNA_ADMIN_EMAIL`: email đăng nhập quản trị (ví dụ `admin@huna.vn`)
+- `HUNA_ADMIN_PASSWORD_SCRYPT`: mã băm `scrypt` định dạng `<salt-hex>:<hash-hex>` (không lưu mật khẩu thô)
+- `HUNA_SESSION_SECRET`: chuỗi ngẫu nhiên 64 ký tự hex dùng để ký cookie phiên `HMAC-SHA256`
+- *(Tùy chọn)* `HUNA_ADMIN_NAME` (mặc định `HUNA Administrator`) và `HUNA_ADMIN_ROLE` (mặc định `Quản trị viên`)
 
 ### Thiết lập tài khoản quản trị mặc định (Development)
 

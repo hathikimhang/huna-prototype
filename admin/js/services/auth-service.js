@@ -41,11 +41,11 @@ window.HunaAdmin = window.HunaAdmin || {};
         return false;
       }
     },
-    async login(email, password) {
+    async login(email, password, remember = false) {
       const res = await request('login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, password })
+        body: JSON.stringify({ email, password, remember: Boolean(remember) })
       });
       currentUser = res.user || null;
       return res;

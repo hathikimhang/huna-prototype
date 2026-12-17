@@ -109,9 +109,12 @@ http.createServer(async (req, res) => {
       if (!validEmail(candidate) || !validPassword(input.password)) return send(res, 400, { error: 'Email hoặc mật khẩu không hợp lệ.' });
       if (!email || !passwordHash || candidate !== email || !verify(input.password)) return send(res, 401, { error: 'Email hoặc mật khẩu không chính xác.' });
       const id = crypto.randomBytes(32).toString('hex');
+      const remember = Boolean(input.remember);
+      const ttlMs = remember ? 7 * 24 * 60 * 60 * 1000 : maxAge;
+      const ttlSec = Math.floor(ttlMs / 1000);
       const user = { name: adminName, email, role: adminRole, status: 'Đang hoạt động' };
-      sessions.set(id, { ...user, expires: Date.now() + maxAge });
-      return send(res, 200, { authenticated: true, email, user }, { 'Set-Cookie': `huna_admin_session=${id}; HttpOnly; SameSite=Strict; Path=/; Max-Age=28800` });
+      sessions.set(id, { ...user, expires: Date.now() + ttlMs });
+      return send(res, 200, { authenticated: true, email, user }, { 'Set-Cookie': `huna_admin_session=${id}; HttpOnly; SameSite=Strict; Path=/; Max-Age=${ttlSec}` });
     }
     if (url.pathname === '/api/admin/logout' && req.method === 'POST') {
       const id = cookie(req);

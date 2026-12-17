@@ -29,6 +29,7 @@ window.HunaAdmin = window.HunaAdmin || {};
       const submit = form.querySelector('[type="submit"]');
       const candidate = form.elements.username.value.trim().toLowerCase();
       const password = form.elements.password.value;
+      const remember = Boolean(form.elements.remember?.checked);
       form.elements.username.value = candidate;
       feedback.hidden = false;
       feedback.className = 'admin-hint error mb-4';
@@ -46,7 +47,7 @@ window.HunaAdmin = window.HunaAdmin || {};
       feedback.className = 'admin-hint mb-4';
       feedback.textContent = 'Đang xác thực…';
       try {
-        await A.authService.login(candidate, password);
+        await A.authService.login(candidate, password, remember);
         form.elements.password.value = '';
         A.router.navigate('dashboard');
       } catch (err) {
