@@ -1,0 +1,48 @@
+<div id="order-detail-header"></div>
+
+<div class="admin-grid-2-1">
+  <div class="flex flex-col gap-5">
+    <section class="admin-panel">
+      <div class="panel-header">
+        <h2 class="panel-title">Sản phẩm trong đơn hàng</h2>
+        <span id="order-items-count" class="text-xs text-secondary"></span>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table" id="order-items-table"></table>
+      </div>
+      <div class="panel-padding">
+        <div id="order-totals" class="order-summary-totals"></div>
+      </div>
+    </section>
+
+    <section class="admin-panel panel-padding"><h2 class="panel-title mb-4">Thông tin thanh toán</h2><dl id="order-payment-dl" class="admin-detail"></dl></section>
+    <section class="admin-panel panel-padding">
+      <h2 class="panel-title mb-4">Lịch sử đơn hàng</h2>
+      <div id="order-timeline" class="order-timeline"></div>
+    </section>
+
+    <section class="admin-panel panel-padding">
+      <h2 class="panel-title mb-3">Ghi chú nội bộ</h2>
+      <div id="order-notes-list" class="flex flex-col gap-3 mb-4"></div>
+      <form id="order-note-form" class="flex gap-2">
+        <input type="text" name="noteText" class="admin-input w-full" placeholder="Thêm ghi chú nội bộ cho đội vận hành…" required>
+        <button type="submit" class="admin-button primary">Lưu ghi chú</button>
+      </form>
+    </section>
+  </div>
+
+  <div class="flex flex-col gap-5">
+    <section class="admin-panel panel-padding">
+      <h2 class="panel-title mb-4">Thông tin khách hàng</h2>
+      <dl id="order-summary-dl" class="admin-detail"></dl>
+    </section>
+
+    <section class="admin-panel panel-padding"><h2 class="panel-title mb-4">Thông tin giao hàng</h2><dl id="order-shipping-dl" class="admin-detail"></dl></section>
+    <section class="admin-panel panel-padding"><h2 class="panel-title mb-4">Ghi chú khách hàng</h2><dl id="order-customer-note" class="admin-detail"></dl></section>
+    <section class="admin-panel panel-padding">
+      <h2 class="panel-title mb-3">Cập nhật trạng thái vận đơn</h2>
+      <div id="order-actions-box" class="flex flex-col gap-2"></div>
+      <p class="admin-subtitle mt-3">Quy trình hợp lệ: Chờ xác nhận → Đang xử lý → Đang giao → Hoàn thành. Chỉ hủy đơn trước khi bàn giao vận chuyển.</p>
+    </section>
+  </div>
+</div>

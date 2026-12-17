@@ -5,7 +5,7 @@ from collections import Counter
 import re,json,hashlib,tarfile
 ROOT=Path(__file__).resolve().parent.parent
 files=sorted(ROOT.glob('*/code.html'))
-# Explicit mappings reviewed against page content; all targets are exported frames.
+# Ánh xạ tường minh đã đối chiếu theo nội dung trang; mọi đích đến đều là màn hình đã export.
 pairs={
 'mira-home':'01.01_trang_ch_default_desktop', 'fe02-about-us':'01.02_gi_i_thi_u_default_desktop',
 'fe04-shop-clothing':'02.01_danh_s_ch_trang_ph_c_default_desktop','fe09-shop-jewelry':'02.03_danh_s_ch_trang_s_c_default_desktop',
@@ -70,7 +70,7 @@ Chi tiết tất cả href/src/action, assets, anchor và script: `tools/origina
 | File | Nhóm | Engine | Inline scripts |
 |---|---|---|---|
 '''%(len(broken),len(anchors))+'\n'.join('| `%s` | %s | %s | %s |'%(r['file'],r['kind'],'Có' if r['engine'] else 'Không',r['inlineScripts']) for r in rows)+'\n',encoding='utf8')
-# Save and route the identical shared engine once.
+# Lưu và ánh xạ bộ xử lý dùng chung trùng khớp một lần duy nhất.
 engine=re.search(r'<script[^>]*id="huna-prototype-engine"[^>]*>(.*?)</script>',backup.extractfile('./pages/01-home-brand/home.html').read().decode(),re.S)[1]
 def fix(s):
  return route_re.sub(lambda m:routes[m[0]],s)
@@ -82,7 +82,7 @@ for f in files:
  for name,key in [('ReturnPolicy','return-policy'),('ContactUs','contact-us'),('ShoppingPolicy','shopping-policy'),('PrivacyPolicy','privacy-policy')]:
   s=s.replace('href="'+name+'.html"','href="../'+pairs[key]+'/code.html"')
  s=re.sub(r'<script[^>]*id="huna-prototype-engine"[^>]*>.*?</script>','<script id="huna-prototype-engine" src="../assets/js/prototype-engine.js"></script>',s,flags=re.S)
- # Shared state must precede screen scripts; engine keeps DOM-ready global initialization.
+ # Trạng thái dùng chung phải được nạp trước script màn hình để đảm bảo khởi tạo toàn cục khi DOM sẵn sàng.
  tag='<script id="huna-prototype-engine" src="../assets/js/prototype-engine.js"></script>'
  s=s.replace(tag,'')
  s=s.replace('</head>',tag+'\n<script src="../assets/js/router.js"></script>\n</head>')

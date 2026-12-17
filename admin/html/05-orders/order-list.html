@@ -1,0 +1,32 @@
+<div id="crud-header"></div>
+<div id="crud-tabs" class="admin-tabs admin-tabs-pill" role="tablist" aria-label="Trạng thái" hidden></div>
+<section class="admin-panel">
+  <div class="admin-toolbar">
+    <input class="admin-input" id="list-search" type="search" placeholder="Mã đơn, tên KH, SĐT…">
+    <select class="admin-input" id="order-payment-filter" aria-label="Lọc phương thức thanh toán">
+      <option value="">PT thanh toán: Tất cả</option>
+      <option value="VNPay QR">VNPay QR</option>
+      <option value="COD">COD</option>
+      <option value="Ví MoMo">Ví MoMo</option>
+      <option value="Chuyển khoản">Chuyển khoản</option>
+    </select>
+    <select class="admin-input" id="order-paystatus-filter" aria-label="Lọc trạng thái thanh toán">
+      <option value="">TT thanh toán: Tất cả</option>
+      <option value="Đã thanh toán">Đã thanh toán</option>
+      <option value="Chờ thu hộ">Chờ thu hộ</option>
+      <option value="Chưa thanh toán">Chưa thanh toán</option>
+      <option value="Đã hoàn tiền">Đã hoàn tiền</option>
+    </select>
+    <button type="button" class="admin-button small" data-action="clear-filters">Đặt lại bộ lọc</button>
+    <button type="button" class="admin-button small danger" data-action="bulk-delete" hidden>Xóa đã chọn (0)</button>
+    <details class="admin-demo-tools"><summary>Kiểm tra trạng thái</summary><label>Trạng thái
+      <select id="demo-state" class="admin-input">
+        <option value="normal">Bình thường</option>
+        <option value="loading">Loading</option>
+        <option value="empty">Empty</option>
+        <option value="error">Error</option>
+      </select></label></details>
+  </div>
+  <div id="table-content"></div>
+  <div id="crud-pagination" class="admin-pagination row-between" hidden></div>
+</section>

@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "id": "settings--general",
+      "reference": "17-settings/settings-overview.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/settings--general.png"
+    },
+    {
+      "id": "settings--payment",
+      "reference": "17-settings/settings-overview.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/settings--payment.png"
+    },
+    {
+      "id": "settings--shipping",
+      "reference": "17-settings/settings-overview.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/settings--shipping.png"
+    },
+    {
+      "id": "settings--returns",
+      "reference": "17-settings/settings-overview.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/settings--returns.png"
+    },
+    {
+      "id": "settings--language",
+      "reference": "17-settings/settings-overview.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/settings--language.png"
+    },
+    {
+      "id": "profile--password",
+      "reference": "16-users-roles/admin-profile.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/profile--password.png"
+    },
+    {
+      "id": "logout--modal",
+      "reference": "16-users-roles/admin-profile.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/logout--modal.png"
+    },
+    {
+      "id": "media--drawer",
+      "reference": "12-media/media-library.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/media--drawer.png"
+    },
+    {
+      "id": "contacts--drawer",
+      "reference": "14-contacts/contact-list.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/contacts--drawer.png"
+    },
+    {
+      "id": "appearance--footer",
+      "reference": "13-appearance/website-appearance.html",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/reference-states/appearance--footer.png"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon-website.svg">
+  <link rel="icon" type="image/png" href="../../assets/icons/favicon-website.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/favicon-website.png">
+  <title>Huna — Thanh Toán | Thời Trang &amp; Trang Sức AI Virtual Try-On</title>
+  <script src="../../assets/js/vendor/5bff49eb5fe8201e.js"></script>
+  <script id="tailwind-config" src="../../assets/js/tailwind-config.js"></script>
+  <link href="../../assets/css/vendor/1dd2a1e6f859e207.css" rel="stylesheet">
+  <link href="../../assets/css/vendor/92b7bd48bb54cf80.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/components/interactions.css">
+<script src="../../assets/js/auth-session.js"></script>
+  <script src="../../assets/js/validation.js"></script>
+  <script id="huna-prototype-engine" src="../../assets/js/prototype-engine.js"></script>
+<script src="../../assets/js/router.js"></script>
+  <link rel="stylesheet" href="../../assets/css/components/global-feedback.css">
+  <link rel="stylesheet" href="../../assets/css/components/ui-feedback.css">
+  <link rel="stylesheet" href="../../assets/css/components/i18n.css">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <!-- Khung bố cục gốc (Desktop 1440px) -->
+  <div id="mira-page-shell" class="min-h-[1024px] w-full flex flex-col bg-light-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Thanh thông báo đầu trang (Khung dùng chung) -->
+    <!-- @include website/components/mini-cart-drawer.html -->
+
+    <!-- 2. Header và thanh điều hướng chính (Khung dùng chung) -->
+    <header id="site-header" class="w-full bg-light-background border-b border-light-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-md flex items-center justify-between gap-unit-lg">
+
+        <!-- Logo chữ thương hiệu -->
+        <a href="../../pages/01-home-brand/home.html" id="brand-logo" class="flex items-center gap-unit-sm shrink-0">
+          <img src="/assets/images/brand/huna-logo-pink.png" alt="Huna — Fashion &amp; Jewelry" class="h-10 md:h-11 w-auto object-contain select-none">
+        </a>
+
+        <!-- Các mục điều hướng chính (Desktop) -->
+        <nav id="primary-nav" aria-label="Điều hướng chính" class="hidden lg:flex items-center justify-center gap-unit-lg">
+          <a href="../../pages/01-home-brand/about.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Về chúng tôi</span>
+          </a>
+          <a href="../../pages/02-product-catalog/clothing-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Trang phục</span>
+            <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+          <a href="../../pages/02-product-catalog/jewelry-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Trang sức</span>
+            <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+          <a href="../../pages/02-product-catalog/collection-list.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Bộ sưu tập</span>
+            <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+
+          <!-- Highlighted CTA: Phòng thử đồ ảo (Dropdown) -->
+          <div class="relative group/tryon">
+            <button type="button" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center gap-unit-xs font-body text-body-md font-medium text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+              <span data-design-text-token="body-md">Phòng thử đồ ảo</span>
+              <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+            </button>
+            <div role="menu" aria-label="Tùy chọn Phòng thử đồ ảo" class="hidden group-hover/tryon:flex group-focus-within/tryon:flex flex-col absolute top-full left-0 pt-unit-xs z-30 min-w-[192px]">
+              <div class="flex flex-col bg-light-background border border-light-outline-variant/40 rounded-lg shadow-md py-unit-xs">
+                <a href="../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=apparel" role="menuitem" class="flex items-center gap-unit-sm px-unit-md py-unit-sm font-body text-body-md text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="body-md">Thử trang phục</span>
+                </a>
+                <a href="../../pages/03-virtual-tryon/try-on-clothing-mvp.html?tab=jewelry" role="menuitem" class="flex items-center gap-unit-sm px-unit-md py-unit-sm font-body text-body-md text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="body-md">Thử trang sức</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="../../pages/03-virtual-tryon/try-on-guide.html" class="inline-flex items-center gap-unit-xs font-body text-body-md text-light-on-surface hover:text-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="body-md">Hướng dẫn sử dụng</span>
+            <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">keyboard_arrow_down</span>
+          </a>
+        </nav>
+
+        <!-- Các nút tiện ích -->
+        <div id="header-actions" class="flex items-center gap-unit-sm shrink-0">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tìm kiếm sản phẩm" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">search</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tài khoản" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">account_circle</span>
+          </button>
+
+          <a href="../../pages/04-shopping-checkout/wishlist.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Danh sách yêu thích (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">favorite</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
+              <span data-design-text-token="label-sm">3</span>
+            </span>
+          </a>
+
+          <a href="../../pages/04-shopping-checkout/shopping-cart.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Giỏ hàng (3 sản phẩm)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-md text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-headline-sm icon-weight-light" aria-hidden="true">shopping_cart</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-0 right-0 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm tabular-nums leading-none">
+              <span data-design-text-token="label-sm">3</span>
+            </span>
+          </a>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- 3. Component dùng chung: Banner tiêu đề trang -->
+    <section data-component-id="page-title-banner" data-component-type="banner" data-component-variant="page-title" aria-label="Tiêu đề trang Thanh toán" class="relative w-full h-[180px] md:h-[220px] overflow-hidden bg-light-on-surface">
+      <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Không gian trưng bày Huna" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy"><div class="absolute inset-0 w-full h-full bg-light-on-surface/70" aria-hidden="true"></div>
+      <div class="relative z-10 h-full max-w-[1440px] w-full mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col items-center justify-center text-center gap-unit-xs">
+        <h1 class="font-headline text-display-lg-mobile lg:text-headline-lg font-semibold text-light-on-primary-container text-balance" data-design-text-token="headline-lg">Thanh toán</h1>
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center justify-center gap-unit-xs">
+          <a href="../../pages/01-home-brand/home.html" class="font-body text-body-sm font-medium text-light-on-primary-container/85 hover:text-light-on-primary-container hover:underline underline-offset-4 transition-colors duration-state-change" data-design-text-token="body-sm">Trang chủ</a>
+          <span class="material-symbols-outlined text-body-md text-light-on-primary-container/75" aria-hidden="true">chevron_right</span>
+          <span aria-current="page" class="font-body text-body-sm font-semibold text-light-on-primary-container" data-design-text-token="body-sm">Thanh toán</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 4. Component dùng chung: Thanh tiến trình thanh toán -->
+    <section id="checkout-progress-bar" data-component-id="checkout-progress-bar" data-component-type="progress" data-component-variant="checkout-steps" aria-label="Tiến trình thanh toán" class="w-full bg-light-surface-container-low border-b border-light-outline-variant py-unit-md">
+      <div class="max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-wrap items-center justify-center gap-unit-md md:gap-unit-xl">
+        <!-- Bước 1: Đã hoàn tất -->
+        <a href="../../pages/04-shopping-checkout/shopping-cart.html" class="inline-flex items-center gap-unit-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-body text-label-md font-semibold">
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">check</span>
+          </span>
+          <span class="font-body text-title-sm font-medium" data-design-text-token="title-sm">Giỏ hàng</span>
+        </a>
+
+        <span class="material-symbols-outlined text-title-sm text-light-outline" aria-hidden="true">arrow_forward</span>
+
+        <!-- Bước 2: Đang thực hiện -->
+        <div aria-current="step" class="inline-flex items-center gap-unit-sm text-light-on-surface">
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-light-on-surface text-light-on-primary-container font-body text-label-md font-semibold tabular-nums">2</span>
+          <span class="font-body text-title-sm font-semibold underline underline-offset-4" data-design-text-token="title-sm">Thanh toán</span>
+        </div>
+
+        <span class="material-symbols-outlined text-title-sm text-light-outline" aria-hidden="true">arrow_forward</span>
+
+        <!-- Bước 3: Sắp thực hiện -->
+        <div class="inline-flex items-center gap-unit-sm text-light-on-surface-variant">
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-full border border-light-outline-variant bg-light-background text-light-on-surface-variant font-body text-label-md font-semibold tabular-nums">3</span>
+          <span class="font-body text-title-sm font-medium" data-design-text-token="title-sm">Hoàn tất</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Nội dung chính trang Thanh toán (Lưới 2 cột) -->
+    <main id="main-content" class="flex-1 w-full max-w-[1440px] mx-auto px-unit-md md:px-unit-xl xl:px-page-margin py-unit-2xl lg:py-unit-3xl">
+      <form id="checkout-form" novalidate class="grid grid-cols-1 lg:grid-cols-12 gap-unit-xl xl:gap-unit-2xl items-start">
+
+        <!-- Cột trái (7 cột): Thông tin giao hàng, Phương thức vận chuyển và Thanh toán -->
+        <div id="checkout-left-column" class="lg:col-span-7 flex flex-col gap-unit-2xl">
+
+          <!-- Component dùng chung: Thông tin giao hàng -->
+          <section id="shipping-information" data-component-id="shipping-information" data-component-type="form-section" data-component-variant="shipping" aria-labelledby="shipping-info-heading" class="flex flex-col gap-unit-lg">
+            <div class="flex flex-wrap items-center justify-between gap-unit-sm pb-unit-sm border-b border-light-outline-variant">
+              <div class="flex flex-col gap-unit-xs">
+                <h2 id="shipping-info-heading" class="font-headline text-headline-sm font-semibold text-light-on-surface" data-design-text-token="headline-sm">
+                  Thông tin nhận hàng
+                </h2>
+                <p id="shipping-info-desc" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Đặt hàng nhanh không cần tài khoản.
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-unit-md">
+              <!-- Họ và tên -->
+              <div class="md:col-span-2 flex flex-col gap-unit-xs">
+                <label for="shipping-fullname" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">
+                  Họ và tên <span class="text-light-error">*</span>
+                </label>
+                <input id="shipping-fullname" name="fullname" type="text" required autocomplete="name" placeholder="Nhập họ và tên" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant hover:border-light-outline focus:border-light-primary focus:ring-0 transition-colors duration-state-change">
+                <p id="error-fullname" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">
+                  Vui lòng nhập họ và tên người nhận.
+                </p>
+              </div>
+
+              <!-- Số điện thoại -->
+              <div class="flex flex-col gap-unit-xs">
+                <label for="shipping-phone" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">
+                  Số điện thoại <span class="text-light-error">*</span>
+                </label>
+                <input id="shipping-phone" name="phone" type="tel" required autocomplete="tel" placeholder="Nhập số điện thoại" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant hover:border-light-outline focus:border-light-primary focus:ring-0 transition-colors duration-state-change">
+                <p id="error-phone" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">
+                  Số điện thoại không hợp lệ (gồm 10 chữ số, bắt đầu bằng 0).
+                </p>
+              </div>
+
+              <!-- Địa chỉ email -->
+              <div class="flex flex-col gap-unit-xs">
+                <label for="shipping-email" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">
+                  Email <span class="text-light-error">*</span>
+                </label>
+                <input id="shipping-email" name="email" type="email" required autocomplete="email" placeholder="Nhập địa chỉ email" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant hover:border-light-outline focus:border-light-primary focus:ring-0 transition-colors duration-state-change">
+                <p id="error-email" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">
+                  Vui lòng nhập địa chỉ email hợp lệ để nhận thông tin đơn hàng.
+                </p>
+              </div>
+
+              <!-- Hộp chọn Tỉnh / Thành phố -->
+              <div class="flex flex-col gap-unit-xs">
+                <label for="shipping-province" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">
+                  Tỉnh/Thành phố <span class="text-light-error">*</span>
+                </label>
+                <select id="shipping-province" name="province" required class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface hover:border-light-outline focus:border-light-primary focus:ring-0 transition-colors duration-state-change">
+                  <option value="">Chọn Tỉnh/Thành phố</option>
+                </select>
+                <p id="error-province" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">
+                  Vui lòng chọn Tỉnh/Thành phố.
+                </p>
+              </div>
+
+              <!-- Hộp chọn Phường / Xã (phụ thuộc Tỉnh / Thành phố) -->
+              <div class="flex flex-col gap-unit-xs">
+                <label for="shipping-ward" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">
+                  Phường/Xã <span class="text-light-error">*</span>
+                </label>
+                <select id="shipping-ward" name="ward" required disabled class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface hover:border-light-outline focus:border-light-primary focus:ring-0 disabled:bg-light-surface-container-low disabled:text-light-outline disabled:cursor-not-allowed transition-colors duration-state-change">
+                  <option value="">Chọn Phường/Xã</option>
+                </select>
+                <p id="error-ward" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">
+                  Vui lòng chọn Phường/Xã.
+                </p>
+              </div>
+
+              <!-- Địa chỉ chi tiết -->
+              <div class="md:col-span-2 flex flex-col gap-unit-xs">
+                <label for="shipping-address" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">
+                  Địa chỉ cụ thể <span class="text-light-error">*</span>
+                </label>
+                <input id="shipping-address" name="address" type="text" required autocomplete="street-address" placeholder="Nhập số nhà, tên đường" class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant hover:border-light-outline focus:border-light-primary focus:ring-0 transition-colors duration-state-change">
+                <p id="error-address" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">
+                  Vui lòng nhập số nhà và tên đường cụ thể.
+                </p>
+              </div>
+
+              <!-- Ghi chú đơn hàng -->
+              <div class="md:col-span-2 flex flex-col gap-unit-xs">
+                <label for="shipping-note" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">
+                  Ghi chú đơn hàng <span class="font-normal text-light-on-surface-variant">(không bắt buộc)</span>
+                </label>
+                <textarea id="shipping-note" name="note" rows="3" placeholder="Ghi chú về thời gian giao hàng hoặc hướng dẫn cho người giao hàng..." class="w-full bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant hover:border-light-outline focus:border-light-primary focus:ring-0 transition-colors duration-state-change"></textarea>
+              </div>
+            </div>
+          </section>
+
+          <!-- Component dùng chung: Phương thức vận chuyển -->
+          <section id="shipping-method-section" data-component-id="shipping-method" data-component-type="form-section" data-component-variant="shipping-method" aria-labelledby="shipping-method-heading" class="flex flex-col gap-unit-md">
+            <h2 id="shipping-method-heading" class="font-headline text-headline-sm font-semibold text-light-on-surface pb-unit-sm border-b border-light-outline-variant" data-design-text-token="headline-sm">
+              Phương thức giao hàng
+            </h2>
+
+            <!-- Ghi chú hiển thị trước khi nhập địa chỉ giao hàng hợp lệ -->
+            <div id="shipping-method-placeholder" class="flex items-center gap-unit-sm p-unit-md bg-light-surface-container-low rounded-lg text-light-on-surface-variant shadow-sm">
+              <span class="material-symbols-outlined text-title-md text-light-primary-container shrink-0" aria-hidden="true">local_shipping</span>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">
+                Vui lòng chọn Tỉnh/Thành phố, Phường/Xã và nhập địa chỉ cụ thể để xác định phương thức và phí vận chuyển.
+              </p>
+            </div>
+
+            <!-- Tùy chọn vận chuyển (hiện sau khi nhập địa chỉ hợp lệ) -->
+            <div id="shipping-method-options" class="hidden flex-col gap-unit-sm">
+              <label class="flex items-start justify-between gap-unit-md p-unit-md border border-light-primary bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
+                <div class="flex items-start gap-unit-sm">
+                  <input type="radio" name="shippingMethod" value="standard" data-fee="30000" data-label="Giao hàng tiêu chuẩn" data-eta="2–3 ngày làm việc" checked class="mt-1 w-4 h-4 text-light-primary-container border-light-outline focus:ring-light-primary">
+                  <div class="flex flex-col gap-unit-xs">
+                    <span class="font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">Giao hàng tiêu chuẩn</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dự kiến giao: 2–3 ngày làm việc</span>
+                  </div>
+                </div>
+                <span id="standard-fee-label" class="font-body text-title-sm font-semibold text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-sm">30.000đ</span>
+              </label>
+
+              <label class="flex items-start justify-between gap-unit-md p-unit-md border border-light-outline-variant bg-light-background hover:bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
+                <div class="flex items-start gap-unit-sm">
+                  <input type="radio" name="shippingMethod" value="express" data-fee="60000" data-label="Giao hàng hỏa tốc" data-eta="Trong 4 giờ (nội thành)" class="mt-1 w-4 h-4 text-light-primary-container border-light-outline focus:ring-light-primary">
+                  <div class="flex flex-col gap-unit-xs">
+                    <span class="font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">Giao hàng hỏa tốc</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dự kiến giao: Trong 4 giờ (áp dụng nội thành)</span>
+                  </div>
+                </div>
+                <span class="font-body text-title-sm font-semibold text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-sm">60.000đ</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Component dùng chung: Phương thức thanh toán -->
+          <section id="payment-method-section" data-component-id="payment-method" data-component-type="form-section" data-component-variant="payment-method" aria-labelledby="payment-method-heading" class="flex flex-col gap-unit-md">
+            <h2 id="payment-method-heading" class="font-headline text-headline-sm font-semibold text-light-on-surface pb-unit-sm border-b border-light-outline-variant" data-design-text-token="headline-sm">
+              Phương thức thanh toán
+            </h2>
+
+            <div id="payment-method-list" class="flex flex-col gap-unit-sm">
+              <!-- Tùy chọn 1: Thanh toán khi nhận hàng (COD) -->
+              <label class="payment-option grid grid-cols-[6rem_minmax(0,1fr)_1rem] items-center gap-x-unit-sm p-unit-md border border-light-primary bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
+                <span class="payment-icon w-24 h-8 shrink-0 inline-flex items-center justify-center"><img src="../../assets/icons/payment/cash.png" alt="Tiền mặt" width="48" height="32" class="h-8 w-12 object-contain"></span>
+                <span class="payment-content min-w-0 flex flex-col gap-1.5">
+                  <span class="payment-title font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">
+                    Thanh toán khi nhận hàng (COD)
+                  </span>
+                  <span class="payment-desc font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Quý khách thanh toán bằng tiền mặt hoặc chuyển khoản cho nhân viên giao hàng khi nhận sản phẩm.
+                  </span>
+                </span>
+                <input type="radio" name="paymentMethod" value="cod" data-label="Thanh toán khi nhận hàng (COD)" checked class="w-4 h-4 shrink-0 text-light-primary-container border-light-outline focus:ring-light-primary">
+              </label>
+
+              <!-- Tùy chọn 2: Thanh toán qua Ví MoMo -->
+              <label class="payment-option grid grid-cols-[6rem_minmax(0,1fr)_1rem] items-center gap-x-unit-sm p-unit-md border border-light-outline-variant bg-light-background hover:bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
+                <span class="payment-icon w-24 h-8 shrink-0 inline-flex items-center justify-center"><img src="../../assets/icons/payment/momo.svg" alt="Logo MoMo" width="32" height="32" class="h-8 w-8 object-contain"></span>
+                <span class="payment-content min-w-0 flex flex-col gap-1.5">
+                  <span class="payment-title font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">
+                    Thanh toán qua Ví MoMo
+                  </span>
+                  <span class="payment-desc hidden font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Thanh toán nhanh chóng và bảo mật bằng cách quét mã QR trên ứng dụng Ví điện tử MoMo.
+                  </span>
+                </span>
+                <input type="radio" name="paymentMethod" value="momo" data-label="Thanh toán qua MoMo" class="w-4 h-4 shrink-0 text-light-primary-container border-light-outline focus:ring-light-primary">
+              </label>
+
+              <!-- Tùy chọn 3: Thanh toán qua VNPAY -->
+              <label class="payment-option grid grid-cols-[6rem_minmax(0,1fr)_1rem] items-center gap-x-unit-sm p-unit-md border border-light-outline-variant bg-light-background hover:bg-light-surface-container-low rounded-xs cursor-pointer transition-colors duration-state-change">
+                <span class="payment-icon w-24 h-8 shrink-0 inline-flex items-center justify-center"><img src="../../assets/icons/payment/vnpay.svg" alt="Logo VNPAY" width="92" height="28" class="h-7 w-auto max-w-full object-contain"></span>
+                <span class="payment-content min-w-0 flex flex-col gap-1.5">
+                  <span class="payment-title font-body text-title-sm font-semibold text-light-on-surface" data-design-text-token="title-sm">
+                    Thanh toán qua VNPAY
+                  </span>
+                  <span class="payment-desc hidden font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Hỗ trợ thanh toán qua cổng VNPAY-QR, thẻ ATM nội địa và thẻ quốc tế Visa/Mastercard.
+                  </span>
+                </span>
+                <input type="radio" name="paymentMethod" value="vnpay" data-label="Thanh toán qua VNPAY" class="w-4 h-4 shrink-0 text-light-primary-container border-light-outline focus:ring-light-primary">
+              </label>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Cột phải (5 cột): Component dùng chung — Tóm tắt đơn hàng -->
+        <aside id="order-summary-card" data-component-id="order-summary" data-component-type="summary" data-component-variant="checkout" aria-label="Thông tin đơn hàng" class="lg:col-span-5 bg-light-surface-container-low rounded-lg p-unit-lg md:p-unit-xl flex flex-col gap-unit-lg shadow-sm">
+          <div class="flex items-baseline justify-between gap-unit-md pb-unit-md border-b border-light-outline-variant">
+            <h2 class="font-headline text-headline-sm font-semibold text-light-on-surface" data-design-text-token="headline-sm">
+              Thông tin đơn hàng
+            </h2>
+            <a href="../../pages/04-shopping-checkout/shopping-cart.html" class="font-body text-body-sm font-semibold text-light-on-surface underline underline-offset-4 hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="body-sm">
+              Quay lại giỏ hàng
+            </a>
+          </div>
+
+          <!-- Danh sách sản phẩm trong đơn hàng (Trang phục và Trang sức) -->
+          <div id="checkout-items-list" class="flex flex-col divide-y divide-light-outline-variant">
+            <!-- Mục 1 -->
+            <div class="py-unit-sm first:pt-0 flex items-center justify-between gap-unit-md">
+              <div class="flex items-center gap-unit-md min-w-0">
+                <div class="w-16 h-20 bg-light-background border border-light-outline-variant overflow-hidden shrink-0">
+                  <img src="/assets/images/products/clothing/woman-blazer-pexels-7578401.webp" alt="Áo Blazer Linen Pháp" class="w-full h-full object-cover object-center" decoding="async" loading="lazy"></div>
+                <div class="flex flex-col gap-unit-xs min-w-0">
+                  <span class="font-body text-title-sm font-semibold text-light-on-surface text-pretty" data-design-text-token="title-sm">Áo Blazer Linen Pháp</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Be Cát • Size: M • SL: 1</span>
+                </div>
+              </div>
+              <span class="font-body text-title-sm font-semibold text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-sm">2.890.000đ</span>
+            </div>
+
+            <!-- Mục 2 -->
+            <div class="py-unit-sm flex items-center justify-between gap-unit-md">
+              <div class="flex items-center gap-unit-md min-w-0">
+                <div class="w-16 h-20 bg-light-background border border-light-outline-variant overflow-hidden shrink-0">
+                  <img src="/assets/images/products/clothing/linen-clothing-pexels-7789137.webp" alt="Đầm Lụa Midi Ánh Sâm Panh" class="w-full h-full object-cover object-center" decoding="async" loading="lazy"></div>
+                <div class="flex flex-col gap-unit-xs min-w-0">
+                  <span class="font-body text-title-sm font-semibold text-light-on-surface text-pretty" data-design-text-token="title-sm">Đầm Lụa Midi Ánh Sâm Panh</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vàng Sâm Panh • Size: S • SL: 1</span>
+                </div>
+              </div>
+              <span class="font-body text-title-sm font-semibold text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-sm">2.640.000đ</span>
+            </div>
+
+            <!-- Mục 3 -->
+            <div class="py-unit-sm last:pb-0 flex items-center justify-between gap-unit-md">
+              <div class="flex items-center gap-unit-md min-w-0">
+                <div class="w-16 h-20 bg-light-background border border-light-outline-variant overflow-hidden shrink-0">
+                  <img src="/assets/images/products/jewelry/gold-bracelet-pexels-38827915.webp" alt="Vòng Tay Vàng 18K Chế Tác" class="w-full h-full object-cover object-center" decoding="async" loading="lazy"></div>
+                <div class="flex flex-col gap-unit-xs min-w-0">
+                  <span class="font-body text-title-sm font-semibold text-light-on-surface text-pretty" data-design-text-token="title-sm">Vòng Tay Vàng 18K Chế Tác</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vàng Champagne • Freesize • SL: 1</span>
+                </div>
+              </div>
+              <span class="font-body text-title-sm font-semibold text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-sm">3.450.000đ</span>
+            </div>
+          </div>
+
+          <!-- Ô nhập mã giảm giá -->
+          <div class="flex flex-col gap-unit-xs pt-unit-sm border-t border-light-outline-variant">
+            <label for="checkout-coupon-input" class="font-body text-label-md font-semibold text-light-on-surface" data-design-text-token="label-md">
+              Mã giảm giá
+            </label>
+            <div class="flex items-stretch gap-unit-sm">
+              <input id="checkout-coupon-input" type="text" placeholder="Nhập mã (VD: HUNA10)" class="flex-1 min-w-0 bg-light-background border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+              <button id="apply-coupon-btn" type="button" class="bg-light-on-surface text-light-on-primary-container px-unit-lg py-unit-sm rounded-md font-body text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-md">Áp dụng</span>
+              </button>
+            </div>
+            <p id="coupon-feedback" class="hidden font-body text-label-sm" data-design-text-token="label-sm"></p>
+          </div>
+
+          <!-- Chi tiết chi phí -->
+          <div class="flex flex-col gap-unit-sm pt-unit-sm border-t border-light-outline-variant">
+            <div class="flex items-center justify-between gap-unit-md">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Tạm tính</span>
+              <span id="summary-subtotal" class="font-body text-title-md font-semibold text-light-on-surface tabular-nums" data-design-text-token="title-md">8.980.000đ</span>
+            </div>
+
+            <div id="summary-discount-row" class="hidden items-center justify-between gap-unit-md">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Giảm giá (<span id="applied-coupon-code">HUNA10</span>)</span>
+              <span id="summary-discount" class="font-body text-title-md font-semibold text-light-primary-container tabular-nums" data-design-text-token="title-md">-0đ</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-unit-md">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Phí vận chuyển</span>
+              <span id="summary-shipping" class="font-body text-body-sm font-medium text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Chưa xác định</span>
+            </div>
+
+            <div class="flex items-baseline justify-between gap-unit-md pt-unit-md border-t border-light-outline-variant">
+              <span class="font-body text-title-lg font-semibold text-light-on-surface" data-design-text-token="title-lg">Tổng thanh toán</span>
+              <span id="summary-total" class="font-body text-headline-sm font-bold text-light-on-surface tabular-nums" data-design-text-token="headline-sm">8.980.000đ</span>
+            </div>
+          </div>
+
+          <!-- Đồng ý điều khoản và nút hành động chính -->
+          <div class="flex flex-col gap-unit-md pt-unit-sm border-t border-light-outline-variant">
+            <div class="flex flex-col gap-unit-xs">
+              <label class="inline-flex items-start gap-unit-sm cursor-pointer select-none">
+                <input id="terms-checkbox" type="checkbox" class="mt-1 w-4 h-4 rounded-md border-light-outline text-light-primary focus:ring-light-primary shrink-0 cursor-pointer">
+                <span class="font-body text-body-sm text-light-on-surface-variant leading-snug" data-design-text-token="body-sm">
+                  Tôi đã đọc và đồng ý với
+                  <a href="../../pages/07-blog-support/shopping-policy.html" class="text-light-on-surface font-semibold underline underline-offset-2 hover:text-light-primary-container">Điều khoản</a>
+                  và
+                  <a href="../../pages/07-blog-support/privacy-policy.html" class="text-light-on-surface font-semibold underline underline-offset-2 hover:text-light-primary-container">Chính sách</a>
+                  của Huna.
+                </span>
+              </label>
+              <p id="error-terms" role="alert" class="hidden font-body text-label-sm text-light-error" data-design-text-token="label-sm">
+                Vui lòng đồng ý với Điều khoản và Chính sách trước khi đặt hàng.
+              </p>
+            </div>
+
+            <button id="place-order-btn" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-md font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span id="place-order-label" data-design-text-token="label-lg">Đặt hàng</span>
+            </button>
+          </div>
+        </aside>
+
+      </form>
+    </main>
+
+    <!-- 6. Chân trang (Khung dùng chung) -->
+    <!-- @include website/components/footer-full.html -->
+
+  </div>
+
+  <script src="../../assets/js/pages/04-shopping-checkout/checkout.js"></script>
+
+
+
+
+<script src="../../assets/js/interactions.js"></script>
+<script src="../../assets/js/account-orders.js"></script>
+<script src="../../assets/js/shop-navigation.js"></script>
+<script src="../../assets/js/ui-states.js"></script>
+<script src="../../assets/js/completion.js"></script><script src="../../assets/js/breadcrumb.js"></script><script src="../../assets/js/ui-feedback.js"></script>
+<script src="../../assets/js/i18n/storefront.js"></script></body>
+</html>

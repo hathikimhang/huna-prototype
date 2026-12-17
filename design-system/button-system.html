@@ -1,12 +1,9 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/brand/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/brand/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/brand/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/brand/favicon-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/brand/favicon-512x512.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/brand/favicon-180x180.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon-website.svg">
+  <link rel="icon" type="image/png" href="../assets/icons/favicon-website.png">
+  <link rel="apple-touch-icon" href="../assets/icons/favicon-website.png">
   <title>Button — Huna Design System</title>
   <script src="../assets/js/vendor/5bff49eb5fe8201e.js"></script>
   <script id="tailwind-config" src="../assets/js/tailwind-config.js"></script>
@@ -31,14 +28,14 @@
       Use for high-emphasis editorial and commerce CTAs such as &#34;Shop The Look&#34;, &#34;VIEW FULL&#34;, and &#34;SHOP NOW&#34;.
     </p>
     <div class="flex flex-wrap items-center gap-unit-md">
-      <!-- COMPONENT: button-primary -->
+      <!-- Thành phần: button-primary (nút chính) -->
       <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-lg py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
         <span data-design-text-token="label-lg">Shop The Look</span>
       </button>
 
       <div class="flex flex-col items-center gap-unit-xs">
         <span class="font-body text-label-sm text-light-outline">Disabled</span>
-        <!-- COMPONENT: button-primary-disabled -->
+        <!-- Thành phần: button-primary-disabled (nút chính vô hiệu hóa) -->
         <button data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" type="button" disabled class="inline-flex items-center justify-center gap-unit-sm bg-light-surface-container-highest text-light-outline px-unit-lg py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider cursor-not-allowed">
           <span data-design-text-token="label-lg">Sold Out</span>
         </button>
@@ -52,7 +49,7 @@
       Use for underlined text links and quiet secondary actions such as &#34;VIEW ALL&#34; or &#34;Continue Reading&#34;.
     </p>
     <div class="flex flex-wrap items-center gap-unit-lg">
-      <!-- COMPONENT: button-secondary -->
+      <!-- Thành phần: button-secondary (nút phụ) -->
       <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-unit-xs border-b border-light-primary text-light-primary pb-unit-xs font-body text-label-md uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:text-light-primary-container hover:border-light-primary-container">
         <span data-design-text-token="label-md">VIEW ALL</span>
       </button>
@@ -65,7 +62,7 @@
       Use for header utility controls (Account, Search, Wishlist, Cart) and minimal icon triggers.
     </p>
     <div class="flex flex-wrap items-center gap-unit-md">
-      <!-- COMPONENT: button-icon -->
+      <!-- Thành phần: button-icon (nút chỉ có icon) -->
       <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search catalog" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
         <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
       </button>
@@ -78,7 +75,7 @@
       Use for AI Virtual Try-On triggers or actions paired with a leading icon.
     </p>
     <div class="flex flex-wrap items-center gap-unit-md">
-      <!-- COMPONENT: button-with-icon -->
+      <!-- Thành phần: button-with-icon (nút kèm icon) -->
       <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-lg py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
         <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
         <span data-design-text-token="label-lg">Virtual Try-On</span>

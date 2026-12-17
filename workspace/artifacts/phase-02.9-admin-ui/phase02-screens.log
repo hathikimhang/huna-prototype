@@ -1,0 +1,57 @@
+PASS Screen forbidden
+PASS Screen profile
+PASS Screen dashboard
+PASS Screen products
+PASS Screen products/new-apparel
+PASS Screen products/new-jewelry
+PASS Screen products/product-1/edit-apparel
+PASS Screen products/product-2/edit-jewelry
+PASS Screen categories
+PASS Screen attributes
+PASS Screen collections
+PASS Screen orders
+PASS Screen orders/order-1
+PASS Screen customers
+PASS Screen customers/customer-1
+PASS Screen customers/customer-1/orders
+PASS Screen customers/customer-1/addresses
+PASS Screen customers/customer-1/activity
+PASS Screen customers/customer-1/tier-history
+PASS Screen customer-tiers
+PASS Screen promotions
+PASS Screen promotions/new
+PASS Screen promotions/promo-1
+PASS Screen promotions/promo-1/edit
+PASS Screen promotions/promo-1/usage
+PASS Screen tryon
+PASS Screen tryon-config
+PASS Screen analytics
+PASS Screen personalization-behavior
+PASS Screen personalization-settings
+PASS Screen personalization-test
+PASS Screen posts
+PASS Screen posts/new
+PASS Screen posts/post-1/edit
+PASS Screen pages
+PASS Screen pages/home/edit
+PASS Screen pages/about/edit
+PASS Screen pages/try-on-guide/edit
+PASS Screen pages/listing/edit?page=clothing
+PASS Screen pages/contact/edit
+PASS Screen pages/policy/edit?page=shopping-policy
+PASS Screen media-library
+PASS Screen website-appearance
+PASS Screen contacts
+PASS Screen reports
+PASS Screen users
+PASS Screen users/admin-1
+PASS Screen settings
+PASS Apparel form create, Try-On config & persistence
+PASS Order detail internal note & status transition modal
+PASS Customer lock/unlock & tier settings persistence
+PASS Personalization settings save & simulator modes
+PASS Post editor, Fixed Page edit & Media drawer Alt Text
+PASS Contacts drawer, Users modal, Settings 5 tabs & Logout modal
+PASS Responsive Phase 02 routes at 768px
+PASS Responsive Phase 02 routes at 390px
+PASS Zero console errors, page errors & 404 assets

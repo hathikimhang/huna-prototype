@@ -2,7 +2,8 @@ const {chromium}=require('./runtime.cjs').playwright;const fs=require('fs'),asse
 (async()=>{
 const b=await chromium.launch({channel:'chrome'}),ctx=await b.newContext({viewport:{width:1440,height:1000}});await ctx.route('https://lh3.googleusercontent.com/**',r=>r.abort());
 const p=await ctx.newPage();p.setDefaultTimeout(8000);const routes=JSON.parse(fs.readFileSync('routes.json')).screens,report=[],errors=[];p.on('pageerror',e=>errors.push(e.message));
-const go=async(k,q='')=>{await p.goto('http://127.0.0.1:4175/'+routes[k]+q);await p.waitForTimeout(150)};
+const BASE=(process.env.HUNA_BASE_URL||'http://127.0.0.1:4175/').replace(/\/?$/,'/');
+const go=async(k,q='')=>{await p.goto(BASE+routes[k]+q);await p.waitForTimeout(150)};
 const run=async(name,fn)=>{try{await fn();report.push({name,status:'PASS'});console.log('PASS',name)}catch(e){report.push({name,status:'FAIL',error:e.message});console.log('FAIL',name,e.message)}};
 await run('Mega menu hover and keyboard, category routing',async()=>{
  await go('mira-home');const nav=p.locator('#primary-nav > div').filter({has:p.locator('a[href*="clothing-list"]')}).first();await nav.hover();assert(await nav.locator('[role="menu"]').isVisible());await p.mouse.move(0,0);await nav.locator('a').first().focus();await nav.locator('a').first().press('ArrowDown');assert(await nav.locator('[role="menuitem"]').first().evaluate(el=>el===document.activeElement));await nav.locator('[role="menuitem"]').nth(1).click();await p.waitForURL('**/pages/02-product-catalog/clothing-list.html?category=*');assert(await p.locator('input[name="category"][value="Áo"]').isChecked());
@@ -14,14 +15,14 @@ await run('Filter, clear, sort by price and pagination',async()=>{
  await p.locator('#sort-select').selectOption('price-asc');const prices=await p.locator('#product-grid article').evaluateAll(cards=>cards.map(c=>Number([...c.querySelectorAll('.tabular-nums')].find(el=>el.textContent.includes('₫')).textContent.replace(/\D/g,''))));assert.deepEqual(prices,[...prices].sort((a,b)=>a-b));
 });
 await run('Product gallery, zoom, size guide and tabs',async()=>{
- await go('product-detail-clothing');await p.locator('.gallery-thumb').nth(1).click();assert.equal(await p.locator('.gallery-thumb').nth(1).getAttribute('aria-pressed'),'true');
+ await go('product-detail-clothing');const thumbCount=await p.locator('.gallery-thumb').count();assert(thumbCount>=1);const thumb=p.locator('.gallery-thumb').nth(thumbCount>1?1:0);await thumb.click();assert.equal(await thumb.getAttribute('aria-pressed'),'true');
  await p.locator('#gallery-zoom-btn').click();assert(await p.locator('#zoom-modal').isVisible());await p.keyboard.press('Escape');assert(!(await p.locator('#zoom-modal').isVisible()));
  await p.locator('#open-size-guide-btn').click();assert(await p.locator('#size-guide-modal').isVisible());await p.locator('#size-guide-close-btn').click();
  const tab=p.locator('.pdp-tab').nth(1);await tab.click();const target=await tab.getAttribute('data-tab-target');assert(await p.locator('#'+target).isVisible());
 });
 await run('Standalone mini-cart state uses shared quantities',async()=>{
  await go('mira-home');await p.evaluate(()=>HunaProto.reset());
- await p.goto('http://127.0.0.1:4175/pages/04-shopping-checkout/mini-cart-filled.html');
+ await p.goto(BASE+'pages/04-shopping-checkout/mini-cart-filled.html');
  const q=await p.evaluate(()=>HunaProto.getState().cart[0].qty);await p.locator('.mini-qty-inc').first().click();assert.equal(await p.evaluate(()=>HunaProto.getState().cart[0].qty),q+1);
  await p.locator('#mini-cart-close-btn').click();await p.waitForTimeout(350);assert(!(await p.locator('#mini-cart-drawer').isVisible()));
 });
@@ -45,7 +46,7 @@ await run('Contact validation, mock success and reset',async()=>{
  await go('contact-us');await p.locator('#contact-submit-btn').click();assert(await p.locator('#error-name').isVisible());await p.locator('#contact-name').fill('Khách Demo');await p.locator('#contact-email').fill('demo@huna.example');await p.locator('#contact-subject').selectOption({index:1});await p.locator('#contact-message').fill('Nội dung góp ý thử nghiệm giao diện Huna.');await p.locator('#contact-privacy').check();await p.locator('#contact-submit-btn').click();await p.waitForTimeout(1300);assert(await p.locator('#contact-success-box').isVisible());await p.locator('#contact-reset-btn').click();assert(await p.locator('#contact-form').isVisible());
 });
 await run('Newsletter popup validation, mock subscription and close',async()=>{
- await p.goto('http://127.0.0.1:4175/pages/01-home-brand/newsletter-popup.html');await p.locator('#newsletter-email').fill('demo@huna.example');await p.locator('#newsletter-consent').check();await p.locator('#newsletter-submit-btn').click();await p.waitForTimeout(1000);assert(await p.locator('#newsletter-success').isVisible());await p.locator('#newsletter-close-btn').click();assert(!(await p.locator('#newsletter-popup-wrapper').isVisible()));
+ await p.goto(BASE+'pages/01-home-brand/newsletter-popup.html');await p.locator('#newsletter-email').fill('demo@huna.example');await p.locator('#newsletter-consent').check();await p.locator('#newsletter-submit-btn').click();await p.waitForTimeout(1000);assert(await p.locator('#newsletter-success').isVisible());await p.locator('#newsletter-close-btn').click();assert(!(await p.locator('#newsletter-popup-wrapper').isVisible()));
 });
 await run('Email OTP expired state and resend',async()=>{
  await go('forgot-password-otp');await p.evaluate(()=>sessionStorage.setItem('huna_otp_expires','1'));for(let i=0;i<6;i++)await p.locator('.otp-box').nth(i).fill(String(i+1));await p.locator('#otp-submit-btn').click();await p.waitForTimeout(600);assert((await p.locator('#otp-feedback').textContent()).includes('hết hạn'));

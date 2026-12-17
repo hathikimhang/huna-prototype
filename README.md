@@ -4,21 +4,68 @@ Prototype static từ Google Stitch, dùng cho usability testing trước giai �
 
 **Giới hạn cần xử lý để xem đầy đủ hình ảnh:** 70 URL ảnh gốc Googleusercontent chuyển hướng sang trang đăng nhập Google trong môi trường kiểm tra. Logo, banner, ảnh sản phẩm và ảnh Try-On có thể không hiển thị. Không có bản ảnh gốc trong ZIP để phục hồi; không thay bằng ảnh khác. Font và Tailwind đã lưu cục bộ. Xem `data/IMAGE_MAPPING.json` và `docs/MISSING_IMAGES.md`.
 
-## Chạy local — một lệnh
+## Chạy local — một server, một port (4174)
 
-Yêu cầu Python 3, không cần cài npm để dùng website:
-
-```sh
-python3 tools/serve.py
-```
-
-Mở **http://127.0.0.1:4173/**. `index.html` chuyển tới Homepage, giữ query/fragment. Dừng server bằng Ctrl+C. Nếu cổng đang dùng:
+Cả **Website khách hàng** và **HUNA Admin** (kèm CMS-01 Auth API) dùng chung một server local trên cổng `4174`:
 
 ```sh
-python3 tools/serve.py --port 4175
+npm start
 ```
 
-Dùng HTTP server, không mở trực tiếp `file://`. Có thể chạy `npm start` nếu đã có Node/npm.
+Hoặc chạy thủ công:
+
+```sh
+python3 tools/build.py && node tools/admin-auth-server.cjs
+```
+
+URL truy cập đồng bộ trên mọi môi trường (không hardcode `localhost`, port hay domain trong source runtime):
+
+| Môi trường | Website khách hàng (`/`) | HUNA Admin (`/admin/`) | URL Admin cũ (tương thích ngược) |
+|---|---|---|---|
+| **Local** (`npm start`, port `4174`) | `http://localhost:4174/` | `http://localhost:4174/admin/` | `http://localhost:4174/pages/09-admin/index.html` |
+| **Cloudflare Preview** (nhánh phát triển) | `https://<preview-subdomain>.workers.dev/` | `https://<preview-subdomain>.workers.dev/admin/` | `https://<preview-subdomain>.workers.dev/pages/09-admin/index.html` |
+| **Cloudflare Production** (nhánh `main`) | `https://<production-domain>/` | `https://<production-domain>/admin/` | `https://<production-domain>/pages/09-admin/index.html` |
+
+- Truy cập `/admin` (không có dấu `/` cuối) sẽ tự động chuyển hướng sang `/admin/`.
+- Refresh trang trên bất kỳ route hash nào của Admin (`/admin/#/dashboard`, `/admin/#/products`, ...) đều tải `dist/admin/index.html` (`200 OK`), không gây lỗi `404`.
+- Nếu chưa đăng nhập, `/admin/` tự động điều hướng về `/admin/#/login`. Lưu ý: trên Cloudflare Preview/Production (chỉ phục vụ Static Assets từ `dist/`, chưa kết nối Backend API `/api/admin/*`), Route Guard vẫn chặn truy cập chưa xác thực và hiển thị màn hình Login kèm thông báo rõ khi gọi API xác thực.
+
+### Thiết lập tài khoản quản trị mặc định (Development)
+
+Để các thành viên trong nhóm đăng nhập HUNA Admin kiểm thử UI, navigation, CRUD mock data, đồng bộ Website ↔ Admin và rà soát Data Mapping trước giai đoạn Database/Backend:
+
+- **Họ tên mặc định:** `HUNA Administrator`
+- **Email:** `admin@huna.vn`
+- **Vai trò:** `Quản trị viên` (truy cập toàn bộ module Admin, trạng thái `Đang hoạt động`)
+- **Mật khẩu:** chỉ lưu dưới dạng **scrypt hash** trong file `.env` local (không lưu mật khẩu thô, không hardcode trong HTML/JS và `.env` đã được chặn bởi `.gitignore`).
+
+**Hướng dẫn thiết lập lần đầu cho thành viên mới:**
+
+1. Sao chép `.env.example` thành `.env`:
+   ```sh
+   cp .env.example .env
+   ```
+2. Sinh hash scrypt cho mật khẩu test local (tối thiểu 8 ký tự gồm chữ và số) rồi dán vào dòng `HUNA_ADMIN_PASSWORD_SCRYPT=` trong `.env`:
+   ```sh
+   node -e "const c=require('crypto'),s=c.randomBytes(16).toString('hex');console.log(s+':'+c.scryptSync('<mat-khau-test>',s,64).toString('hex'))"
+   ```
+3. Khởi chạy toàn bộ Website & Admin bằng **một lệnh duy nhất**:
+   ```sh
+   npm start
+   ```
+   - Website: `http://localhost:4174/`
+   - Admin: `http://localhost:4174/admin/`
+
+> **Giới hạn phạm vi:** Tài khoản mặc định này **chỉ áp dụng trên môi trường Development local**. Không tự động đăng nhập, không bỏ qua Route Guard, không tạo tài khoản bypass trên Production. Trên Cloudflare Preview/Production (chỉ phục vụ Static Assets từ `dist/`, chưa có Backend Auth API `/api/admin/*`), Admin giữ nguyên màn hình Login theo đúng Route Guard cho tới khi triển khai Backend chính thức. Biến môi trường truyền qua shell (ví dụ `HUNA_ADMIN_PORT=4180 npm start`) luôn ưu tiên ghi đè `.env`.
+
+Nếu chỉ cần chạy bản tĩnh bằng Python (không kèm Auth API `/api/admin/*`):
+
+```sh
+npm run start:static
+# hoặc: python3 tools/build.py && python3 tools/serve.py --port 4174
+```
+
+Dừng server bằng `Ctrl+C`. Dùng HTTP server, không mở trực tiếp `file://`. Sau khi chỉnh sửa source HTML/CSS/JS trong `website/`, `admin/` hoặc `shared/`, chạy lại `npm run build` (`python3 tools/build.py`) rồi **tải lại trình duyệt (reload)** — **không cần khởi động lại server** vì server đọc file mới nhất trực tiếp từ `dist/` ở mỗi request (nên hard-reload nếu trình duyệt giữ cache CSS/JS).
 
 ## Dữ liệu demo và reset
 
@@ -48,17 +95,16 @@ Các liên kết cần màn hình chưa có sẽ hiện toast thông báo. Chỉ
 
 ## Cấu trúc và bảo trì
 
-- `index.html`: điểm vào, chuyển đến `pages/01-home-brand/home.html` và giữ query/fragment.
-- `pages/`: 65 trang tương tác và UI states, phân nhóm từ `01-home-brand` đến `08-system-states`; tên file dùng lowercase kebab-case.
-- `design-system/`: 7 màn hình tham chiếu. `archive/`: 2 frame cũ và ảnh reference; không tham gia user flow chính.
-- `assets/css/vendor/`, `assets/js/`, `assets/fonts/`, `assets/icons/`, `assets/images/`: CSS, JavaScript, font, icon placeholder và các nhóm ảnh.
-- `routes.json`: route registry tập trung, ánh xạ route Stitch cũ và screen identifier sang file HTML hiện tại; `docs/ROUTE_MAPPING.md` là bảng đọc nhanh.
-- `data/`: Image Mapping, inventory, ví dụ thay ảnh và screen mapping. `docs/`: audit, reports, hướng dẫn, missing screens/images và lịch sử thay đổi.
-- `assets/js/prototype-engine.js`: engine dùng chung, catalog/state, toast/confirm, global search/account/mini cart; trước đây lặp nguyên khối ở 57 trang.
-- `assets/js/router.js`: nạp registry trước khi controller gắn navigation, hỗ trợ hosting dưới subdirectory.
-- `assets/js/interactions.js`, `account-orders.js`, `shop-navigation.js`, `ui-states.js`: nối interaction hiện có với state và route dùng chung. Logic riêng từng trang vẫn nằm trong HTML.
-- `backups/source-original.tar.gz`: bản Stitch gốc; `backups/image-assets-baseline/`: kết quả kiểm thử trước image phase. Không chạy lại script migration lịch sử `repair.py`, `connect_flows.py`, `tryon.py`.
-- `tests/`: Playwright checks, crawl, visual snapshots và reports. `tools/`: server, build và source maintenance.
+- `website/`: Source Frontend Website Storefront tách riêng (`html/` gồm `index.html` và 8 nhóm màn hình `01-home-brand` đến `08-system-states`, `css/`, `js/core/`, `js/features/`, `js/i18n/`, `js/pages/`, `components/`, `assets/`).
+- `admin/`: Source Frontend Admin/CMS tách riêng (`html/index.html` SPA shell hash routing, `css/admin.css`, `js/`, `components/`, `assets/`).
+- `shared/`: Tài nguyên và thư viện dùng chung cho Website & Admin (`assets/images/`, `assets/fonts/`, `assets/icons/`, `assets/*-manifest.json`, `vendor/css/`, `vendor/js/`).
+- `design-system/`: 7 màn hình tham chiếu Design System.
+- `data/`: `collections.json` (runtime mock), Image Mapping, inventory, ví dụ thay ảnh và screen mapping.
+- `routes.json`: route registry tập trung, ánh xạ route Stitch cũ, screen identifier và Admin hash routes sang URL runtime trong `dist/`.
+- `workspace/`: Toàn bộ file phụ trợ ngoài runtime — `stitch-admin-reference/` (51 HTML export Google Stitch tham khảo cho Admin), `artifacts/`, `archive/` (2 frame cũ và ảnh reference), `backups/` (bao gồm `source-original.tar.gz` phục vụ `visual.cjs`). Không chạy lại script migration lịch sử `repair.py`, `connect_flows.py`, `tryon.py`.
+- `tools/`: `build.py` (tổng hợp `website/`, `admin/`, `shared/` vào `dist/` giữ nguyên URL public), `serve.py` (phục vụ `dist/`), `admin-auth-server.cjs` (Auth API local phục vụ `dist/`), `check.cjs`, `prepare_baseline.py` và các công cụ bảo trì.
+- `tests/`: Playwright checks, crawl, visual snapshots và reports. `docs/`: audit, reports, hướng dẫn, missing screens/images và lịch sử thay đổi.
+- `dist/`: Build output tĩnh dùng để chạy local và deploy (Cloudflare Workers `wrangler.jsonc`, Netlify `netlify.toml`, Vercel `vercel.json`). Không chỉnh sửa trực tiếp file trong `dist/`.
 
 ## Chạy kiểm thử
 
@@ -66,17 +112,29 @@ Yêu cầu Node.js và Google Chrome cho các bài browser test; dependency ch�
 
 ```sh
 npm install
+python3 tools/build.py
 python3 tools/serve.py --port 4175
 ```
 
-Mở terminal thứ hai:
+Mở terminal thứ hai (có thể đổi cổng bằng biến môi trường `HUNA_BASE_URL` nếu cổng `4175` đang bị chiếm):
 
 ```sh
 npm test
 npm run test:visual
+# Ví dụ dùng cổng khác:
+# HUNA_BASE_URL=http://127.0.0.1:4185/ npm test
+# HUNA_BASE_URL=http://127.0.0.1:4185/ npm run test:visual
 ```
 
-Chạy `npm run build` trước suite edge nếu đã chỉnh code; suite đó kiểm tra `/dist/`. Browser tests chặn request ảnh Google vì đã xác minh ảnh trả trang đăng nhập. Không dùng kết quả này để khẳng định ảnh hoạt động. Visual test tự dựng baseline từ backup; so sánh 5 viewport desktop, không thay thế kiểm tra thủ công toàn bộ responsive states.
+Kiểm thử Admin CMS (tự khởi chạy `tools/admin-auth-server.cjs` trên cổng trống với tài khoản scrypt tạm thời, hoặc truyền `HUNA_ADMIN_BASE_URL`, `HUNA_ADMIN_EMAIL`, `HUNA_ADMIN_PASSWORD`):
+
+```sh
+node tests/cms/static-check.cjs
+node tests/cms/admin-ui.cjs
+node tests/cms/integration-ui.cjs
+```
+
+Chạy `npm run build` trước suite edge nếu đã chỉnh code; suite đó kiểm tra `/dist/`. Browser tests chặn request ảnh Google vì đã xác minh ảnh trả trang đăng nhập. Không dùng kết quả này để khẳng định ảnh hoạt động. Visual test tự dựng baseline từ backup (`workspace/backups/source-original.tar.gz`); so sánh 5 viewport desktop, không thay thế kiểm tra thủ công toàn bộ responsive states.
 
 ## Deploy static
 
@@ -88,6 +146,7 @@ python3 tools/build.py
 
 Upload **nội dung `dist/`** lên static hosting. Bundle có 72 màn hình (65 trang prototype và 7 trang Design System), ngoài `index.html`; không chứa Archive, backups, tests hay tools. Các file gốc ngoài `dist/` vẫn nguyên để làm việc. Không có backend runtime.
 
+- **Cloudflare Workers (Production & Preview):** cấu hình trong `wrangler.jsonc` (`assets.directory: "./dist"`). Website phục vụ tại `/`, Admin phục vụ tại `/admin/` (`dist/admin/index.html`, tự động hỗ trợ `/admin` → `/admin/`) và giữ tương thích URL cũ `/pages/09-admin/index.html`.
 - **Netlify:** build command `python3 tools/build.py`, publish `dist`. Đã có `netlify.toml`; cũng có thể kéo thả `dist/`.
 - **Vercel:** preset Other, build command như trên, Output Directory `dist`. Đã có `vercel.json`.
 - **GitHub Pages:** publish nội dung `dist/` vào nhánh/thư mục Pages hoặc upload artifact bằng workflow; có `.nojekyll`. URL có prefix tên repository được hỗ trợ. Không cần SPA rewrite vì mỗi màn hình là file HTML thật.

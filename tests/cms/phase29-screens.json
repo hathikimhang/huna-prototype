@@ -1,0 +1,554 @@
+[
+  {
+    "id": "forbidden-403",
+    "title": "403 Không có quyền truy cập — HUNA Admin",
+    "route": "forbidden",
+    "reference": "workspace/stitch-admin-reference/01-authentication/forbidden-403.html",
+    "template": "admin/html/01-authentication/forbidden-403.html",
+    "controller": "admin/js/pages/auth.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "forgot-password",
+    "title": "Quên mật khẩu quản trị — HUNA Admin",
+    "route": "forgot-password",
+    "reference": "workspace/stitch-admin-reference/01-authentication/forgot-password.html",
+    "template": "admin/html/01-authentication/forgot-password.html",
+    "controller": "admin/js/pages/auth.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "login",
+    "title": "Đăng nhập quản trị — HUNA Admin",
+    "route": "login",
+    "reference": "workspace/stitch-admin-reference/01-authentication/login.html",
+    "template": "admin/html/01-authentication/login.html",
+    "controller": "admin/js/pages/auth.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "dashboard",
+    "title": "Dashboard — HUNA Admin",
+    "route": "dashboard",
+    "reference": "workspace/stitch-admin-reference/02-dashboard/dashboard.html",
+    "template": "admin/html/02-dashboard/dashboard.html",
+    "controller": "admin/js/pages/dashboard.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "product-attributes",
+    "title": "Quản lý thuộc tính &amp; biến thể — HUNA Admin",
+    "route": "attributes",
+    "reference": "workspace/stitch-admin-reference/03-products/product-attributes.html",
+    "template": "admin/html/03-products/product-attributes.html",
+    "controller": "admin/js/pages/products.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "product-categories",
+    "title": "Quản lý danh mục sản phẩm — HUNA Admin",
+    "route": "categories",
+    "reference": "workspace/stitch-admin-reference/03-products/product-categories.html",
+    "template": "admin/html/03-products/product-categories.html",
+    "controller": "admin/js/pages/products.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "product-create-apparel",
+    "title": "Thêm sản phẩm — HUNA Admin",
+    "route": "products/new-apparel",
+    "reference": "workspace/stitch-admin-reference/03-products/product-create-apparel.html",
+    "template": "admin/html/03-products/product-create-apparel.html",
+    "controller": "admin/js/pages/products.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "product-create-jewelry",
+    "title": "Thêm sản phẩm Trang sức — HUNA Admin",
+    "route": "products/new-jewelry",
+    "reference": "workspace/stitch-admin-reference/03-products/product-create-jewelry.html",
+    "template": "admin/html/03-products/product-create-jewelry.html",
+    "controller": "admin/js/pages/products.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "product-edit-apparel",
+    "title": "Chỉnh sửa sản phẩm — HUNA Admin",
+    "route": "products/product-1/edit-apparel",
+    "reference": "workspace/stitch-admin-reference/03-products/product-edit-apparel.html",
+    "template": "admin/html/03-products/product-edit-apparel.html",
+    "controller": "admin/js/pages/products.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "product-edit-jewelry",
+    "title": "Chỉnh sửa sản phẩm Trang sức — HUNA Admin",
+    "route": "products/product-2/edit-jewelry",
+    "reference": "workspace/stitch-admin-reference/03-products/product-edit-jewelry.html",
+    "template": "admin/html/03-products/product-edit-jewelry.html",
+    "controller": "admin/js/pages/products.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "product-list",
+    "title": "Danh sách sản phẩm — HUNA Admin",
+    "route": "products",
+    "reference": "workspace/stitch-admin-reference/03-products/product-list.html",
+    "template": "admin/html/03-products/product-list.html",
+    "controller": "admin/js/pages/products.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "collection-list",
+    "title": "Quản lý bộ sưu tập — HUNA Admin",
+    "route": "collections",
+    "reference": "workspace/stitch-admin-reference/04-collections/collection-list.html",
+    "template": "admin/html/04-collections/collection-list.html",
+    "controller": "admin/js/pages/collections.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "order-detail",
+    "title": "Chi tiết đơn hàng — HUNA Admin",
+    "route": "orders/order-1",
+    "reference": "workspace/stitch-admin-reference/05-orders/order-detail.html",
+    "template": "admin/html/05-orders/order-detail.html",
+    "controller": "admin/js/pages/orders.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "order-list",
+    "title": "Danh sách đơn hàng — HUNA Admin",
+    "route": "orders",
+    "reference": "workspace/stitch-admin-reference/05-orders/order-list.html",
+    "template": "admin/html/05-orders/order-list.html",
+    "controller": "admin/js/pages/orders.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "customer-detail-activity",
+    "title": "Hồ sơ khách hàng – Tab Hoạt động mua sắm — HUNA Admin",
+    "route": "customers/customer-1/activity",
+    "reference": "workspace/stitch-admin-reference/06-customers/customer-detail-activity.html",
+    "template": "admin/html/06-customers/customer-detail-activity.html",
+    "controller": "admin/js/pages/customers.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "customer-detail-addresses",
+    "title": "Hồ sơ khách hàng – Tab Địa chỉ — HUNA Admin",
+    "route": "customers/customer-1/addresses",
+    "reference": "workspace/stitch-admin-reference/06-customers/customer-detail-addresses.html",
+    "template": "admin/html/06-customers/customer-detail-addresses.html",
+    "controller": "admin/js/pages/customers.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "customer-detail-orders",
+    "title": "Hồ sơ khách hàng – Tab Đơn hàng — HUNA Admin",
+    "route": "customers/customer-1/orders",
+    "reference": "workspace/stitch-admin-reference/06-customers/customer-detail-orders.html",
+    "template": "admin/html/06-customers/customer-detail-orders.html",
+    "controller": "admin/js/pages/customers.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "customer-detail-tier-history",
+    "title": "Hồ sơ khách hàng – Tab Lịch sử phân hạng — HUNA Admin",
+    "route": "customers/customer-1/tier-history",
+    "reference": "workspace/stitch-admin-reference/06-customers/customer-detail-tier-history.html",
+    "template": "admin/html/06-customers/customer-detail-tier-history.html",
+    "controller": "admin/js/pages/customers.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "customer-detail",
+    "title": "Hồ sơ khách hàng — HUNA Admin",
+    "route": "customers/customer-1",
+    "reference": "workspace/stitch-admin-reference/06-customers/customer-detail.html",
+    "template": "admin/html/06-customers/customer-detail.html",
+    "controller": "admin/js/pages/customers.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "customer-tier-settings",
+    "title": "Cấu hình hạng khách hàng — HUNA Admin",
+    "route": "customer-tiers",
+    "reference": "workspace/stitch-admin-reference/06-customers/customer-tier-settings.html",
+    "template": "admin/html/06-customers/customer-tier-settings.html",
+    "controller": "admin/js/pages/customers.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "promotion-create",
+    "title": "Thêm voucher — HUNA Admin",
+    "route": "promotions/new",
+    "reference": "workspace/stitch-admin-reference/07-promotions/promotion-create.html",
+    "template": "admin/html/07-promotions/promotion-create.html",
+    "controller": "admin/js/pages/promotions.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "promotion-detail-usage-history",
+    "title": "Chi tiết voucher – Lịch sử sử dụng — HUNA Admin",
+    "route": "promotions/promo-1/usage",
+    "reference": "workspace/stitch-admin-reference/07-promotions/promotion-detail-usage-history.html",
+    "template": "admin/html/07-promotions/promotion-detail-usage-history.html",
+    "controller": "admin/js/pages/promotions.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "promotion-detail",
+    "title": "Chi tiết voucher — HUNA Admin",
+    "route": "promotions/promo-1",
+    "reference": "workspace/stitch-admin-reference/07-promotions/promotion-detail.html",
+    "template": "admin/html/07-promotions/promotion-detail.html",
+    "controller": "admin/js/pages/promotions.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "promotion-edit",
+    "title": "Chỉnh sửa voucher — HUNA Admin",
+    "route": "promotions/promo-1/edit",
+    "reference": "workspace/stitch-admin-reference/07-promotions/promotion-edit.html",
+    "template": "admin/html/07-promotions/promotion-edit.html",
+    "controller": "admin/js/pages/promotions.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "promotion-list",
+    "title": "Quản lý voucher — HUNA Admin",
+    "route": "promotions",
+    "reference": "workspace/stitch-admin-reference/07-promotions/promotion-list.html",
+    "template": "admin/html/07-promotions/promotion-list.html",
+    "controller": "admin/js/pages/promotions.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "try-on-overview",
+    "title": "Thống kê thử đồ ảo — HUNA Admin",
+    "route": "tryon",
+    "reference": "workspace/stitch-admin-reference/08-virtual-try-on/try-on-overview.html",
+    "template": "admin/html/08-virtual-try-on/try-on-overview.html",
+    "controller": "admin/js/pages/tryon.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "personalization-settings",
+    "title": "Cấu hình đề xuất — HUNA Admin",
+    "route": "personalization-settings",
+    "reference": "workspace/stitch-admin-reference/09-personalization/personalization-settings.html",
+    "template": "admin/html/09-personalization/personalization-settings.html",
+    "controller": "admin/js/pages/personalization.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "personalization-test",
+    "title": "Kiểm tra đề xuất — HUNA Admin",
+    "route": "personalization-test",
+    "reference": "workspace/stitch-admin-reference/09-personalization/personalization-test.html",
+    "template": "admin/html/09-personalization/personalization-test.html",
+    "controller": "admin/js/pages/personalization.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "personalization-user-behavior",
+    "title": "Hành vi người dùng — HUNA Admin",
+    "route": "personalization-behavior",
+    "reference": "workspace/stitch-admin-reference/09-personalization/personalization-user-behavior.html",
+    "template": "admin/html/09-personalization/personalization-user-behavior.html",
+    "controller": "admin/js/pages/personalization.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "post-editor",
+    "title": "Thêm / Chỉnh sửa bài viết — HUNA Admin",
+    "route": "posts/post-1/edit",
+    "reference": "workspace/stitch-admin-reference/10-posts/post-editor.html",
+    "template": "admin/html/10-posts/post-editor.html",
+    "controller": "admin/js/pages/posts.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "post-list",
+    "title": "Quản lý bài viết — HUNA Admin",
+    "route": "posts",
+    "reference": "workspace/stitch-admin-reference/10-posts/post-list.html",
+    "template": "admin/html/10-posts/post-list.html",
+    "controller": "admin/js/pages/posts.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "page-edit-about",
+    "title": "Chỉnh sửa trang Về chúng tôi — HUNA Admin",
+    "route": "pages/about/edit",
+    "reference": "workspace/stitch-admin-reference/11-pages/page-edit-about.html",
+    "template": "admin/html/11-pages/page-edit-about.html",
+    "controller": "admin/js/pages/pages.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "page-edit-contact",
+    "title": "Chỉnh sửa trang Liên hệ — HUNA Admin",
+    "route": "pages/contact/edit",
+    "reference": "workspace/stitch-admin-reference/11-pages/page-edit-contact.html",
+    "template": "admin/html/11-pages/page-edit-contact.html",
+    "controller": "admin/js/pages/pages.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "page-edit-content",
+    "title": "Chỉnh sửa trang nội dung — HUNA Admin",
+    "route": "pages/policy/edit",
+    "reference": "workspace/stitch-admin-reference/11-pages/page-edit-content.html",
+    "template": "admin/html/11-pages/page-edit-content.html",
+    "controller": "admin/js/pages/pages.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "page-edit-home",
+    "title": "Chỉnh sửa nội dung Trang chủ — HUNA Admin",
+    "route": "pages/home/edit",
+    "reference": "workspace/stitch-admin-reference/11-pages/page-edit-home.html",
+    "template": "admin/html/11-pages/page-edit-home.html",
+    "controller": "admin/js/pages/pages.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "page-edit-listing",
+    "title": "Chỉnh sửa trang danh sách — HUNA Admin",
+    "route": "pages/listing/edit",
+    "reference": "workspace/stitch-admin-reference/11-pages/page-edit-listing.html",
+    "template": "admin/html/11-pages/page-edit-listing.html",
+    "controller": "admin/js/pages/pages.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "page-edit-try-on-guide",
+    "title": "Chỉnh sửa trang Hướng dẫn sử dụng — HUNA Admin",
+    "route": "pages/try-on-guide/edit",
+    "reference": "workspace/stitch-admin-reference/11-pages/page-edit-try-on-guide.html",
+    "template": "admin/html/11-pages/page-edit-try-on-guide.html",
+    "controller": "admin/js/pages/pages.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "page-list",
+    "title": "Quản lý trang nội dung — HUNA Admin",
+    "route": "pages",
+    "reference": "workspace/stitch-admin-reference/11-pages/page-list.html",
+    "template": "admin/html/11-pages/page-list.html",
+    "controller": "admin/js/pages/pages.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "media-library",
+    "title": "Thư viện Media — HUNA Admin",
+    "route": "media-library",
+    "reference": "workspace/stitch-admin-reference/12-media/media-library.html",
+    "template": "admin/html/12-media/media-library.html",
+    "controller": "admin/js/pages/media.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "website-appearance",
+    "title": "Quản lý giao diện website — HUNA Admin",
+    "route": "website-appearance",
+    "reference": "workspace/stitch-admin-reference/13-appearance/website-appearance.html",
+    "template": "admin/html/13-appearance/website-appearance.html",
+    "controller": "admin/js/pages/appearance.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "contact-list",
+    "title": "Quản lý liên hệ — HUNA Admin",
+    "route": "contacts",
+    "reference": "workspace/stitch-admin-reference/14-contacts/contact-list.html",
+    "template": "admin/html/14-contacts/contact-list.html",
+    "controller": "admin/js/pages/contacts.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "report-overview",
+    "title": "Báo cáo &amp; Thống kê — HUNA Admin",
+    "route": "reports",
+    "reference": "workspace/stitch-admin-reference/15-reports/report-overview.html",
+    "template": "admin/html/15-reports/report-overview.html",
+    "controller": "admin/js/pages/reports.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "admin-profile",
+    "title": "Thông tin tài khoản quản trị — HUNA Admin",
+    "route": "profile",
+    "reference": "workspace/stitch-admin-reference/16-users-roles/admin-profile.html",
+    "template": "admin/html/16-users-roles/admin-profile.html",
+    "controller": "admin/js/pages/users.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "user-detail",
+    "title": "Chi tiết người dùng — HUNA Admin",
+    "route": "users/admin-1",
+    "reference": "workspace/stitch-admin-reference/16-users-roles/user-detail.html",
+    "template": "admin/html/16-users-roles/user-detail.html",
+    "controller": "admin/js/pages/users.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "user-list",
+    "title": "Quản lý tài khoản Admin — HUNA Admin",
+    "route": "users",
+    "reference": "workspace/stitch-admin-reference/16-users-roles/user-list.html",
+    "template": "admin/html/16-users-roles/user-list.html",
+    "controller": "admin/js/pages/users.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  {
+    "id": "settings-overview",
+    "title": "Cài đặt hệ thống — HUNA Admin",
+    "route": "settings",
+    "reference": "workspace/stitch-admin-reference/17-settings/settings-overview.html",
+    "template": "admin/html/17-settings/settings-overview.html",
+    "controller": "admin/js/pages/settings.js",
+    "viewport": {
+      "width": 1440,
+      "height": 1024
+    }
+  }
+]

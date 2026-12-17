@@ -47,3 +47,11 @@ Start the local server with `python3 tools/serve.py`; open `http://127.0.0.1:417
 ## Known limits
 
 Some original Google image URLs remain inaccessible in this environment. Archive screens are retained outside the primary flow. Interaction and screen audit reports list controls and states that still need direct browser testing.
+
+## Quy ước chú thích mã nguồn (Code Comments)
+
+- Sử dụng **tiếng Việt có dấu** cho toàn bộ chú thích trong mã nguồn do dự án HUNA phát triển (`website/`, `admin/`, `tools/`, `tests/`, `design-system/`, tệp cấu hình).
+- Giữ nguyên tên biến, hàm, class, tên tệp và thuật ngữ kỹ thuật cần thiết (`API`, `CRUD`, `JSON`, `DOM`, `SKU`, `ID`, `Virtual Try-On`).
+- Không sử dụng emoji trong chú thích; không bổ sung chú thích thừa cho đoạn code đã tự rõ nghĩa.
+- Giữ nguyên các chỉ thị kỹ thuật (`<!-- @include ... -->`, `@type`, `@param`, `@returns`, `eslint-disable`, `@ts-ignore`, `@license`, shebang, `# -*- coding: utf-8 -*-`) và không chỉnh sửa mã nguồn thư viện bên thứ ba (`shared/vendor/`, `node_modules/`, `dist/`).
+- Áp dụng thống nhất lâu dài cho mọi code mới và mọi phạm vi code cũ được chỉnh sửa ở các Phase tiếp theo (xem thêm `AGENTS.md`).

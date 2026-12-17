@@ -1,0 +1,105 @@
+<div class="row-between">
+  <div>
+    <h1 id="post-editor-heading" class="admin-title" tabindex="-1">Soạn thảo bài viết</h1>
+    <p class="admin-subtitle">Nhập nội dung tiếng Việt; bản tiếng Anh sẽ được dịch tự động khi kết nối AI Auto Translation ở Backend.</p>
+  </div>
+  <a class="admin-button" href="#/posts">Quay lại danh sách</a>
+</div>
+
+<form id="post-editor-form" class="admin-grid-2-1" novalidate>
+  <section class="admin-panel panel-padding flex flex-col gap-4">
+    <div class="admin-field">
+      <label for="post-title">Tiêu đề bài viết <span class="field-req">*</span></label>
+      <input id="post-title" name="name" type="text" class="admin-input" required placeholder="Nhập tiêu đề bài viết…">
+      <small id="error-name"></small>
+    </div>
+    <div class="admin-field">
+      <label for="post-slug">Đường dẫn (Slug) <span class="field-req">*</span></label>
+      <input id="post-slug" name="slug" type="text" class="admin-input font-mono" required placeholder="vi-du-bai-viet-huna">
+      <small id="error-slug"></small>
+    </div>
+    <div class="admin-field">
+      <label for="post-excerpt">Mô tả ngắn (Excerpt)</label>
+      <textarea id="post-excerpt" name="excerpt" class="admin-input"></textarea>
+    </div>
+    <div class="admin-field" data-field="body">
+      <label for="post-rte-canvas">Nội dung bài viết <span class="field-req">*</span></label>
+      <div id="post-rte" class="rte-wrapper">
+        <div class="editor-toolbar" role="toolbar" aria-label="Công cụ định dạng và hình ảnh">
+          <div class="rte-toolbar-group">
+            <button type="button" class="admin-button small" data-rte-cmd="bold" title="Chữ đậm"><strong>B</strong></button>
+            <button type="button" class="admin-button small" data-rte-cmd="italic" title="Chữ nghiêng"><em>I</em></button>
+            <button type="button" class="admin-button small" data-rte-cmd="h2" title="Tiêu đề H2">H2</button>
+            <button type="button" class="admin-button small" data-rte-cmd="h3" title="Tiêu đề H3">H3</button>
+            <button type="button" class="admin-button small" data-rte-cmd="ul" title="Danh sách chấm tròn">Danh sách</button>
+            <button type="button" class="admin-button small" data-rte-cmd="quote" title="Trích dẫn">Trích dẫn</button>
+            <button type="button" class="admin-button small" data-rte-cmd="link" title="Chèn liên kết">Liên kết</button>
+          </div>
+          <div class="rte-toolbar-group">
+            <button type="button" class="admin-button small" data-rte-action="upload-image" title="Tải hình ảnh từ máy tính">
+              <span class="material-symbols-outlined" aria-hidden="true">upload</span>
+              <span>Tải ảnh</span>
+            </button>
+            <button type="button" class="admin-button small" data-rte-action="pick-media" title="Chọn hình ảnh từ Thư viện Media">
+              <span class="material-symbols-outlined" aria-hidden="true">photo_library</span>
+              <span>Thư viện Media</span>
+            </button>
+            <input type="file" class="rte-file-input" data-rte-file-input accept="image/png,image/jpeg,image/webp" multiple hidden aria-label="Chọn tệp hình ảnh từ máy tính">
+          </div>
+          <div class="rte-toolbar-group">
+            <button type="button" class="admin-button small" data-rte-action="undo" title="Hoàn tác (Ctrl/Cmd + Z)" aria-label="Hoàn tác" disabled>
+              <span class="material-symbols-outlined" aria-hidden="true">undo</span>
+            </button>
+            <button type="button" class="admin-button small" data-rte-action="redo" title="Làm lại (Ctrl/Cmd + Shift + Z)" aria-label="Làm lại" disabled>
+              <span class="material-symbols-outlined" aria-hidden="true">redo</span>
+            </button>
+          </div>
+        </div>
+        <div class="rte-status" data-rte-status role="status" aria-live="polite" hidden></div>
+        <div id="post-rte-canvas" class="rte-canvas" data-rte-canvas contenteditable="true" role="textbox" aria-multiline="true" aria-label="Nội dung bài viết" data-placeholder="Nhập nội dung bài viết hoặc kéo thả hình ảnh (PNG, JPG, WebP) trực tiếp vào đây…"></div>
+        <p class="rte-hint">Hỗ trợ kéo thả một hoặc nhiều ảnh từ máy tính vào đúng vị trí mong muốn, kéo ảnh để đổi vị trí trong bài viết và kéo góc ảnh để thay đổi kích thước.</p>
+      </div>
+      <textarea id="post-body" name="body" class="admin-input editor-textarea" hidden></textarea>
+      <small id="error-body"></small>
+    </div>
+  </section>
+
+  <div class="flex flex-col gap-5">
+    <section class="admin-panel panel-padding flex flex-col gap-4">
+      <h2 class="panel-title">Thiết lập xuất bản</h2>
+      <div class="admin-field">
+        <label for="post-status">Trạng thái</label>
+        <select id="post-status" name="status" class="admin-input">
+          <option value="Bản nháp">Bản nháp</option>
+          <option value="Đã xuất bản">Đã xuất bản</option>
+          <option value="Lưu trữ">Lưu trữ</option>
+        </select>
+      </div>
+      <div class="admin-field">
+        <label for="post-category">Chuyên mục</label>
+        <select id="post-category" name="category" class="admin-input">
+          <option value="Tạp chí HUNA">Tạp chí HUNA</option>
+          <option value="Phong cách & Phối đồ">Phong cách &amp; Phối đồ</option>
+          <option value="Chăm sóc sản phẩm">Chăm sóc sản phẩm</option>
+        </select>
+      </div>
+      <div class="admin-field">
+        <label for="post-author">Tác giả</label>
+        <input id="post-author" name="author" type="text" class="admin-input">
+      </div>
+    </section>
+
+    <section class="admin-panel panel-padding">
+      <h2 class="panel-title mb-4">Ảnh đại diện bài viết</h2>
+      <div class="admin-field">
+        <label for="post-image">Ảnh đại diện bài viết</label>
+        <input id="post-image" name="featuredImage" type="text" class="admin-input" placeholder="../../assets/images/...">
+      </div>
+    </section>
+    <div id="form-feedback" role="alert" class="text-error text-sm"></div>
+    <div class="flex justify-end gap-2">
+      <a class="admin-button" href="#/posts">Hủy</a>
+      <button type="submit" class="admin-button primary">Lưu bài viết</button>
+    </div>
+  </div>
+</form>

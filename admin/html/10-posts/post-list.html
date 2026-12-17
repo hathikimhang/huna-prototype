@@ -1,0 +1,28 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Quản lý Bài viết (Tạp chí HUNA)</h1>
+    <p class="admin-subtitle">Biên tập tin tức thời trang, bí quyết phối trang sức và trạng thái xuất bản đồng bộ nguồn nội dung.</p>
+  </div>
+  <a class="admin-button primary" href="#/posts/new">
+    <span class="material-symbols-outlined" aria-hidden="true">add</span>
+    <span>Viết bài mới</span>
+  </a>
+</div>
+
+<div class="admin-tabs" id="post-status-tabs" role="tablist" aria-label="Trạng thái bài viết"></div>
+
+<section class="admin-panel">
+  <div class="admin-toolbar">
+    <input type="search" id="post-search" class="admin-input" placeholder="Tìm tiêu đề, chuyên mục, tác giả…">
+    <select id="post-category-filter" class="admin-input" aria-label="Lọc chuyên mục">
+      <option value="">Tất cả chuyên mục</option>
+      <option value="Tạp chí HUNA">Tạp chí HUNA</option>
+      <option value="Phong cách & Phối đồ">Phong cách &amp; Phối đồ</option>
+      <option value="Chăm sóc sản phẩm">Chăm sóc sản phẩm</option>
+    </select>
+  </div>
+  <div class="admin-table-wrap">
+    <table class="admin-table" id="posts-table"></table>
+  </div>
+  <div id="posts-pagination" class="admin-pagination row-between" hidden></div>
+</section>

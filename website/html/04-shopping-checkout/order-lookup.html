@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon-website.svg">
+  <link rel="icon" type="image/png" href="../../assets/icons/favicon-website.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/favicon-website.png">
+  <title>Huna — Chính Sách Mua Hàng | Huna Fashion &amp; Fine Jewelry</title>
+  <script src="../../assets/js/vendor/5bff49eb5fe8201e.js"></script>
+  <script id="tailwind-config" src="../../assets/js/tailwind-config.js"></script>
+  <link href="../../assets/css/vendor/1dd2a1e6f859e207.css" rel="stylesheet">
+  <link href="../../assets/css/vendor/92b7bd48bb54cf80.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/components/interactions.css">
+<script src="../../assets/js/auth-session.js"></script>
+  <script src="../../assets/js/validation.js"></script>
+  <script id="huna-prototype-engine" src="../../assets/js/prototype-engine.js"></script>
+<script src="../../assets/js/router.js"></script>
+  <link rel="stylesheet" href="../../assets/css/components/global-feedback.css">
+  <link rel="stylesheet" href="../../assets/css/components/ui-feedback.css">
+  <link rel="stylesheet" href="../../assets/css/components/i18n.css">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <div id="mira-page-shell" data-component-id="policy-page-template" class="min-h-[1024px] w-full flex flex-col bg-light-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Thanh thông báo đầu trang -->
+    <!-- @include website/components/mini-cart-drawer.html -->
+
+    <!-- 2. Header dùng chung -->
+    <!-- @include website/components/header-support.html -->
+
+    <!-- 3. Banner tiêu đề trang và Breadcrumb -->
+    <section data-component-id="page-title-banner" aria-label="Tiêu đề trang Chính sách mua hàng" class="relative w-full h-[180px] md:h-[220px] overflow-hidden bg-light-on-surface">
+      <img src="/assets/images/collections/linen-clothing-pexels-6461325.webp" alt="Không gian trưng bày Huna" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy"><div class="absolute inset-0 w-full h-full bg-light-on-surface/70" aria-hidden="true"></div>
+      <div class="relative z-10 h-full max-w-[1440px] w-full mx-auto px-unit-md md:px-unit-xl xl:px-page-margin flex flex-col items-center justify-center text-center gap-unit-xs">
+        <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg font-semibold text-light-on-primary-container text-balance" data-design-text-token="headline-lg">Chính sách mua hàng</h1>
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center justify-center gap-unit-xs">
+          <a href="../../pages/01-home-brand/home.html" class="font-body text-body-sm font-medium text-light-on-primary-container/85 hover:text-light-on-primary-container hover:underline underline-offset-4" data-design-text-token="body-sm">Trang chủ</a>
+          <span class="material-symbols-outlined text-body-md text-light-on-primary-container/75" aria-hidden="true">chevron_right</span>
+          <span aria-current="page" class="font-body text-body-sm font-semibold text-light-on-primary-container" data-design-text-token="body-sm">Tra cứu đơn hàng</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 4. Bố cục trang chính sách (Mục lục cố định 25% + Nội dung 75%, khoảng cách 40px) -->
+    <main class="max-w-3xl mx-auto px-unit-lg py-unit-xl font-body text-light-on-surface"><h1 class="font-headline text-headline-lg mb-unit-lg">Tra cứu đơn hàng</h1><p>Tra cứu đơn mẫu trên trình duyệt này. Xác minh bằng Email OTP mô phỏng 123456; không gửi email thật.</p><form id="lookup-form" class="flex flex-col gap-unit-md my-unit-lg"><label>Mã đơn hàng<input id="lookup-code" required class="block w-full p-unit-md border rounded-md" placeholder="HN-..."></label><label>Email mẫu<input id="lookup-email" type="email" required class="block w-full p-unit-md border rounded-md" placeholder="demo@huna.example"></label><button class="rounded-md bg-light-primary px-unit-lg py-unit-md">Nhận mã xác minh mô phỏng</button></form><form id="lookup-verify" hidden><label>Email OTP<input id="lookup-otp" inputmode="numeric" maxlength="6" required class="p-unit-md border rounded-md"></label><button class="rounded-md bg-light-primary p-unit-md">Xác minh đơn hàng</button></form><p id="lookup-status" role="status"></p></main>
+
+    <!-- 5. Chân trang dùng chung -->
+    <!-- @include website/components/footer-support.html -->
+
+  </div>
+
+  
+
+
+
+<script src="../../assets/js/interactions.js"></script>
+<script src="../../assets/js/account-orders.js"></script>
+<script src="../../assets/js/shop-navigation.js"></script>
+<script src="../../assets/js/ui-states.js"></script>
+<script src="../../assets/js/completion.js"></script><script src="../../assets/js/breadcrumb.js"></script><script src="../../assets/js/ui-feedback.js"></script>
+<script src="../../assets/js/i18n/storefront.js"></script></body>
+</html>

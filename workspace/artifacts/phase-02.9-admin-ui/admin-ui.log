@@ -1,0 +1,81 @@
+PASS Login guard, invalid credentials, password toggle and valid login
+PASS Route forbidden
+PASS Route profile
+PASS Route dashboard
+PASS Route products
+PASS Route products/new-apparel
+PASS Route products/new-jewelry
+PASS Route cpt
+PASS Route taxonomies
+PASS Route terms
+PASS Route categories
+PASS Route audiences
+PASS Route collections
+PASS Route attributes
+PASS Route variations
+PASS Route field-groups
+PASS Route fields
+PASS Route tryon
+PASS Route tryon-config
+PASS Route tryon-assets
+PASS Route orders
+PASS Route inventory
+PASS Route customers
+PASS Route customer-tiers
+PASS Route content
+PASS Route promotions
+PASS Route analytics
+PASS Route personalization-behavior
+PASS Route personalization-settings
+PASS Route personalization-test
+PASS Route posts
+PASS Route pages
+PASS Route media-library
+PASS Route website-appearance
+PASS Route appearance-menus
+PASS Route appearance-menu-create
+PASS Route site-identity
+PASS Route admin-branding
+PASS Route banners
+PASS Route customize
+PASS Route appearance-locations
+PASS Route contacts
+PASS Route reports
+PASS Route users
+PASS Route settings
+PASS Detail/edit/new routes products
+PASS Detail/edit/new routes cpt
+PASS Detail/edit/new routes taxonomies
+PASS Detail/edit/new routes terms
+PASS Detail/edit/new routes categories
+PASS Detail/edit/new routes audiences
+PASS Detail/edit/new routes collections
+PASS Detail/edit/new routes attributes
+PASS Detail/edit/new routes variations
+PASS Detail/edit/new routes field-groups
+PASS Detail/edit/new routes fields
+PASS Detail/edit/new routes tryon-assets
+PASS Detail/edit/new routes orders
+PASS Detail/edit/new routes inventory
+PASS Detail/edit/new routes customers
+PASS Detail/edit/new routes content
+PASS Detail/edit/new routes promotions
+PASS Create product, duplicate SKU validation, edit, persistence, detail and delete
+PASS Search/filter/pagination/sort/select/bulk-delete and CSV export
+PASS Loading, empty, error, retry, service failure and success states
+PASS Conditional field groups apply to product forms
+PASS Clothing/jewelry config, independent upload/camera, disabled state and persistence
+PASS Taxonomy cycle/relation protection, variation, stock, order transition validation
+PASS Try-On asset conditional anchor and local image preview
+PASS Inventory adjustment synchronizes variation and product stock
+PASS Analytics filters, date validation and anonymous data
+PASS Notifications, profile, sidebar collapse, dialog focus and Escape
+PASS Responsive all routes 1440
+PASS Responsive all routes 768
+PASS Responsive all routes 390
+PASS Admin/storefront storage isolation and no credentials persisted
+PASS XSS escaping in Admin records
+PASS CRUD adapter roundtrip for every business entity
+PASS Corrupt Admin storage shows recovery state and reset restores data
+PASS Unknown route, missing entity, forgot password and logout
+PASS Browser runtime and Admin assets

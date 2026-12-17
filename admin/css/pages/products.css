@@ -1,0 +1,124 @@
+/* HUNA Admin — Kiểu dáng Sản phẩm, Danh mục, Thuộc tính và Bộ sưu tập */
+.product-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.product-gallery-item {
+  position: relative;
+  border: 1px solid var(--admin-border);
+  border-radius: var(--admin-radius-sm);
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: var(--admin-surface-subtle);
+}
+
+.product-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-gallery-remove {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(56, 44, 50, 0.72);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.attr-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.attr-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--admin-radius-pill);
+  background: var(--admin-surface-subtle);
+  border: 1px solid var(--admin-border);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.collection-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.collection-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.collection-card-media {
+  height: 168px;
+  background: var(--admin-surface-subtle);
+  overflow: hidden;
+  position: relative;
+}
+
+.collection-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.collection-card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.collection-card-footer {
+  padding: 12px 16px;
+  border-top: 1px solid var(--admin-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+@media (max-width: 1023px) {
+  .collection-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 639px) {
+  .collection-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.taxonomy-layout { display: grid; grid-template-columns: minmax(260px,1fr) minmax(0,2fr); align-items: start; gap: 24px; }
+.taxonomy-layout .admin-toolbar input[type="search"] { width: 220px; }
+.taxonomy-layout .admin-tabs { display: none; }
+.taxonomy-layout .admin-form { grid-template-columns: 1fr; }
+@media(max-width:1199px) { .taxonomy-layout { grid-template-columns: 1fr; } }
+
+.taxonomy-layout #inline-create-fields { display: grid; grid-template-columns: 1fr 1fr; }
+.taxonomy-layout #inline-create-fields > .admin-field { grid-column: 1 / -1; }
+.taxonomy-layout #inline-create-fields > [data-field="startDate"] { grid-column: 1; }
+.taxonomy-layout #inline-create-fields > [data-field="endDate"] { grid-column: 2; }
+
+.product-form-index ol { padding-left: 20px; margin: 0; font-size: 12px; line-height: 2; }
+.product-form-index button { padding: 0; border: 0; background: transparent; color: var(--admin-text-secondary); text-align: left; }
+.product-form-index button:hover { color: var(--admin-primary); }
+#specialty-product-form section[id] { scroll-margin-top: 84px; }

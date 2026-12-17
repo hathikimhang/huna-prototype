@@ -1,0 +1,61 @@
+<header class="admin-header">
+  <a class="admin-simple-brand" href="#/dashboard"><img src="../../assets/images/brand/huna-logo-footer-transparent.png" alt="HUNA"></a>
+  <div class="admin-header-left">
+    <button type="button" class="admin-button admin-header-btn admin-header-btn-icon" data-action="sidebar" aria-label="Mở hoặc thu gọn menu" aria-expanded="false">
+      <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+    </button>
+    <nav class="admin-breadcrumb desktop-only" aria-label="Breadcrumb">
+      <a href="#/dashboard">HUNA Admin</a>
+      <span id="admin-breadcrumb-parent-wrap" class="admin-breadcrumb-parent-wrap" hidden>
+        <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+        <a id="admin-breadcrumb-parent" href="#/dashboard"></a>
+      </span>
+      <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+      <span id="admin-breadcrumb" class="admin-breadcrumb-current">Tổng quan</span>
+    </nav>
+  </div>
+  <div class="header-actions">
+    <details class="admin-header-search desktop-only"><summary class="admin-button admin-header-btn admin-header-btn-icon" aria-label="Mở tìm kiếm"><span class="material-symbols-outlined" aria-hidden="true">search</span></summary>
+    <form id="admin-global-search" role="search">
+      <input class="admin-input admin-global-search-input" type="search" name="q" aria-label="Tìm sản phẩm hoặc SKU" placeholder="Tìm sản phẩm, SKU…">
+    </form></details>
+    <a class="admin-button admin-header-btn desktop-only" href="../01-home-brand/home.html">
+      <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
+      <span>Xem website</span>
+    </a>
+    <button type="button" class="admin-button admin-header-btn admin-header-btn-icon admin-notif-btn" data-action="notifications" aria-label="Thông báo">
+      <span class="material-symbols-outlined" aria-hidden="true">notifications</span>
+      <span class="admin-notif-badge" id="admin-notif-count" hidden>0</span>
+    </button>
+    <div class="admin-profile">
+      <button type="button" class="admin-button admin-header-btn" data-action="profile" aria-expanded="false" aria-controls="admin-profile-menu">
+        <span class="admin-avatar" id="admin-header-avatar">HA</span>
+        <span class="desktop-only admin-header-profile-text"><span id="admin-header-name">HUNA Administrator</span><small>Quản trị viên</small></span>
+        <span class="material-symbols-outlined" aria-hidden="true">expand_more</span>
+      </button>
+      <div class="admin-dropdown" id="admin-profile-menu" hidden>
+        <div class="admin-dropdown-header">
+          <div class="admin-dropdown-name" id="admin-dropdown-name">HUNA Administrator</div>
+          <div class="admin-dropdown-role" id="admin-dropdown-role">Quản trị viên</div>
+        </div>
+        <a href="#/profile">
+          <span class="material-symbols-outlined" aria-hidden="true">person</span>
+          <span>Thông tin tài khoản</span>
+        </a>
+        <a href="#/profile?tab=password">
+          <span class="material-symbols-outlined" aria-hidden="true">lock_reset</span>
+          <span>Đổi mật khẩu</span>
+        </a>
+        <div class="admin-dropdown-sep"></div>
+        <button type="button" data-action="reset">
+          <span class="material-symbols-outlined" aria-hidden="true">restart_alt</span>
+          <span>Khôi phục dữ liệu mẫu</span>
+        </button>
+        <button type="button" class="dropdown-danger" data-action="logout">
+          <span class="material-symbols-outlined" aria-hidden="true">logout</span>
+          <span>Đăng xuất</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

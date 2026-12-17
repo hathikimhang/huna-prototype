@@ -1,0 +1,47 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Tổng quan kinh doanh HUNA</h1>
+    <p class="admin-subtitle">Theo dõi doanh thu thời trang, trang sức, đơn hàng và hiệu suất AI Virtual Try-on.</p>
+  </div>
+  <div class="dashboard-range-bar" role="group" aria-label="Kỳ báo cáo">
+    <button type="button" class="dashboard-range-pill" data-dash-range="1">Hôm nay</button>
+    <button type="button" class="dashboard-range-pill" data-dash-range="7">7 ngày</button>
+    <button type="button" class="dashboard-range-pill active" data-dash-range="30">30 ngày</button>
+    <select class="sr-only" id="dashboard-range" aria-label="Kỳ báo cáo">
+      <option value="30" selected>30 ngày gần nhất</option>
+      <option value="7">7 ngày gần nhất</option>
+      <option value="1">Hôm nay</option>
+    </select>
+  </div>
+</div>
+<section class="admin-kpis-6" aria-label="Chỉ số tổng quan" id="dashboard-kpis"></section>
+<div class="dashboard-primary-charts">
+  <article class="admin-panel panel-padding">
+    <div class="row-between mb-3"><div><h2 class="panel-title">Biểu đồ doanh thu theo thời gian</h2><p class="panel-subtitle">Doanh thu thực nhận theo kỳ báo cáo</p></div><a class="text-xs text-primary" href="#/reports">Xem báo cáo →</a></div>
+    <div id="dash-revenue-chart"></div>
+  </article>
+  <article class="admin-panel panel-padding">
+    <h2 class="panel-title">Phương thức Virtual Try-on</h2><p class="panel-subtitle mb-4">Tỷ lệ Live Camera và Upload Image</p>
+    <div id="dash-method-chart"></div>
+  </article>
+</div>
+<div class="dashboard-secondary-charts">
+  <article class="admin-panel panel-padding"><div class="row-between mb-3"><h2 class="panel-title">Số lượng đơn hàng</h2><span class="text-xs text-primary" id="dash-orders-range-label">30 ngày gần nhất</span></div><div id="dash-orders-chart"></div></article>
+  <article class="admin-panel panel-padding"><h2 class="panel-title mb-3">Doanh thu theo danh mục</h2><div id="dash-category-split"></div></article>
+  <article class="admin-panel panel-padding"><div class="row-between mb-3"><h2 class="panel-title">Lượt thử đồ ảo</h2><span class="admin-badge good">AI Online</span></div><div id="dash-sessions-chart"></div><div id="dash-sessions-split" class="row-between text-xs text-secondary mt-3"></div></article>
+</div>
+<div class="dashboard-primary-charts">
+  <article class="admin-panel">
+    <div class="panel-header"><h2 class="panel-title">Đơn hàng gần đây</h2><a class="text-xs text-primary" href="#/orders">Xem tất cả</a></div>
+    <div class="admin-table-wrap"><table class="admin-table" id="dash-recent-orders"></table></div>
+  </article>
+  <article class="admin-panel">
+    <div class="panel-header"><h2 class="panel-title">Sản phẩm bán chạy</h2><a class="text-xs text-primary" href="#/products">Chi tiết</a></div>
+    <div id="dash-top-products" class="panel-padding"></div>
+  </article>
+</div>
+<div class="dashboard-secondary-charts">
+  <article class="admin-panel panel-padding"><h2 class="panel-title mb-3">Khách hàng mới</h2><div id="dash-new-customers"></div></article>
+  <article class="admin-panel panel-padding"><h2 class="panel-title mb-3">Hoạt động gần đây</h2><div id="dash-recent-activities" class="dashboard-activity-list"></div></article>
+  <article class="admin-panel panel-padding"><div class="row-between mb-3"><h2 class="panel-title">Hiệu suất Virtual Try-on</h2><a class="text-xs text-primary" href="#/analytics">Chi tiết</a></div><div id="dash-tryon-perf"></div></article>
+</div>

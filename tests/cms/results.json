@@ -1,9 +1,17 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-17",
   "browser": "Google Chrome / Playwright",
   "results": [
     {
       "name": "Login guard, invalid credentials, password toggle and valid login",
+      "status": "PASS"
+    },
+    {
+      "name": "Route forbidden",
+      "status": "PASS"
+    },
+    {
+      "name": "Route profile",
       "status": "PASS"
     },
     {
@@ -12,6 +20,14 @@
     },
     {
       "name": "Route products",
+      "status": "PASS"
+    },
+    {
+      "name": "Route products/new-apparel",
+      "status": "PASS"
+    },
+    {
+      "name": "Route products/new-jewelry",
       "status": "PASS"
     },
     {
@@ -79,6 +95,10 @@
       "status": "PASS"
     },
     {
+      "name": "Route customer-tiers",
+      "status": "PASS"
+    },
+    {
       "name": "Route content",
       "status": "PASS"
     },
@@ -88,6 +108,66 @@
     },
     {
       "name": "Route analytics",
+      "status": "PASS"
+    },
+    {
+      "name": "Route personalization-behavior",
+      "status": "PASS"
+    },
+    {
+      "name": "Route personalization-settings",
+      "status": "PASS"
+    },
+    {
+      "name": "Route personalization-test",
+      "status": "PASS"
+    },
+    {
+      "name": "Route posts",
+      "status": "PASS"
+    },
+    {
+      "name": "Route pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Route media-library",
+      "status": "PASS"
+    },
+    {
+      "name": "Route appearance-menus",
+      "status": "PASS"
+    },
+    {
+      "name": "Route appearance-menu-create",
+      "status": "PASS"
+    },
+    {
+      "name": "Route site-identity",
+      "status": "PASS"
+    },
+    {
+      "name": "Route admin-branding",
+      "status": "PASS"
+    },
+    {
+      "name": "Route appearance-locations",
+      "status": "PASS"
+    },
+    {
+      "name": "Route contacts",
+      "status": "PASS"
+    },
+    {
+      "name": "Route reports",
+      "status": "PASS"
+    },
+    {
+      "name": "Route users",
+      "status": "PASS"
+    },
+    {
+      "name": "Route settings",
       "status": "PASS"
     },
     {

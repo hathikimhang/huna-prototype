@@ -5,7 +5,8 @@
   },
   {
     "name": "vnpay checkout / failed / retry / pending / success without duplicate orders",
-    "status": "PASS"
+    "status": "FAIL",
+    "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#place-order-btn')\n    - locator resolved to <button disabled type=\"submit\" id=\"place-order-btn\" data-component-type=\"button\" data-component-variant=\"primary\" data-component-id=\"button-primary\" class=\"w-full inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-md rounded-full font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary-container disabled:opacity-50 disabled:cursor-not…>…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    56 × waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
   },
   {
     "name": "Guest lookup invalid and valid Email OTP to exact order",

@@ -1,0 +1,65 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Quản lý giao diện website</h1>
+    <p class="admin-subtitle">Quản lý Hero Banner Slider trang chủ, nội dung giới thiệu Footer và liên kết mạng xã hội.</p>
+  </div>
+  <div class="flex gap-2 flex-wrap">
+    <a class="admin-button" href="#/appearance-menus">Quản lý Menu</a>
+    <a class="admin-button soft" href="#/site-identity">Nhận diện Website</a>
+    <button type="button" class="admin-button primary" id="add-banner-btn">
+      <span class="material-symbols-outlined" aria-hidden="true">add</span>
+      <span>Thêm Banner</span>
+    </button>
+  </div>
+</div>
+
+<div class="admin-tabs" role="tablist" aria-label="Khu vực giao diện">
+  <button type="button" class="admin-button" role="tab" aria-selected="true" data-appearance-tab="homepage">Trang chủ (Homepage)</button>
+  <button type="button" class="admin-button" role="tab" aria-selected="false" data-appearance-tab="footer">Footer (Chân trang)</button>
+</div>
+<section class="admin-panel panel-padding" id="appearance-homepage-panel">
+  <div class="row-between"><div><h2 class="panel-title">Quản lý nội dung Trang chủ (Homepage)</h2><p class="admin-subtitle">Chỉnh sửa các nhóm nội dung cố định của Trang chủ.</p></div><a class="admin-button primary" href="#/pages/home/edit">Chỉnh sửa nội dung</a></div>
+</section>
+<details class="appearance-banner-tools"><summary class="admin-button">Quản lý Hero Banner</summary>
+<section class="admin-panel">
+  <div class="panel-header">
+    <div>
+      <h2 class="panel-title">Hero Banner Slider Trang chủ</h2>
+      <p class="panel-subtitle">Tỷ lệ chuẩn 16:7 · Tự động chuyển slide vòng lặp.</p>
+    </div>
+  </div>
+  <div class="admin-table-wrap">
+    <table class="admin-table" id="appearance-banners-table"></table>
+  </div>
+</section>
+
+</details>
+<form hidden id="appearance-footer-form" class="admin-panel panel-padding" novalidate>
+  <h2 class="panel-title mb-2">Thông tin hiển thị Footer &amp; Mạng xã hội</h2>
+  <p class="panel-subtitle mb-4">Hotline, Email, Địa chỉ và Giờ hoạt động được lấy đồng bộ từ <a class="auth-link" href="#/settings">Cài đặt hệ thống</a>.</p>
+  <div class="admin-form">
+    <div class="admin-field full">
+      <label for="app-footer-intro">Đoạn giới thiệu dưới Logo Footer</label>
+      <textarea id="app-footer-intro" name="footerIntro" class="admin-input"></textarea>
+    </div>
+    <div class="admin-field full">
+      <label for="app-copyright">Dòng bản quyền (Copyright)</label>
+      <input id="app-copyright" name="copyright" type="text" class="admin-input">
+    </div>
+    <div class="admin-field">
+      <label for="app-fb">Facebook URL</label>
+      <input id="app-fb" name="socialFacebook" type="url" class="admin-input">
+    </div>
+    <div class="admin-field">
+      <label for="app-ig">Instagram URL</label>
+      <input id="app-ig" name="socialInstagram" type="url" class="admin-input">
+    </div>
+    <div class="admin-field">
+      <label for="app-tt">TikTok URL</label>
+      <input id="app-tt" name="socialTiktok" type="url" class="admin-input">
+    </div>
+  </div>
+  <div class="flex justify-end mt-5">
+    <button type="submit" class="admin-button primary">Lưu cấu hình Footer</button>
+  </div>
+</form>

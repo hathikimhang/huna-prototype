@@ -1,0 +1,78 @@
+<div class="row-between">
+  <div>
+    <h1 class="admin-title" tabindex="-1">Cấu hình đề xuất</h1>
+    <p class="admin-subtitle">Thiết lập tiêu đề hai trạng thái Homepage, trọng số hành vi và quy tắc fallback khi khách chưa đủ dữ liệu.</p>
+  </div>
+  <div class="flex gap-2 flex-wrap">
+    <a class="admin-button" href="#/personalization-behavior">Dữ liệu hành vi</a>
+    <a class="admin-button soft" href="#/personalization-test">Mở công cụ kiểm thử</a>
+  </div>
+</div>
+
+<form id="personalization-settings-form" class="flex flex-col gap-5" novalidate>
+  <div class="admin-grid">
+    <section class="admin-panel panel-padding">
+      <h2 class="panel-title mb-4">Cấu hình chung &amp; Hiển thị Homepage</h2>
+      <div class="flex flex-col gap-4">
+        <label class="admin-toggle">
+          <input type="checkbox" name="enabled">
+          <span>Bật section gợi ý sản phẩm trên Trang chủ</span>
+        </label>
+        <div class="admin-field">
+          <label for="ps-title-def">Tiêu đề trạng thái mặc định (Chưa đủ dữ liệu)</label>
+          <input id="ps-title-def" name="homepageSectionTitleDefault" type="text" class="admin-input" required>
+        </div>
+        <div class="admin-field">
+          <label for="ps-desc-def">Mô tả trạng thái mặc định</label>
+          <input id="ps-desc-def" name="homepageSectionDescDefault" type="text" class="admin-input">
+        </div>
+        <div class="admin-field">
+          <label for="ps-title-per">Tiêu đề trạng thái cá nhân hóa (Đã có dữ liệu)</label>
+          <input id="ps-title-per" name="homepageSectionTitlePersonalized" type="text" class="admin-input" required>
+        </div>
+        <div class="admin-field">
+          <label for="ps-desc-per">Mô tả trạng thái cá nhân hóa</label>
+          <input id="ps-desc-per" name="homepageSectionDescPersonalized" type="text" class="admin-input">
+        </div>
+      </div>
+    </section>
+
+    <section class="admin-panel panel-padding">
+      <h2 class="panel-title mb-4">Ngưỡng kích hoạt &amp; Quy tắc Fallback</h2>
+      <div class="admin-form">
+        <div class="admin-field">
+          <label for="ps-min-events">Số sự kiện hành vi tối thiểu</label>
+          <input id="ps-min-events" name="minBehaviorEvents" type="number" min="1" max="50" class="admin-input" required>
+        </div>
+        <div class="admin-field">
+          <label for="ps-max-items">Số sản phẩm tối đa trong Slider</label>
+          <input id="ps-max-items" name="maxDisplayItems" type="number" min="4" max="12" class="admin-input" required>
+        </div>
+      </div>
+      <div class="flex flex-col gap-3 mt-4">
+        <label class="admin-toggle">
+          <input type="checkbox" name="fallbackToFeatured">
+          <span>Tự động bù bằng Sản phẩm nổi bật nếu chưa đủ sản phẩm gợi ý</span>
+        </label>
+        <label class="admin-toggle">
+          <input type="checkbox" name="excludeOutOfStock">
+          <span>Loại trừ sản phẩm hết hàng hoặc ngừng kinh doanh</span>
+        </label>
+        <label class="admin-toggle">
+          <input type="checkbox" name="mixApparelAndJewelry">
+          <span>Ưu tiên kết hợp cả Trang phục và Trang sức</span>
+        </label>
+      </div>
+    </section>
+  </div>
+
+  <section class="admin-panel panel-padding">
+    <h2 class="panel-title mb-2">Trọng số tín hiệu hành vi (1 – 10)</h2>
+    <p class="admin-subtitle mb-4">Cấu hình độ ưu tiên các hành vi để chuẩn bị tích hợp Recommendation Engine sau này.</p>
+    <div id="pers-weights-container"></div>
+  </section>
+
+  <div class="flex justify-end gap-2">
+    <button type="submit" class="admin-button primary">Lưu cấu hình cá nhân hóa</button>
+  </div>
+</form>

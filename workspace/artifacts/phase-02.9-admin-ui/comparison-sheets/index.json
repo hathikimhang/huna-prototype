@@ -1,0 +1,112 @@
+[
+  {
+    "file": "comparison-1.png",
+    "rows": [
+      "forbidden-403",
+      "forgot-password",
+      "login",
+      "dashboard",
+      "product-attributes",
+      "product-categories"
+    ],
+    "left": "Stitch + Quicksand",
+    "right": "Admin after",
+    "crop": "Top 1440 × 1024; scaled to 480 × 342"
+  },
+  {
+    "file": "comparison-2.png",
+    "rows": [
+      "product-create-apparel",
+      "product-create-jewelry",
+      "product-edit-apparel",
+      "product-edit-jewelry",
+      "product-list",
+      "collection-list"
+    ],
+    "left": "Stitch + Quicksand",
+    "right": "Admin after",
+    "crop": "Top 1440 × 1024; scaled to 480 × 342"
+  },
+  {
+    "file": "comparison-3.png",
+    "rows": [
+      "order-detail",
+      "order-list",
+      "customer-detail-activity",
+      "customer-detail-addresses",
+      "customer-detail-orders",
+      "customer-detail-tier-history"
+    ],
+    "left": "Stitch + Quicksand",
+    "right": "Admin after",
+    "crop": "Top 1440 × 1024; scaled to 480 × 342"
+  },
+  {
+    "file": "comparison-4.png",
+    "rows": [
+      "customer-detail",
+      "customer-tier-settings",
+      "promotion-create",
+      "promotion-detail-usage-history",
+      "promotion-detail",
+      "promotion-edit"
+    ],
+    "left": "Stitch + Quicksand",
+    "right": "Admin after",
+    "crop": "Top 1440 × 1024; scaled to 480 × 342"
+  },
+  {
+    "file": "comparison-5.png",
+    "rows": [
+      "promotion-list",
+      "try-on-overview",
+      "personalization-settings",
+      "personalization-test",
+      "personalization-user-behavior",
+      "post-editor"
+    ],
+    "left": "Stitch + Quicksand",
+    "right": "Admin after",
+    "crop": "Top 1440 × 1024; scaled to 480 × 342"
+  },
+  {
+    "file": "comparison-6.png",
+    "rows": [
+      "post-list",
+      "page-edit-about",
+      "page-edit-contact",
+      "page-edit-content",
+      "page-edit-home",
+      "page-edit-listing"
+    ],
+    "left": "Stitch + Quicksand",
+    "right": "Admin after",
+    "crop": "Top 1440 × 1024; scaled to 480 × 342"
+  },
+  {
+    "file": "comparison-7.png",
+    "rows": [
+      "page-edit-try-on-guide",
+      "page-list",
+      "media-library",
+      "website-appearance",
+      "contact-list",
+      "report-overview"
+    ],
+    "left": "Stitch + Quicksand",
+    "right": "Admin after",
+    "crop": "Top 1440 × 1024; scaled to 480 × 342"
+  },
+  {
+    "file": "comparison-8.png",
+    "rows": [
+      "admin-profile",
+      "user-detail",
+      "user-list",
+      "settings-overview"
+    ],
+    "left": "Stitch + Quicksand",
+    "right": "Admin after",
+    "crop": "Top 1440 × 1024; scaled to 480 × 342"
+  }
+]

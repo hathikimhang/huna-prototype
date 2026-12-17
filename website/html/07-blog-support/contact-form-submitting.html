@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon-website.svg">
+  <link rel="icon" type="image/png" href="../../assets/icons/favicon-website.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/favicon-website.png">
+  <title>Contact Form State — Submitting</title>
+  <script src="../../assets/js/vendor/5bff49eb5fe8201e.js"></script>
+  <script id="tailwind-config" src="../../assets/js/tailwind-config.js"></script>
+  <link href="../../assets/css/vendor/1dd2a1e6f859e207.css" rel="stylesheet">
+  <link href="../../assets/css/vendor/92b7bd48bb54cf80.css" rel="stylesheet">
+<script src="../../assets/js/auth-session.js"></script>
+  <script src="../../assets/js/validation.js"></script>
+  <script id="huna-prototype-engine" src="../../assets/js/prototype-engine.js"></script>
+<script src="../../assets/js/router.js"></script>
+  <link rel="stylesheet" href="../../assets/css/components/global-feedback.css">
+  <link rel="stylesheet" href="../../assets/css/components/ui-feedback.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/components/i18n.css">
+</head>
+<body class="bg-light-background text-light-on-surface font-body p-unit-lg">
+  <div class="w-full flex flex-col gap-unit-md border border-light-outline-variant rounded-sm p-unit-lg bg-light-background">
+    <div class="flex items-center justify-between border-b border-light-outline-variant pb-unit-sm">
+      <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Gửi lời nhắn cho Huna</h3>
+      <span class="px-unit-sm py-unit-xs rounded-full bg-light-secondary-container font-body text-label-sm text-light-on-secondary-container font-semibold" data-design-text-token="label-sm">Submitting</span>
+    </div>
+    <div class="grid grid-cols-2 gap-unit-md opacity-75">
+      <div class="flex flex-col gap-unit-xs">
+        <label class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Họ và tên <span class="text-light-error">*</span></label>
+        <input type="text" value="Nguyễn Minh Anh" disabled class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-sm text-light-on-surface">
+      </div>
+      <div class="flex flex-col gap-unit-xs">
+        <label class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Email <span class="text-light-error">*</span></label>
+        <input type="email" value="minhanh@example.vn" disabled class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-sm text-light-on-surface">
+      </div>
+    </div>
+    <div class="grid grid-cols-2 gap-unit-md opacity-75">
+      <div class="flex flex-col gap-unit-xs">
+        <label class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Số điện thoại</label>
+        <input type="tel" value="0901 234 567" disabled class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-sm text-light-on-surface">
+      </div>
+      <div class="flex flex-col gap-unit-xs">
+        <label class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Chủ đề <span class="text-light-error">*</span></label>
+        <select disabled class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-sm text-light-on-surface">
+          <option selected>Hỗ trợ thử đồ ảo</option>
+        </select>
+      </div>
+    </div>
+    <div class="flex flex-col gap-unit-xs opacity-75">
+      <label class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">Nội dung liên hệ <span class="text-light-error">*</span></label>
+      <textarea rows="3" disabled class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-md px-unit-md py-unit-sm font-body text-body-sm text-light-on-surface">Tôi muốn hỏi thêm về cách chọn kích thước đầm lụa khi thử đồ ảo.</textarea>
+    </div>
+    <div>
+      <button type="button" disabled class="inline-flex items-center justify-center gap-unit-sm bg-light-primary text-light-on-primary px-unit-xl py-unit-sm rounded-md font-body text-label-lg uppercase tracking-wider opacity-60 cursor-not-allowed">
+        <span class="material-symbols-outlined text-title-md animate-spin" aria-hidden="true">progress_activity</span>
+        <span data-design-text-token="label-lg">Đang gửi...</span>
+      </button>
+    </div>
+  </div>
+
+
+<script src="../../assets/js/interactions.js"></script>
+<script src="../../assets/js/account-orders.js"></script>
+<script src="../../assets/js/shop-navigation.js"></script>
+<script src="../../assets/js/ui-states.js"></script>
+<script src="../../assets/js/completion.js"></script><script src="../../assets/js/ui-feedback.js"></script>
+<script src="../../assets/js/i18n/storefront.js"></script></body>
+</html>

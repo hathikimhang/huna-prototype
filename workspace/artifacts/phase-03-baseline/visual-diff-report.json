@@ -1,0 +1,120 @@
+{
+  "total": 19,
+  "passed": 9,
+  "results": [
+    {
+      "file": "about.png",
+      "mismatched": 2568,
+      "pct": 0.1981,
+      "status": "DIFF"
+    },
+    {
+      "file": "account-overview.png",
+      "mismatched": 2568,
+      "pct": 0.1981,
+      "status": "DIFF"
+    },
+    {
+      "file": "cart.png",
+      "mismatched": 0,
+      "pct": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "checkout.png",
+      "mismatched": 2303,
+      "pct": 0.1777,
+      "status": "DIFF"
+    },
+    {
+      "file": "clothing-list.png",
+      "mismatched": 0,
+      "pct": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "collection-detail.png",
+      "mismatched": 4326,
+      "pct": 0.3338,
+      "status": "DIFF"
+    },
+    {
+      "file": "collection-list.png",
+      "mismatched": 2303,
+      "pct": 0.1777,
+      "status": "DIFF"
+    },
+    {
+      "file": "contact.png",
+      "mismatched": 0,
+      "pct": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "home.png",
+      "mismatched": 0,
+      "pct": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "jewelry-list.png",
+      "mismatched": 2308,
+      "pct": 0.1781,
+      "status": "DIFF"
+    },
+    {
+      "file": "login.png",
+      "mismatched": 2568,
+      "pct": 0.1981,
+      "status": "DIFF"
+    },
+    {
+      "file": "news-list.png",
+      "mismatched": 2410,
+      "pct": 0.186,
+      "status": "DIFF"
+    },
+    {
+      "file": "not-found.png",
+      "mismatched": 0,
+      "pct": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "product-detail.png",
+      "mismatched": 2568,
+      "pct": 0.1981,
+      "status": "DIFF"
+    },
+    {
+      "file": "search-results.png",
+      "mismatched": 5966,
+      "pct": 0.4603,
+      "status": "DIFF"
+    },
+    {
+      "file": "shopping-policy.png",
+      "mismatched": 0,
+      "pct": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "try-on-guide.png",
+      "mismatched": 0,
+      "pct": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "try-on-studio.png",
+      "mismatched": 0,
+      "pct": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "wishlist.png",
+      "mismatched": 0,
+      "pct": 0,
+      "status": "PASS"
+    }
+  ]
+}

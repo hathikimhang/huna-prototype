@@ -1,0 +1,2792 @@
+{
+  "phase": "before",
+  "results": [
+    {
+      "id": "forbidden-403",
+      "title": "403 Không có quyền truy cập — HUNA Admin",
+      "route": "forbidden",
+      "reference": "workspace/stitch-admin-reference/01-authentication/forbidden-403.html",
+      "template": "admin/html/01-authentication/forbidden-403.html",
+      "controller": "admin/js/pages/auth.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/forbidden-403.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 603,
+          "y": 293,
+          "width": 502,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Không có quyền truy cập"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "forgot-password",
+      "title": "Quên mật khẩu quản trị — HUNA Admin",
+      "route": "forgot-password",
+      "reference": "workspace/stitch-admin-reference/01-authentication/forgot-password.html",
+      "template": "admin/html/01-authentication/forgot-password.html",
+      "controller": "admin/js/pages/auth.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/forgot-password.png",
+      "metrics": {
+        "sidebar": null,
+        "main": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px 16px"
+        },
+        "heading": {
+          "x": 634.875,
+          "y": 399.796875,
+          "width": 170.25,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Quên mật khẩu"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "login",
+      "title": "Đăng nhập quản trị — HUNA Admin",
+      "route": "login",
+      "reference": "workspace/stitch-admin-reference/01-authentication/login.html",
+      "template": "admin/html/01-authentication/login.html",
+      "controller": "admin/js/pages/auth.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/login.png",
+      "metrics": {
+        "sidebar": null,
+        "main": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px 16px"
+        },
+        "heading": {
+          "x": 585.734375,
+          "y": 320.671875,
+          "width": 268.515625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Đăng nhập HUNA Admin"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "dashboard",
+      "title": "Dashboard — HUNA Admin",
+      "route": "dashboard",
+      "reference": "workspace/stitch-admin-reference/02-dashboard/dashboard.html",
+      "template": "admin/html/02-dashboard/dashboard.html",
+      "controller": "admin/js/pages/dashboard.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/dashboard.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1771.53125,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 154.140625,
+          "width": 454.859375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Tổng quan hoạt động",
+          "Thao tác nhanh",
+          "Biểu đồ doanh thu theo thời gian",
+          "Số lượng đơn hàng theo ngày",
+          "Doanh thu theo nhóm sản phẩm",
+          "Hiệu suất Virtual Try-On",
+          "Đơn hàng gần đây",
+          "Sản phẩm nổi bật & Tồn kho thấp",
+          "Khách hàng mới",
+          "Hoạt động gần đây"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "product-attributes",
+      "title": "Quản lý thuộc tính &amp; biến thể — HUNA Admin",
+      "route": "attributes",
+      "reference": "workspace/stitch-admin-reference/03-products/product-attributes.html",
+      "template": "admin/html/03-products/product-attributes.html",
+      "controller": "admin/js/pages/products.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/product-attributes.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 390.4375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Thuộc tính & Biến thể sản phẩm",
+          "Kích thước",
+          "Màu sắc",
+          "Chất liệu",
+          "Size nhẫn / Dây"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "product-categories",
+      "title": "Quản lý danh mục sản phẩm — HUNA Admin",
+      "route": "categories",
+      "reference": "workspace/stitch-admin-reference/03-products/product-categories.html",
+      "template": "admin/html/03-products/product-categories.html",
+      "controller": "admin/js/pages/products.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/product-categories.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 395.1875,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Quản lý danh mục sản phẩm"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "product-create-apparel",
+      "title": "Thêm sản phẩm — HUNA Admin",
+      "route": "products/new-apparel",
+      "reference": "workspace/stitch-admin-reference/03-products/product-create-apparel.html",
+      "template": "admin/html/03-products/product-create-apparel.html",
+      "controller": "admin/js/pages/products.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/product-create-apparel.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1383.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 542.265625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Thêm sản phẩm Trang phục",
+          "Thông tin cơ bản (Trang phục)",
+          "Chất liệu, Phom dáng & Bảo quản Trang phục",
+          "Giá bán & Tồn kho",
+          "Hình ảnh trưng bày & Gallery",
+          "Xuất bản & Phân loại",
+          "Cấu hình Virtual Try-On"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "product-create-jewelry",
+      "title": "Thêm sản phẩm Trang sức — HUNA Admin",
+      "route": "products/new-jewelry",
+      "reference": "workspace/stitch-admin-reference/03-products/product-create-jewelry.html",
+      "template": "admin/html/03-products/product-create-jewelry.html",
+      "controller": "admin/js/pages/products.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/product-create-jewelry.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1462.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 546.921875,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Thêm sản phẩm Trang sức",
+          "Thông tin cơ bản (Trang sức)",
+          "Thông số chế tác Trang sức",
+          "Giá bán & Tồn kho",
+          "Hình ảnh trưng bày & Gallery",
+          "Xuất bản & Phân loại",
+          "Cấu hình Virtual Try-On"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "product-edit-apparel",
+      "title": "Chỉnh sửa sản phẩm — HUNA Admin",
+      "route": "products/product-1/edit-apparel",
+      "reference": "workspace/stitch-admin-reference/03-products/product-edit-apparel.html",
+      "template": "admin/html/03-products/product-edit-apparel.html",
+      "controller": "admin/js/pages/products.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/product-edit-apparel.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1595.71875,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 500.890625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa sản phẩm Trang phục",
+          "Thông tin cơ bản (Trang phục)",
+          "Chất liệu, Phom dáng & Bảo quản Trang phục",
+          "Giá bán & Tồn kho",
+          "Hình ảnh trưng bày & Gallery",
+          "Xuất bản & Phân loại",
+          "Cấu hình Virtual Try-On"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "product-edit-jewelry",
+      "title": "Chỉnh sửa sản phẩm Trang sức — HUNA Admin",
+      "route": "products/product-3/edit-jewelry",
+      "reference": "workspace/stitch-admin-reference/03-products/product-edit-jewelry.html",
+      "template": "admin/html/03-products/product-edit-jewelry.html",
+      "controller": "admin/js/pages/products.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/product-edit-jewelry.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1607.71875,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 492.765625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa sản phẩm Trang sức",
+          "Thông tin cơ bản (Trang sức)",
+          "Thông số chế tác Trang sức",
+          "Giá bán & Tồn kho",
+          "Hình ảnh trưng bày & Gallery",
+          "Xuất bản & Phân loại",
+          "Cấu hình Virtual Try-On"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "product-list",
+      "title": "Danh sách sản phẩm — HUNA Admin",
+      "route": "products",
+      "reference": "workspace/stitch-admin-reference/03-products/product-list.html",
+      "template": "admin/html/03-products/product-list.html",
+      "controller": "admin/js/pages/products.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/product-list.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 504.21875,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Quản lý sản phẩm"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "collection-list",
+      "title": "Quản lý bộ sưu tập — HUNA Admin",
+      "route": "collections",
+      "reference": "workspace/stitch-admin-reference/04-collections/collection-list.html",
+      "template": "admin/html/04-collections/collection-list.html",
+      "controller": "admin/js/pages/collections.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/collection-list.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 912.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 574.203125,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Quản lý Bộ sưu tập",
+          "Blush Elegance",
+          "Minimal Muse",
+          "Lumina Pearl"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "order-detail",
+      "title": "Chi tiết đơn hàng — HUNA Admin",
+      "route": "orders/order-1",
+      "reference": "workspace/stitch-admin-reference/05-orders/order-detail.html",
+      "template": "admin/html/05-orders/order-detail.html",
+      "controller": "admin/js/pages/orders.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/order-detail.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 294.875,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Đơn hàng #HN-261214",
+          "Sản phẩm trong đơn hàng",
+          "Tiến trình xử lý đơn hàng",
+          "Ghi chú nội bộ",
+          "Thông tin đơn hàng & Khách hàng",
+          "Cập nhật trạng thái vận đơn"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "order-list",
+      "title": "Danh sách đơn hàng — HUNA Admin",
+      "route": "orders",
+      "reference": "workspace/stitch-admin-reference/05-orders/order-list.html",
+      "template": "admin/html/05-orders/order-list.html",
+      "controller": "admin/js/pages/orders.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/order-list.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 421.953125,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Quản lý đơn hàng"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "customer-detail-activity",
+      "title": "Hồ sơ khách hàng – Tab Hoạt động mua sắm — HUNA Admin",
+      "route": "customers/customer-1/activity",
+      "reference": "workspace/stitch-admin-reference/06-customers/customer-detail-activity.html",
+      "template": "admin/html/06-customers/customer-detail-activity.html",
+      "controller": "admin/js/pages/customers.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/customer-detail-activity.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 383,
+          "y": 110.796875,
+          "width": 170.140625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Khách Demo 01",
+          "Sản phẩm yêu thích (Wishlist)",
+          "Hoạt động Thử đồ ảo gần đây"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "customer-detail-addresses",
+      "title": "Hồ sơ khách hàng – Tab Địa chỉ — HUNA Admin",
+      "route": "customers/customer-1/addresses",
+      "reference": "workspace/stitch-admin-reference/06-customers/customer-detail-addresses.html",
+      "template": "admin/html/06-customers/customer-detail-addresses.html",
+      "controller": "admin/js/pages/customers.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/customer-detail-addresses.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 383,
+          "y": 110.796875,
+          "width": 170.140625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Khách Demo 01",
+          "Sổ địa chỉ giao hàng"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "customer-detail-orders",
+      "title": "Hồ sơ khách hàng – Tab Đơn hàng — HUNA Admin",
+      "route": "customers/customer-1/orders",
+      "reference": "workspace/stitch-admin-reference/06-customers/customer-detail-orders.html",
+      "template": "admin/html/06-customers/customer-detail-orders.html",
+      "controller": "admin/js/pages/customers.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/customer-detail-orders.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 383,
+          "y": 110.796875,
+          "width": 170.140625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Khách Demo 01",
+          "Lịch sử đơn hàng của khách"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "customer-detail-tier-history",
+      "title": "Hồ sơ khách hàng – Tab Lịch sử phân hạng — HUNA Admin",
+      "route": "customers/customer-1/tier-history",
+      "reference": "workspace/stitch-admin-reference/06-customers/customer-detail-tier-history.html",
+      "template": "admin/html/06-customers/customer-detail-tier-history.html",
+      "controller": "admin/js/pages/customers.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/customer-detail-tier-history.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 383,
+          "y": 110.796875,
+          "width": 170.140625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Khách Demo 01",
+          "Lịch sử thay đổi Hạng thành viên"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "customer-detail",
+      "title": "Hồ sơ khách hàng — HUNA Admin",
+      "route": "customers/customer-1",
+      "reference": "workspace/stitch-admin-reference/06-customers/customer-detail.html",
+      "template": "admin/html/06-customers/customer-detail.html",
+      "controller": "admin/js/pages/customers.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/customer-detail.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 383,
+          "y": 110.796875,
+          "width": 170.140625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Khách Demo 01",
+          "Thông tin hồ sơ khách hàng"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "customer-tier-settings",
+      "title": "Cấu hình hạng khách hàng — HUNA Admin",
+      "route": "customer-tiers",
+      "reference": "workspace/stitch-admin-reference/06-customers/customer-tier-settings.html",
+      "template": "admin/html/06-customers/customer-tier-settings.html",
+      "controller": "admin/js/pages/customers.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/customer-tier-settings.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 940.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 577.5625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Cài đặt Hạng thành viên",
+          "Hạng Đồng",
+          "Hạng Bạc",
+          "Hạng Vàng",
+          "Hạng Kim Cương"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "promotion-create",
+      "title": "Thêm voucher — HUNA Admin",
+      "route": "promotions/new",
+      "reference": "workspace/stitch-admin-reference/07-promotions/promotion-create.html",
+      "template": "admin/html/07-promotions/promotion-create.html",
+      "controller": "admin/js/pages/promotions.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/promotion-create.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 479.4375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Tạo chương trình khuyến mãi",
+          "Xem trước Voucher trực tiếp"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "promotion-detail-usage-history",
+      "title": "Chi tiết voucher – Lịch sử sử dụng — HUNA Admin",
+      "route": "promotions/promo-1/usage",
+      "reference": "workspace/stitch-admin-reference/07-promotions/promotion-detail-usage-history.html",
+      "template": "admin/html/07-promotions/promotion-detail-usage-history.html",
+      "controller": "admin/js/pages/promotions.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/promotion-detail-usage-history.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 193.578125,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Ưu đãi tháng 12",
+          "Lịch sử áp dụng mã khuyến mãi"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "promotion-detail",
+      "title": "Chi tiết voucher — HUNA Admin",
+      "route": "promotions/promo-1",
+      "reference": "workspace/stitch-admin-reference/07-promotions/promotion-detail.html",
+      "template": "admin/html/07-promotions/promotion-detail.html",
+      "controller": "admin/js/pages/promotions.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/promotion-detail.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 193.578125,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Ưu đãi tháng 12",
+          "Cấu hình chương trình khuyến mãi",
+          "Xem trước thẻ Voucher"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "promotion-edit",
+      "title": "Chỉnh sửa voucher — HUNA Admin",
+      "route": "promotions/promo-1/edit",
+      "reference": "workspace/stitch-admin-reference/07-promotions/promotion-edit.html",
+      "template": "admin/html/07-promotions/promotion-edit.html",
+      "controller": "admin/js/pages/promotions.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/promotion-edit.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 451.640625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa khuyến mãi",
+          "Xem trước Voucher trực tiếp"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "promotion-list",
+      "title": "Quản lý voucher — HUNA Admin",
+      "route": "promotions",
+      "reference": "workspace/stitch-admin-reference/07-promotions/promotion-list.html",
+      "template": "admin/html/07-promotions/promotion-list.html",
+      "controller": "admin/js/pages/promotions.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/promotion-list.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 400.953125,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Khuyến mãi & Mã giảm giá"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "try-on-overview",
+      "title": "Thống kê thử đồ ảo — HUNA Admin",
+      "route": "tryon",
+      "reference": "workspace/stitch-admin-reference/08-virtual-try-on/try-on-overview.html",
+      "template": "admin/html/08-virtual-try-on/try-on-overview.html",
+      "controller": "admin/js/pages/tryon.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/try-on-overview.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1189.28125,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 154.140625,
+          "width": 521.9375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Tổng quan Virtual Try-On",
+          "Phân bổ theo Nhóm sản phẩm & Phương thức",
+          "Tài nguyên đầu vào AI Virtual Try-On",
+          "Lịch sử phiên thử đồ ảo gần đây"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "personalization-settings",
+      "title": "Cấu hình đề xuất — HUNA Admin",
+      "route": "personalization-settings",
+      "reference": "workspace/stitch-admin-reference/09-personalization/personalization-settings.html",
+      "template": "admin/html/09-personalization/personalization-settings.html",
+      "controller": "admin/js/pages/personalization.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/personalization-settings.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1089.390625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 630.734375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Cấu hình gợi ý sản phẩm",
+          "Cấu hình chung & Hiển thị Homepage",
+          "Ngưỡng kích hoạt & Quy tắc Fallback",
+          "Trọng số tín hiệu hành vi (1 – 10)"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "personalization-test",
+      "title": "Kiểm tra đề xuất — HUNA Admin",
+      "route": "personalization-test",
+      "reference": "workspace/stitch-admin-reference/09-personalization/personalization-test.html",
+      "template": "admin/html/09-personalization/personalization-test.html",
+      "controller": "admin/js/pages/personalization.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/personalization-test.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1021.78125,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 614.125,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Kiểm thử gợi ý cá nhân hóa",
+          "Chọn kịch bản mô phỏng",
+          "Sản phẩm nổi bật"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "personalization-user-behavior",
+      "title": "Hành vi người dùng — HUNA Admin",
+      "route": "personalization-behavior",
+      "reference": "workspace/stitch-admin-reference/09-personalization/personalization-user-behavior.html",
+      "template": "admin/html/09-personalization/personalization-user-behavior.html",
+      "controller": "admin/js/pages/personalization.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/personalization-user-behavior.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 690.140625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Dữ liệu hành vi cá nhân hóa",
+          "Phân bổ tín hiệu hành vi",
+          "Từ khóa tìm kiếm phổ biến"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "post-editor",
+      "title": "Thêm / Chỉnh sửa bài viết — HUNA Admin",
+      "route": "posts/post-1/edit",
+      "reference": "workspace/stitch-admin-reference/10-posts/post-editor.html",
+      "template": "admin/html/10-posts/post-editor.html",
+      "controller": "admin/js/pages/posts.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/post-editor.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 619.4375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa bài viết",
+          "Xuất bản & Phân loại"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "post-list",
+      "title": "Quản lý bài viết — HUNA Admin",
+      "route": "posts",
+      "reference": "workspace/stitch-admin-reference/10-posts/post-list.html",
+      "template": "admin/html/10-posts/post-list.html",
+      "controller": "admin/js/pages/posts.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/post-list.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 588.15625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Quản lý Bài viết (Tạp chí HUNA)"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "page-edit-about",
+      "title": "Chỉnh sửa trang Về chúng tôi — HUNA Admin",
+      "route": "pages/about/edit",
+      "reference": "workspace/stitch-admin-reference/11-pages/page-edit-about.html",
+      "template": "admin/html/11-pages/page-edit-about.html",
+      "controller": "admin/js/pages/pages.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/page-edit-about.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 974.390625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 393.25,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa Trang Về chúng tôi",
+          "Nhóm 1 — Page Title Banner",
+          "Nhóm 2 — Câu chuyện thương hiệu",
+          "Nhóm 3 — Giá trị cốt lõi"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "page-edit-contact",
+      "title": "Chỉnh sửa trang Liên hệ — HUNA Admin",
+      "route": "pages/contact/edit",
+      "reference": "workspace/stitch-admin-reference/11-pages/page-edit-contact.html",
+      "template": "admin/html/11-pages/page-edit-contact.html",
+      "controller": "admin/js/pages/pages.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/page-edit-contact.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 645.234375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa Trang Liên hệ",
+          "Banner & Giới thiệu Form liên hệ"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "page-edit-content",
+      "title": "Chỉnh sửa trang nội dung — HUNA Admin",
+      "route": "pages/policy/edit",
+      "reference": "workspace/stitch-admin-reference/11-pages/page-edit-content.html",
+      "template": "admin/html/11-pages/page-edit-content.html",
+      "controller": "admin/js/pages/pages.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/page-edit-content.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 525.078125,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa: Chính sách mua hàng & vận chuyển",
+          "Nội dung trang chính sách"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "page-edit-home",
+      "title": "Chỉnh sửa nội dung Trang chủ — HUNA Admin",
+      "route": "pages/home/edit",
+      "reference": "workspace/stitch-admin-reference/11-pages/page-edit-home.html",
+      "template": "admin/html/11-pages/page-edit-home.html",
+      "controller": "admin/js/pages/pages.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/page-edit-home.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1236.03125,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 532.625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa Trang chủ (Home)",
+          "Section 1 — Hero Banner",
+          "Section 2 — Phòng thử đồ ảo AI",
+          "Section 3 — Khám phá sản phẩm",
+          "Section 5 — Bộ sưu tập",
+          "Section 6 — Tạp chí HUNA"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "page-edit-listing",
+      "title": "Chỉnh sửa trang danh sách — HUNA Admin",
+      "route": "pages/listing/edit",
+      "reference": "workspace/stitch-admin-reference/11-pages/page-edit-listing.html",
+      "template": "admin/html/11-pages/page-edit-listing.html",
+      "controller": "admin/js/pages/pages.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/page-edit-listing.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 667.515625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa: Trang phục (Trang danh mục)",
+          "Page Title Banner & SEO"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "page-edit-try-on-guide",
+      "title": "Chỉnh sửa trang Hướng dẫn sử dụng — HUNA Admin",
+      "route": "pages/try-on-guide/edit",
+      "reference": "workspace/stitch-admin-reference/11-pages/page-edit-try-on-guide.html",
+      "template": "admin/html/11-pages/page-edit-try-on-guide.html",
+      "controller": "admin/js/pages/pages.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/page-edit-try-on-guide.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 483,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Chỉnh sửa Trang Hướng dẫn sử dụng",
+          "Banner đầu trang",
+          "Hướng dẫn thử đồ ảo"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "page-list",
+      "title": "Quản lý trang nội dung — HUNA Admin",
+      "route": "pages",
+      "reference": "workspace/stitch-admin-reference/11-pages/page-list.html",
+      "template": "admin/html/11-pages/page-list.html",
+      "controller": "admin/js/pages/pages.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/page-list.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 813,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Quản lý Trang nội dung"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "media-library",
+      "title": "Thư viện Media — HUNA Admin",
+      "route": "media-library",
+      "reference": "workspace/stitch-admin-reference/12-media/media-library.html",
+      "template": "admin/html/12-media/media-library.html",
+      "controller": "admin/js/pages/media.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/media-library.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 659.984375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Thư viện Media"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "website-appearance",
+      "title": "Quản lý giao diện website — HUNA Admin",
+      "route": "website-appearance",
+      "reference": "workspace/stitch-admin-reference/13-appearance/website-appearance.html",
+      "template": "admin/html/13-appearance/website-appearance.html",
+      "controller": "admin/js/pages/appearance.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/website-appearance.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 1033.640625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 529.828125,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Giao diện Website (Banner & Footer)",
+          "Hero Banner Slider Trang chủ",
+          "Thông tin hiển thị Footer & Mạng xã hội"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "contact-list",
+      "title": "Quản lý liên hệ — HUNA Admin",
+      "route": "contacts",
+      "reference": "workspace/stitch-admin-reference/14-contacts/contact-list.html",
+      "template": "admin/html/14-contacts/contact-list.html",
+      "controller": "admin/js/pages/contacts.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/contact-list.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 574.234375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Quản lý Liên hệ khách hàng"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "report-overview",
+      "title": "Báo cáo &amp; Thống kê — HUNA Admin",
+      "route": "reports",
+      "reference": "workspace/stitch-admin-reference/15-reports/report-overview.html",
+      "template": "admin/html/15-reports/report-overview.html",
+      "controller": "admin/js/pages/reports.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/report-overview.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 561.40625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Báo cáo & Thống kê",
+          "Doanh thu theo ngày",
+          "Tỷ trọng đơn hàng theo trạng thái",
+          "Doanh thu theo nhóm sản phẩm",
+          "Top 5 sản phẩm bán chạy"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "admin-profile",
+      "title": "Thông tin tài khoản quản trị — HUNA Admin",
+      "route": "profile",
+      "reference": "workspace/stitch-admin-reference/16-users-roles/admin-profile.html",
+      "template": "admin/html/16-users-roles/admin-profile.html",
+      "controller": "admin/js/pages/users.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/admin-profile.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 449.875,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Hồ sơ tài khoản Admin",
+          "HUNA Administrator",
+          "Thông tin tài khoản",
+          "Đổi mật khẩu"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "user-detail",
+      "title": "Chi tiết người dùng — HUNA Admin",
+      "route": "users/admin-1",
+      "reference": "workspace/stitch-admin-reference/16-users-roles/user-detail.html",
+      "template": "admin/html/16-users-roles/user-detail.html",
+      "controller": "admin/js/pages/users.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/user-detail.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 229.703125,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "HUNA Administrator",
+          "Thông tin tài khoản quản trị",
+          "Ma trận phân quyền theo vai trò"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "user-list",
+      "title": "Quản lý tài khoản Admin — HUNA Admin",
+      "route": "users",
+      "reference": "workspace/stitch-admin-reference/16-users-roles/user-list.html",
+      "template": "admin/html/16-users-roles/user-list.html",
+      "controller": "admin/js/pages/users.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/user-list.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 500.65625,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Người dùng & Phân quyền Admin"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    },
+    {
+      "id": "settings-overview",
+      "title": "Cài đặt hệ thống — HUNA Admin",
+      "route": "settings",
+      "reference": "workspace/stitch-admin-reference/17-settings/settings-overview.html",
+      "template": "admin/html/17-settings/settings-overview.html",
+      "controller": "admin/js/pages/settings.js",
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/before/settings-overview.png",
+      "metrics": {
+        "sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 268,
+          "height": 1024,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "x": 268,
+          "y": 64,
+          "width": 1172,
+          "height": 909,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "21px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "24px"
+        },
+        "heading": {
+          "x": 292,
+          "y": 88,
+          "width": 736.4375,
+          "height": 29.890625,
+          "font": "Quicksand, -apple-system, \"system-ui\", sans-serif",
+          "size": "23px",
+          "weight": "700",
+          "lineHeight": "29.9px",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "headings": [
+          "Cài đặt hệ thống",
+          "Thông tin chung Website"
+        ],
+        "overflow": false,
+        "missingImages": []
+      }
+    }
+  ],
+  "errors": []
+}

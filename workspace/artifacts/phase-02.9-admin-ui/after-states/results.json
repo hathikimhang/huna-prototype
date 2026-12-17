@@ -1,0 +1,748 @@
+{
+  "phase": "after",
+  "results": [
+    {
+      "id": "products--new",
+      "route": "products/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/products--new.png",
+      "overflow": false
+    },
+    {
+      "id": "products--product-1",
+      "route": "products/product-1",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/products--product-1.png",
+      "overflow": false
+    },
+    {
+      "id": "products--product-1--edit",
+      "route": "products/product-1/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/products--product-1--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "products--empty",
+      "route": "products",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/products--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "cpt",
+      "route": "cpt",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/cpt.png",
+      "overflow": false
+    },
+    {
+      "id": "cpt--new",
+      "route": "cpt/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/cpt--new.png",
+      "overflow": false
+    },
+    {
+      "id": "cpt--cpt-product",
+      "route": "cpt/cpt-product",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/cpt--cpt-product.png",
+      "overflow": false
+    },
+    {
+      "id": "cpt--cpt-product--edit",
+      "route": "cpt/cpt-product/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/cpt--cpt-product--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "cpt--empty",
+      "route": "cpt",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/cpt--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "taxonomies",
+      "route": "taxonomies",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/taxonomies.png",
+      "overflow": false
+    },
+    {
+      "id": "taxonomies--new",
+      "route": "taxonomies/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/taxonomies--new.png",
+      "overflow": false
+    },
+    {
+      "id": "taxonomies--tax-category",
+      "route": "taxonomies/tax-category",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/taxonomies--tax-category.png",
+      "overflow": false
+    },
+    {
+      "id": "taxonomies--tax-category--edit",
+      "route": "taxonomies/tax-category/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/taxonomies--tax-category--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "taxonomies--empty",
+      "route": "taxonomies",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/taxonomies--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "terms",
+      "route": "terms",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/terms.png",
+      "overflow": false
+    },
+    {
+      "id": "terms--new",
+      "route": "terms/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/terms--new.png",
+      "overflow": false
+    },
+    {
+      "id": "terms--term-dress",
+      "route": "terms/term-dress",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/terms--term-dress.png",
+      "overflow": false
+    },
+    {
+      "id": "terms--term-dress--edit",
+      "route": "terms/term-dress/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/terms--term-dress--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "terms--empty",
+      "route": "terms",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/terms--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "categories--new",
+      "route": "categories/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/categories--new.png",
+      "overflow": false
+    },
+    {
+      "id": "categories--cat-dress",
+      "route": "categories/cat-dress",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/categories--cat-dress.png",
+      "overflow": false
+    },
+    {
+      "id": "categories--cat-dress--edit",
+      "route": "categories/cat-dress/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/categories--cat-dress--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "categories--empty",
+      "route": "categories",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/categories--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "audiences",
+      "route": "audiences",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/audiences.png",
+      "overflow": false
+    },
+    {
+      "id": "audiences--new",
+      "route": "audiences/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/audiences--new.png",
+      "overflow": false
+    },
+    {
+      "id": "audiences--aud-women",
+      "route": "audiences/aud-women",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/audiences--aud-women.png",
+      "overflow": false
+    },
+    {
+      "id": "audiences--aud-women--edit",
+      "route": "audiences/aud-women/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/audiences--aud-women--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "audiences--empty",
+      "route": "audiences",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/audiences--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "collections--new",
+      "route": "collections/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/collections--new.png",
+      "overflow": false
+    },
+    {
+      "id": "collections--col-blush",
+      "route": "collections/col-blush",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/collections--col-blush.png",
+      "overflow": false
+    },
+    {
+      "id": "collections--col-blush--edit",
+      "route": "collections/col-blush/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/collections--col-blush--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "collections--empty",
+      "route": "collections",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/collections--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "attributes--new",
+      "route": "attributes/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/attributes--new.png",
+      "overflow": false
+    },
+    {
+      "id": "attributes--attr-size",
+      "route": "attributes/attr-size",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/attributes--attr-size.png",
+      "overflow": false
+    },
+    {
+      "id": "attributes--attr-size--edit",
+      "route": "attributes/attr-size/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/attributes--attr-size--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "attributes--empty",
+      "route": "attributes",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/attributes--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "variations",
+      "route": "variations",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/variations.png",
+      "overflow": false
+    },
+    {
+      "id": "variations--new",
+      "route": "variations/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/variations--new.png",
+      "overflow": false
+    },
+    {
+      "id": "variations--var-1",
+      "route": "variations/var-1",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/variations--var-1.png",
+      "overflow": false
+    },
+    {
+      "id": "variations--var-1--edit",
+      "route": "variations/var-1/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/variations--var-1--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "variations--empty",
+      "route": "variations",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/variations--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "field-groups",
+      "route": "field-groups",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/field-groups.png",
+      "overflow": false
+    },
+    {
+      "id": "field-groups--new",
+      "route": "field-groups/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/field-groups--new.png",
+      "overflow": false
+    },
+    {
+      "id": "field-groups--group-tryon",
+      "route": "field-groups/group-tryon",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/field-groups--group-tryon.png",
+      "overflow": false
+    },
+    {
+      "id": "field-groups--group-tryon--edit",
+      "route": "field-groups/group-tryon/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/field-groups--group-tryon--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "field-groups--empty",
+      "route": "field-groups",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/field-groups--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "fields",
+      "route": "fields",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/fields.png",
+      "overflow": false
+    },
+    {
+      "id": "fields--new",
+      "route": "fields/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/fields--new.png",
+      "overflow": false
+    },
+    {
+      "id": "fields--field-anchor",
+      "route": "fields/field-anchor",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/fields--field-anchor.png",
+      "overflow": false
+    },
+    {
+      "id": "fields--field-anchor--edit",
+      "route": "fields/field-anchor/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/fields--field-anchor--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "fields--empty",
+      "route": "fields",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/fields--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "tryon-assets",
+      "route": "tryon-assets",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/tryon-assets.png",
+      "overflow": false
+    },
+    {
+      "id": "tryon-assets--new",
+      "route": "tryon-assets/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/tryon-assets--new.png",
+      "overflow": false
+    },
+    {
+      "id": "tryon-assets--asset-1",
+      "route": "tryon-assets/asset-1",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/tryon-assets--asset-1.png",
+      "overflow": false
+    },
+    {
+      "id": "tryon-assets--asset-1--edit",
+      "route": "tryon-assets/asset-1/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/tryon-assets--asset-1--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "tryon-assets--empty",
+      "route": "tryon-assets",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/tryon-assets--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "orders--order-1--edit",
+      "route": "orders/order-1/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/orders--order-1--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "orders--empty",
+      "route": "orders",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/orders--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "inventory",
+      "route": "inventory",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/inventory.png",
+      "overflow": false
+    },
+    {
+      "id": "inventory--new",
+      "route": "inventory/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/inventory--new.png",
+      "overflow": false
+    },
+    {
+      "id": "inventory--inv-1",
+      "route": "inventory/inv-1",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/inventory--inv-1.png",
+      "overflow": false
+    },
+    {
+      "id": "inventory--inv-1--edit",
+      "route": "inventory/inv-1/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/inventory--inv-1--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "inventory--empty",
+      "route": "inventory",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/inventory--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "customers",
+      "route": "customers",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/customers.png",
+      "overflow": false
+    },
+    {
+      "id": "customers--new",
+      "route": "customers/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/customers--new.png",
+      "overflow": false
+    },
+    {
+      "id": "customers--customer-1--edit",
+      "route": "customers/customer-1/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/customers--customer-1--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "customers--empty",
+      "route": "customers",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/customers--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "content",
+      "route": "content",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/content.png",
+      "overflow": false
+    },
+    {
+      "id": "content--new",
+      "route": "content/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/content--new.png",
+      "overflow": false
+    },
+    {
+      "id": "content--post-1",
+      "route": "content/post-1",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/content--post-1.png",
+      "overflow": false
+    },
+    {
+      "id": "content--post-1--edit",
+      "route": "content/post-1/edit",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/content--post-1--edit.png",
+      "overflow": false
+    },
+    {
+      "id": "content--empty",
+      "route": "content",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/content--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "promotions--empty",
+      "route": "promotions",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/promotions--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "tryon-config",
+      "route": "tryon-config",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/tryon-config.png",
+      "overflow": false
+    },
+    {
+      "id": "analytics",
+      "route": "analytics",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/analytics.png",
+      "overflow": false
+    },
+    {
+      "id": "appearance-menus",
+      "route": "appearance-menus",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/appearance-menus.png",
+      "overflow": false
+    },
+    {
+      "id": "appearance-menu-create",
+      "route": "appearance-menu-create",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/appearance-menu-create.png",
+      "overflow": false
+    },
+    {
+      "id": "appearance-locations",
+      "route": "appearance-locations",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/appearance-locations.png",
+      "overflow": false
+    },
+    {
+      "id": "site-identity",
+      "route": "site-identity",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/site-identity.png",
+      "overflow": false
+    },
+    {
+      "id": "admin-branding",
+      "route": "admin-branding",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/admin-branding.png",
+      "overflow": false
+    },
+    {
+      "id": "banners",
+      "route": "banners",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/banners.png",
+      "overflow": false
+    },
+    {
+      "id": "customize",
+      "route": "customize",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/customize.png",
+      "overflow": false
+    },
+    {
+      "id": "posts--new",
+      "route": "posts/new",
+      "kind": "route",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/posts--new.png",
+      "overflow": false
+    },
+    {
+      "id": "settings--general",
+      "route": "settings",
+      "kind": "tab",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/settings--general.png",
+      "overflow": false
+    },
+    {
+      "id": "settings--payment",
+      "route": "settings",
+      "kind": "tab",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/settings--payment.png",
+      "overflow": false
+    },
+    {
+      "id": "settings--shipping",
+      "route": "settings",
+      "kind": "tab",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/settings--shipping.png",
+      "overflow": false
+    },
+    {
+      "id": "settings--returns",
+      "route": "settings",
+      "kind": "tab",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/settings--returns.png",
+      "overflow": false
+    },
+    {
+      "id": "settings--language",
+      "route": "settings",
+      "kind": "tab",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/settings--language.png",
+      "overflow": false
+    },
+    {
+      "id": "profile--password",
+      "route": "profile?tab=password",
+      "kind": "modal",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/profile--password.png",
+      "overflow": false
+    },
+    {
+      "id": "media--drawer",
+      "route": "media-library",
+      "kind": "drawer",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/media--drawer.png",
+      "overflow": false
+    },
+    {
+      "id": "contacts--drawer",
+      "route": "contacts",
+      "kind": "drawer",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/contacts--drawer.png",
+      "overflow": false
+    },
+    {
+      "id": "users--create-modal",
+      "route": "users",
+      "kind": "modal",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/users--create-modal.png",
+      "overflow": false
+    },
+    {
+      "id": "customer--lock-modal",
+      "route": "customers/customer-1",
+      "kind": "modal",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/customer--lock-modal.png",
+      "overflow": false
+    },
+    {
+      "id": "notifications--modal",
+      "route": "dashboard",
+      "kind": "modal",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/notifications--modal.png",
+      "overflow": false
+    },
+    {
+      "id": "reset--modal",
+      "route": "dashboard",
+      "kind": "modal",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/reset--modal.png",
+      "overflow": false
+    },
+    {
+      "id": "account--dropdown",
+      "route": "dashboard",
+      "kind": "dropdown",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/account--dropdown.png",
+      "overflow": false
+    },
+    {
+      "id": "logout--modal",
+      "route": "dashboard",
+      "kind": "modal",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/logout--modal.png",
+      "overflow": false
+    },
+    {
+      "id": "products--loading",
+      "route": "products",
+      "kind": "loading",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/products--loading.png",
+      "overflow": false
+    },
+    {
+      "id": "products--error",
+      "route": "products",
+      "kind": "error",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/products--error.png",
+      "overflow": false
+    },
+    {
+      "id": "posts--empty",
+      "route": "posts",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/posts--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "pages--empty",
+      "route": "pages",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/pages--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "users--empty",
+      "route": "users",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/users--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "contacts--empty",
+      "route": "contacts",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/contacts--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "media-library--empty",
+      "route": "media-library",
+      "kind": "empty",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/media-library--empty.png",
+      "overflow": false
+    },
+    {
+      "id": "appearance--footer",
+      "route": "website-appearance",
+      "kind": "tab",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/appearance--footer.png",
+      "overflow": false
+    },
+    {
+      "id": "appearance--banners",
+      "route": "website-appearance",
+      "kind": "tab",
+      "screenshot": "workspace/artifacts/phase-02.9-admin-ui/after-states/appearance--banners.png",
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "name": "All card positions/responsive 1440",
+      "status": "FAIL",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4189/pages/01-home-brand/home.html\nCall log:\n  - navigating to \"http://127.0.0.1:4189/pages/01-home-brand/home.html\", waiting until \"load\"\n"
+    },
+    {
+      "name": "All card positions/responsive 768",
+      "status": "FAIL",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4189/pages/01-home-brand/home.html\nCall log:\n  - navigating to \"http://127.0.0.1:4189/pages/01-home-brand/home.html\", waiting until \"load\"\n"
+    },
+    {
+      "name": "All card positions/responsive 390",
+      "status": "FAIL",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4189/pages/01-home-brand/home.html\nCall log:\n  - navigating to \"http://127.0.0.1:4189/pages/01-home-brand/home.html\", waiting until \"load\"\n"
+    },
+    {
+      "name": "Direct production detail: 3 apparel + 3 jewelry, clean storage each time",
+      "status": "FAIL",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4189/dist/pages/01-home-brand/home.html\nCall log:\n  - navigating to \"http://127.0.0.1:4189/dist/pages/01-home-brand/home.html\", waiting until \"load\"\n"
+    },
+    {
+      "name": "Actual detail click + wishlist + swatch does not navigate",
+      "status": "FAIL",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4189/pages/02-product-catalog/clothing-list.html\nCall log:\n  - navigating to \"http://127.0.0.1:4189/pages/02-product-catalog/clothing-list.html\", waiting until \"load\"\n"
+    },
+    {
+      "name": "Try-On metadata & Admin upload/camera config matrix",
+      "status": "FAIL",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4189/pages/02-product-catalog/search-results.html?q=\nCall log:\n  - navigating to \"http://127.0.0.1:4189/pages/02-product-catalog/search-results.html?q=\", waiting until \"load\"\n"
+    },
+    {
+      "name": "Try-On click preserves product and type in studio for both groups",
+      "status": "FAIL",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4189/pages/01-home-brand/home.html\nCall log:\n  - navigating to \"http://127.0.0.1:4189/pages/01-home-brand/home.html\", waiting until \"load\"\n"
+    },
+    {
+      "name": "Filter, pagination, dynamic search re-render retains actions",
+      "status": "FAIL",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4189/pages/02-product-catalog/clothing-list.html\nCall log:\n  - navigating to \"http://127.0.0.1:4189/pages/02-product-catalog/clothing-list.html\", waiting until \"load\"\n"
+    },
+    {
+      "name": "Unknown product does not display sample",
+      "status": "FAIL",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4189/dist/pages/02-product-catalog/product-detail-clothing.html?id=missing\nCall log:\n  - navigating to \"http://127.0.0.1:4189/dist/pages/02-product-catalog/product-detail-clothing.html?id=missing\", waiting until \"load\"\n"
+    },
+    {
+      "name": "No browser runtime errors",
+      "status": "PASS"
+    }
+  ],
+  "counts": {},
+  "errors": []
+}

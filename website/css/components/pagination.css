@@ -1,0 +1,79 @@
+/* Component phân trang dạng nút tròn dùng chung (chuẩn theo trang Trang phục và Trang sức). */
+.huna-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-top: 16px;
+}
+
+.huna-pagination.hidden {
+  display: none;
+}
+
+.huna-pagination-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  border: 1px solid var(--huna-outline-variant, #E5DCE0);
+  background-color: var(--huna-background, #FAF6F2);
+  color: var(--huna-on-background, #382C32);
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, opacity 150ms ease;
+}
+
+.huna-pagination-item:hover:not(.is-active):not([aria-current="page"]):not(.is-disabled):not([aria-disabled="true"]):not(:disabled) {
+  border-color: var(--huna-primary, #965E6E);
+  color: var(--huna-primary, #965E6E);
+}
+
+.huna-pagination-item:focus-visible {
+  outline: 2px solid var(--huna-primary, #965E6E);
+  outline-offset: 2px;
+}
+
+.huna-pagination-item.is-active,
+.huna-pagination-item[aria-current="page"] {
+  background-color: var(--huna-on-background, #382C32);
+  border-color: var(--huna-on-background, #382C32);
+  color: var(--huna-background, #FAF6F2);
+  font-weight: 600;
+  cursor: default;
+}
+
+.huna-pagination-item.is-disabled,
+.huna-pagination-item[aria-disabled="true"],
+.huna-pagination-item:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.huna-pagination-arrow .material-symbols-outlined {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  font-size: 20px;
+  line-height: 1;
+  font-variation-settings: "FILL" 0, "wght" 400;
+}
+
+@media (max-width: 480px) {
+  .huna-pagination {
+    gap: 6px;
+  }
+}

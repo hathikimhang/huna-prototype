@@ -1,4 +1,4 @@
-// No account context or cookies: decode explicit local image bytes in an isolated browser.
+// Không dùng ngữ cảnh tài khoản hay cookie: giải mã byte ảnh cục bộ trong trình duyệt cô lập.
 const fs=require('fs');const {chromium}=require('../tests/runtime.cjs').playwright;
 (async()=>{
  const plan=JSON.parse(fs.readFileSync(process.argv[2]));const browser=await chromium.launch({channel:'chrome'});
