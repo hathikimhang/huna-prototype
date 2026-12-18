@@ -65,7 +65,7 @@ Trên Cloudflare Dashboard → **Workers & Pages** → chọn Worker `huna-proto
    - Website: `http://localhost:4174/`
    - Admin: `http://localhost:4174/admin/`
 
-> **Giới hạn phạm vi:** Tài khoản mặc định này **chỉ áp dụng trên môi trường Development local**. Không tự động đăng nhập, không bỏ qua Route Guard, không tạo tài khoản bypass trên Production. Trên Cloudflare Preview/Production (chỉ phục vụ Static Assets từ `dist/`, chưa có Backend Auth API `/api/admin/*`), Admin giữ nguyên màn hình Login theo đúng Route Guard cho tới khi triển khai Backend chính thức. Biến môi trường truyền qua shell (ví dụ `HUNA_ADMIN_PORT=4180 npm start`) luôn ưu tiên ghi đè `.env`.
+> **Giới hạn phạm vi:** Tài khoản `.env` local chỉ dùng trên môi trường Development. Trên **Cloudflare Preview/Production**, Cloudflare Worker (`worker/index.js`) xử lý trực tiếp `/api/admin/*` bằng `HUNA_ADMIN_EMAIL`, `HUNA_ADMIN_PASSWORD_SCRYPT` và `HUNA_SESSION_SECRET` lưu trong **Cloudflare Runtime Secrets** (không tự động đăng nhập, không bỏ qua Route Guard). Biến môi trường truyền qua shell (ví dụ `HUNA_ADMIN_PORT=4180 npm start`) luôn ưu tiên ghi đè `.env`.
 
 Nếu chỉ cần chạy bản tĩnh bằng Python (không kèm Auth API `/api/admin/*`):
 
@@ -155,7 +155,12 @@ python3 tools/build.py
 
 Upload **nội dung `dist/`** lên static hosting. Bundle có 72 màn hình (65 trang prototype và 7 trang Design System), ngoài `index.html`; không chứa Archive, backups, tests hay tools. Các file gốc ngoài `dist/` vẫn nguyên để làm việc. Không có backend runtime.
 
-- **Cloudflare Workers (Production & Preview):** cấu hình trong `wrangler.jsonc` (`assets.directory: "./dist"`). Website phục vụ tại `/`, Admin phục vụ tại `/admin/` (`dist/admin/index.html`, tự động hỗ trợ `/admin` → `/admin/`) và giữ tương thích URL cũ `/pages/09-admin/index.html`.
+- **Cloudflare Workers (Production & Preview):** cấu hình trong `wrangler.jsonc` (`main: "worker/index.js"`, `assets.directory: "./dist"`, `assets.binding: "ASSETS"`, `assets.run_worker_first: ["/api/admin/*", "/admin", "/pages/09-admin"]`). Website phục vụ tại `/`, Admin phục vụ tại `/admin/` và API xác thực chạy tại `/api/admin/*` trên cùng domain.
+  - **Root directory:** `/`
+  - **Build command:** `npm run build`
+  - **Deploy command (Production):** `npx wrangler deploy`
+  - **Preview command (non-production branches):** `npx wrangler preview`
+  - **Runtime Secrets (bắt buộc trên Cloudflare Dashboard → Settings → Variables and Secrets, chọn loại Secret):** `HUNA_ADMIN_EMAIL`, `HUNA_ADMIN_PASSWORD_SCRYPT`, `HUNA_SESSION_SECRET`. Nếu giao diện Dashboard vẫn báo `Variables cannot be added to a Worker that only has static assets`, hãy đảm bảo bản deploy Production mới nhất đã chạy `npx wrangler deploy` từ nhánh `main` chứa `wrangler.jsonc` có `"main": "worker/index.js"` (không dùng Upload static files) rồi tải lại trang Dashboard, hoặc đặt trực tiếp qua CLI `npx wrangler secret put <TEN_BIEN>`.
 - **Netlify:** build command `python3 tools/build.py`, publish `dist`. Đã có `netlify.toml`; cũng có thể kéo thả `dist/`.
 - **Vercel:** preset Other, build command như trên, Output Directory `dist`. Đã có `vercel.json`.
 - **GitHub Pages:** publish nội dung `dist/` vào nhánh/thư mục Pages hoặc upload artifact bằng workflow; có `.nojekyll`. URL có prefix tên repository được hỗ trợ. Không cần SPA rewrite vì mỗi màn hình là file HTML thật.

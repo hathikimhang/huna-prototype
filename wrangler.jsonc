@@ -1,8 +1,14 @@
 {
+  // Cấu hình Cloudflare Worker hợp nhất Website (/), Admin (/admin/) và API (/api/admin/*)
   "name": "huna-prototype",
   "main": "worker/index.js",
   "compatibility_date": "2026-01-01",
   "compatibility_flags": ["nodejs_compat"],
+  "keep_vars": true,
+  "vars": {
+    "HUNA_ADMIN_NAME": "HUNA Administrator",
+    "HUNA_ADMIN_ROLE": "Quản trị viên"
+  },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
